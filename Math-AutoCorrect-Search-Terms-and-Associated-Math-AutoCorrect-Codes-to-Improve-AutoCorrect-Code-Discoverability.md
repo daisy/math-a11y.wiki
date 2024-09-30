@@ -82,6 +82,18 @@
 - `\vphantom` (⇳)
 - `\hphantom` (⬄)
 
+## Space
+- `\zwsp` (zero-width space)
+- `\hairsp` (very very thin math space 1/18 em)
+- `\thinsp` (thin math space 3/18 em)
+- `\medsp` (medium math space 4/18 em)
+- `\thicksp` (thick math space 5/18 em) 
+- `\vthicksp` (very thick math space 6/18 em)
+- `\ensp` (en space 9/18 em)
+- `\emsp` (em space 1 em)
+- `\numsp` (digit width space)
+- `\nbps` (non-breaking space width space)
+
 # Reference List of Short codes for Office Math Autocorrect
 
 The following table contains more than 250 short codes that can be used
