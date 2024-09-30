@@ -8,6 +8,14 @@
 - `\oiint` (Contour double integral)
 - `\oiiint` (Contour triple integral)
 
+## Differentials|Derivative 
+- `\partial` (∂)
+- `\Dd` 
+- `\dd`
+- `\ddot` (¨)
+- `\dddot` (⃛)
+- `\ddddot` (⃜)
+
 ## Summation
 - `\sum` (∑)
 - `\prod` (∏)
@@ -66,11 +74,6 @@
 - `\lceil` (⌈)
 - `\rceil` (⌉)
 
-## Differentials|Derivative 
-- `\partial` (∂)
-- `\ddot` (¨)
-- `\dddot` (⃛)
-- `\ddddot` (⃜)
 
 ## Vectors
 - `\vec` (⃗)
