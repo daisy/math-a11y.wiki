@@ -527,6 +527,7 @@ m}^{n}{(a_{i})}$$</span></td>
 | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
 | Line (overbar) | \overbar | \overbar(AB) | $$\overline{AB}$$ |
+| Line (left right arrow above) | \tvec | (AB)\tvec\<sp\>\<sp\> | $$\overleftrightarrow{AB}$$ |
 | Angle | \angle | \angle\<sp\>A | $$\angle A$$ |
 | Right angle | 221f Alt+x | 221f Alt+x A | $$∟A$$ |
 | Degree | \degree | 90\degree\<sp\> | $$90{^\circ}$$ |
@@ -542,7 +543,7 @@ m}^{n}{(a_{i})}$$</span></td>
 |----|----|----|----|
 | Sine function | sin | 0.5=sin\theta\<sp\> | $$0.5 = \sin\theta$$ |
 | Cosine function | cos | 0.5=cos\theta\<sp\> | $$0.5 = \cos\theta$$ |
-| Tangent function | Tan | tan\theta\<sp\>=.75 | $$\tan\theta = .75$$ |
+| Tangent function | tan | tan\theta\<sp\>=.75 | $$\tan\theta = .75$$ |
 | Cotangent function | cot | cot(30\degree)=\sqrt\<sp\>3 | $$\cot(30{^\circ}) = \sqrt{3}$$ |
 | Secant function | sec | sec(45\degree)=\sqrt\<sp\>2 | $$\sec(45{^\circ}) = \sqrt{2}$$ |
 | Cosecant function | csc | csc(45\degree)=\sqrt\<sp\>2 | $$\csc(45{^\circ}) = \sqrt{2}$$ |
