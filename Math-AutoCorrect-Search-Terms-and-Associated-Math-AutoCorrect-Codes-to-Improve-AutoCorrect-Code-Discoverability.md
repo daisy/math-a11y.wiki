@@ -1,4 +1,88 @@
-# Short codes for Office Math Autocorrect
+# Suggested Search Terms and Associated Math AutoCorrect Codes
+
+## Integral
+- `\int` (∫)
+- `\iint` (∬)
+- `\iiint` (∭)
+- `\oint` (∮)
+- `\oiint` (Contour double integral)
+- `\oiiint` (Contour triple integral)
+
+## Summation
+- `\sum` (∑)
+- `\prod` (∏)
+
+## Set
+- `\cup` (∪)
+- `\cap` (∩)
+- `\subset` (⊂)
+- `\superset` (⊃)
+- `\subseteq` (⊆)
+- `\superseteq` (⊇)
+- `\emptyset` (∅)
+- `\setminus` (∖)
+- `\in` (∈)
+- `\ni` (∋)
+
+## Arrow
+- `\rightarrow` (→)
+- `\leftarrow` (←)
+- `\uparrow` (↑)
+- `\downarrow` (↓)
+- `\leftrightarrow` (↔)
+- `\Rightarrow` (⇒)
+- `\Leftarrow` (⇐)
+- `\Updownarrow` (⇕)
+- `\mapsto` (↦)
+- `\hookrightarrow` (↪)
+- `\hookleftarrow` (↩)
+
+## Logic
+- `\forall` (∀)
+- `\exists` (∃)
+- `\not` (¬)
+- `\vee` (∨)
+- `\wedge` (∧)
+- `\models` (⊨)
+
+## Relational
+- `\leq` (≤)
+- `\geq` (≥)
+- `\neq` (≠)
+- `\equiv` (≡)
+- `\approx` (≈)
+- `\sim` (∼)
+- `\cong` (≅)
+
+## Braces|Brackets
+- `\lbrace` ({)
+- `\rbrace` (})
+- `\lbrack` ([)
+- `\rbrack` (])
+- `\langle` (〈)
+- `\rangle` (〉)
+- `\lfloor` (⌊)
+- `\rfloor` (⌋)
+- `\lceil` (⌈)
+- `\rceil` (⌉)
+
+## Differentials|Derivative 
+- `\partial` (∂)
+- `\ddot` (¨)
+- `\dddot` (⃛)
+- `\ddddot` (⃜)
+
+## Vectors
+- `\vec` (⃗)
+- `\tvec` (Vector with a tilde)
+- `\hvec` (Vector with a hat)
+
+## Phantom|Invisible
+- `\phantom` (⟡)
+- `\vphantom` (⇳)
+- `\hphantom` (⬄)
+
+# Reference List of Short codes for Office Math Autocorrect
 
 The following table contains more than 250 short codes that can be used
 in Microsoft Office for kentering math expressions. The table is based
