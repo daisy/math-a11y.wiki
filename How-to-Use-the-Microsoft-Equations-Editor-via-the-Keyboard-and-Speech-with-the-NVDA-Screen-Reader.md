@@ -433,7 +433,7 @@ section below.
 | Division sign | \div | 6\div\<sp\>5 | $$6 \div 5$$ |
 | Division (stacked fraction) | / | 6/5 | $$\frac{6}{5}$$ |
 | Division (skewed fraction) | \sdivide | 6\sdivide\<sp\>5 | $$\frac{6}{5}$$ |
-| Division (linear fraction) | \ldivide | 6\ldivide\<sp\>5 | $$\frac{6}{5}$$ |
+| Division (linear fraction) | \ldivide | 6\ldivide\<sp\>5 | $$6/5$$ |
 
 ### Equality/Inequality Symbols
 
