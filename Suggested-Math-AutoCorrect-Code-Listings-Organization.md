@@ -117,13 +117,14 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 ### Matrices 
 | # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |-|----|----|----|----|
-|?|Bare matrix|\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
+|119|Bare matrix|\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
 
 ### Other
 | # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |-|----|----|----|----|
-|?|Horizonal Ellipsis|\dots|||
-|?|Vertical Ellipsis|\vdots|||
-|?|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots|||
-|?|Upward-slanting Ellipsis (right diagonal ellipsis)|\rdots|||
+|55|Horizontally Centered Ellipsis|\cdots|(\matrix(a_11&a_12&\dots&a_1n))|$`\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \end{pmatrix}`$|
+|238|Vertical Ellipsis|\vdots|(\matrix(a_11@a_21@\vdots@a_n1))|$`\begin{pmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{n1} \end{pmatrix}`$|
+|46|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots||$`\begin{pmatrix}a_{11} & a_{12} & \dots & a_{1n} \\ a_{21} & a_{22} & \dots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \dots & a_{mn} \end{pmatrix}`$|
+|176|Upward-slanting Ellipsis (right diagonal ellipsis)|\rdots|||
+|55|General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$$1, 2, 3,\dots$$|
 |107|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
