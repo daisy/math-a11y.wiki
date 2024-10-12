@@ -5,126 +5,161 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 # Symbols by Grade Level (United States)
 ## Elementary (K-5)
 
-### Basic Arithmetic
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|--|----|----|----|----|
-|-| Addition | + | 6+3 | $$6+3$$ |
-|-| Subtraction | - | 6-3 | $$6-3$$ |
-|214| Multiplication (times sign) | \times | 6\times\<sp\>3 | $$6\times 3$$ |
-|28| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $$6\cdot 3$$ |
-|52| Division sign | \div | 6\div\<sp\>3 | $$6\div 3$$ |
+### Operators
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Addition | + | 6+3 | $$6+3$$ |
+| Subtraction | - | 6-3 | $$6-3$$ |
+| Multiplication (times sign) | \times | 6\times\<sp\>3 | $$6\times 3$$ |
+| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $$6\cdot 3$$ |
+| Division sign | \div | 6\div\<sp\>3 | $$6\div 3$$ |
 
 ### Fractions
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|--|----|----|----|----|
-|?| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
-|?| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
-|?| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
+| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
+| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
 
 ### Equality/Inequality Symbols
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|-| Equals | = | x=10 | $$x = 10$$ |
-|127| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
-|-| Less than | \< | x\<10 | $$x < 10$$ |
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Equals | = | x=10 | $$x = 10$$ |
+| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
+| Less than | \< | x\<10 | $$x < 10$$ |
 |-| Greater than | \> | x\>10 | $$x > 10$$ |
 |115| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
 |74| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
 
 ### Geometry
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|47|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
-|7|$$\angle$$|\angle|
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
+|$$\angle$$|\angle|
 
 ### Other
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|107|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$`1, 2, 3,\ldots`$|
 
 ## Middle (6-8)
 
-### Basic Arithmetic
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|--|----|----|----|----|
-|-| Addition | + | 6+3 | $$6+3$$ |
-|-| Subtraction | - | 6-3 | $$6-3$$ |
-|214| Multiplication (times sign) | \times | 6\times\<sp\>3 | $$6\times 3$$ |
-|28| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $$6\cdot 3$$ |
-|52| Division sign | \div | 6\div\<sp\>3 | $$6\div 3$$ |
+### Operators
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Addition | + | 6+3 | $`6+3`$ |
+| Subtraction | - | 6-3 | $`6-3`$ |
+| Multiplication (times sign) | \times | 6\times\<sp\>3 | $`6\times 3`$ |
+| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $`6\cdot 3`$ |
+| Division sign | \div | 6\div\<sp\>3 | $`6\div 3`$ |
+| Plus minus sign | \pm | x\pm 5% | $`x\pm 5%`$|
 
 ### Fractions
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|--|----|----|----|----|
-|?| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
-|?| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
-|?| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
+| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
+| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
 
 ### Equality/Inequality Symbols
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|-| Equals | = | x=10 | $$x = 10$$ |
-|127| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
-|-| Less than | \< | x\<10 | $$x < 10$$ |
-|-| Greater than | \> | x\>10 | $$x > 10$$ |
-|115| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
-|74| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Equals | = | x=10 | $$x = 10$$ |
+| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
+| Less than | \< | x\<10 | $$x < 10$$ |
+| Greater than | \> | x\>10 | $$x > 10$$ |
+| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
+| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
 
 ### Geometry
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|47|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
-|7|$$\angle$$|\angle|
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
+|angle sign|\angle|\angle A|$`\angle A`$|
+|pi|\pi|A=\pi r^2|$`A=\pi r^2`$|
 
 ### Other
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|107|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
+
+159,±,\pm
+157,Π,\pi
+207,∑,\sum
+199,√,\sqrt
+152,∥,\parallel
+132,‖,‖
+191,Σ,\Sigma
+29,$$\cdot$$,\cdot
+
+
 
 ## High (9-12)
 ### Basic Arithmetic
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|--|----|----|----|----|
-|-| Addition | + | 6+3 | $$6+3$$ |
-|-| Subtraction | - | 6-3 | $$6-3$$ |
-|214| Multiplication (times sign) | \times | 6\times\<sp\>3 | $$6\times 3$$ |
-|28| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $$6\cdot 3$$ |
-|52| Division sign | \div | 6\div\<sp\>3 | $$6\div 3$$ |
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Addition | + | 6+3 | $$6+3$$ |
+| Subtraction | - | 6-3 | $$6-3$$ |
+| Multiplication (times sign) | \times | 6\times\<sp\>3 | $$6\times 3$$ |
+| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $$6\cdot 3$$ |
+| Division sign | \div | 6\div\<sp\>3 | $$6\div 3$$ |
 
 ### Fractions
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|--|----|----|----|----|
-|?| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
-|?| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
-|?| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
+| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
+| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
 
 ### Equality/Inequality Symbols
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|-| Equals | = | x=10 | $$x = 10$$ |
-|127| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
-|-| Less than | \< | x\<10 | $$x < 10$$ |
-|-| Greater than | \> | x\>10 | $$x > 10$$ |
-|115| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
-|74| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+| Equals | = | x=10 | $$x = 10$$ |
+| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
+| Less than | \< | x\<10 | $$x < 10$$ |
+| Greater than | \> | x\>10 | $$x > 10$$ |
+| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
+| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
 
 ### Geometry
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|47|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
-|7|$$\angle$$|\angle|
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
+|$$\angle$$|\angle|
 
 ### Matrices 
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|119|Bare matrix|\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|Bare matrix|\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
+|Matrix in parentheses|\pmatrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
+|Matrix in double vertical lines|\Vmatrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
 
-### Other
-| # | **Operator or Symbol** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|-|----|----|----|----|
-|55|Horizontally Centered Ellipsis|\cdots|(\matrix(a_11&a_12&\dots&a_1n))|$`\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \end{pmatrix}`$|
-|238|Vertical Ellipsis|\vdots|(\matrix(a_11@a_21@\vdots@a_n1))|$`\begin{pmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{n1} \end{pmatrix}`$|
-|46|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots||$`\begin{pmatrix}a_{11} & a_{12} & \dots & a_{1n} \\ a_{21} & a_{22} & \dots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \dots & a_{mn} \end{pmatrix}`$|
-|176|Upward-slanting Ellipsis (right diagonal ellipsis)|\rdots|||
-|55|General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$$1, 2, 3,\dots$$|
-|107|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
+### Ellipses
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|Horizontally Centered Ellipsis|\cdots|(\matrix(a_11&a_12&\dots&a_1n))|$`\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \end{pmatrix}`$|
+|Vertical Ellipsis|\vdots|(\matrix(a_11@a_21@\vdots@a_n1))|$`\begin{pmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{n1} \end{pmatrix}`$|
+|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots||$`\begin{pmatrix}a_{11} & a_{12} & \dots & a_{1n} \\ a_{21} & a_{22} & \dots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \dots & a_{mn} \end{pmatrix}`$|
+|Upward-slanting Ellipsis (right diagonal ellipsis)|\rdots|||
+|General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$$1, 2, 3,\dots$$|
+|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
+
+94,∫,\int,High (9-12)
+93,∞,\infty,High (9-12)
+
+5,$$\alpha$$,\alpha,High (9-12)
+19,$$\beta$$,\beta,High (9-12)
+73,$$\gamma$$,\gamma,High (9-12)
+24,$$\mu$$,\mu,High (9-12)
+
+39,$$\cup$$,\cup,High (9-12)
+27,$$\cap$$,\cap,High (9-12)
+
+190,Σ,\sigma,High (9-12)
+
+91,∈,\in,High (9-12)
+203,⊂,\subset,High (9-12)
+
+153,∂,\partial,High (9-12)
+94,∫,\int,High (9-12)
+
