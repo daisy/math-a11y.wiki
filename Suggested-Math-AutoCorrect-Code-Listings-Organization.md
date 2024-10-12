@@ -59,8 +59,8 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 | Plus minus sign | \pm | x\pm 5% | $`x\pm 5%`$|
 | Subscript | _ | x_1 | $` x_1 `$ |
 | Exponent | ^ | x^2 | $` x^2 `$ |
-| Summation | \sum | \sum_1^5\of x | $`\sum_1^5{x}`$|
-| Square root | \sqrt | \sqrt(3+x) | $`\sqrt{x} `$ |
+| Summation | \sum | \sum_1^5\of x | $` \sum_1^5{x}`$|
+| Square root | \sqrt | \sqrt(3+x) | $` \sqrt{3 + x} `$ |
 
 ### Fractions
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
