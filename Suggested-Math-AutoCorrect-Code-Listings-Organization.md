@@ -13,6 +13,9 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 | Multiplication (times sign) | \times | 6\times\<sp\>3 | $$6\times 3$$ |
 | Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $$6\cdot 3$$ |
 | Division sign | \div | 6\div\<sp\>3 | $$6\div 3$$ |
+| Subscript | _ | x_1 | $` x_1 `$ |
+| Exponent | ^ | x^2 | $` x^2 `$ |
+
 
 ### Fractions
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
@@ -24,12 +27,12 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 ### Equality/Inequality Symbols
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-| Equals | = | x=10 | $$x = 10$$ |
-| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
-| Less than | \< | x\<10 | $$x < 10$$ |
-|-| Greater than | \> | x\>10 | $$x > 10$$ |
-|115| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
-|74| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
+| Equals | = | x=10 | $`x = 10`$ |
+| Not Equal | \ne | x\ne\<sp\>10 | $`x \neq 10`$ |
+| Less than | \< | x\<10 | $`x < 10`$ |
+| Greater than | \> | x\>10 | $`x > 10`$ |
+| Less than or equal | \le | x\le\<sp\>10 | $`x \leq 10`$ |
+| Greater than or equal | \ge | x\ge\<sp\>10 | $`x \geq 10`$ |
 
 ### Geometry
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
@@ -40,7 +43,8 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 ### Other
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$`1, 2, 3,\ldots`$|
+|General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$$1, 2, 3,\dots$$|
+
 
 ## Middle (6-8)
 
@@ -53,44 +57,42 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 | Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $`6\cdot 3`$ |
 | Division sign | \div | 6\div\<sp\>3 | $`6\div 3`$ |
 | Plus minus sign | \pm | x\pm 5% | $`x\pm 5%`$|
+| Subscript | _ | x_1 | $` x_1 `$ |
+| Exponent | ^ | x^2 | $` x^2 `$ |
+| Summation | \sum | \sum_1^5\of x | $`\sum_1^5{x}`$|
+| Square root | \sqrt | \sqrt(3+x) | $`\sqrt{x} `$ |
 
 ### Fractions
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
-| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
-| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
+| Stacked fraction | / | 6/3 | $`\frac{6}{3}`$ |
+| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $`\frac{6}{3}`$ |
+| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $`6/3`$ |
 
 ### Equality/Inequality Symbols
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-| Equals | = | x=10 | $$x = 10$$ |
-| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
-| Less than | \< | x\<10 | $$x < 10$$ |
-| Greater than | \> | x\>10 | $$x > 10$$ |
-| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
-| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
+| Equals | = | x=10 | $`x = 10`$ |
+| Not Equal | \ne | x\ne\<sp\>10 | $`x \neq 10`$ |
+| Less than | \< | x\<10 | $`x < 10`$ |
+| Greater than | \> | x\>10 | $`x > 10`$ |
+| Less than or equal | \le | x\le\<sp\>10 | $`x \leq 10`$ |
+| Greater than or equal | \ge | x\ge\<sp\>10 | $`x \geq 10`$ |
 
 ### Geometry
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
-|angle sign|\angle|\angle A|$`\angle A`$|
-|pi|\pi|A=\pi r^2|$`A=\pi r^2`$|
+| degree symbol |\degree|90\degree\<sp\>|$`90°`$|
+| angle sign |\angle|\angle A|$`\angle A`$|
+| pi |\pi|A=\pi r^2|$`A=\pi r^2`$|
+| parallel | \parallel | (AB)\tvec\<sp\>\<sp\>\parallel\<sp\>(CD)\tvec\<sp\>\<sp\>$` \overleftrightarrow{AB} \parallel \overleftrightarrow{CD} `$ |
 
 ### Other
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
+|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$`1, 2, 3,\ldots `$|
 
-159,±,\pm
-157,Π,\pi
-207,∑,\sum
-199,√,\sqrt
-152,∥,\parallel
-132,‖,‖
-191,Σ,\Sigma
-29,$$\cdot$$,\cdot
+
 
 
 
@@ -98,34 +100,35 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 ### Basic Arithmetic
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-| Addition | + | 6+3 | $$6+3$$ |
-| Subtraction | - | 6-3 | $$6-3$$ |
-| Multiplication (times sign) | \times | 6\times\<sp\>3 | $$6\times 3$$ |
-| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $$6\cdot 3$$ |
-| Division sign | \div | 6\div\<sp\>3 | $$6\div 3$$ |
+| Addition | + | 6+3 | $` 6+3 `$ |
+| Subtraction | - | 6-3 | $` 6-3 `$ |
+| Multiplication (times sign) | \times | 6\times\<sp\>3 | $` 6\times 3 `$ |
+| Multiplication (dot) | \cdot | 6\cdot\<sp\>3 | $` 6\cdot 3 `$ |
+| Division sign | \div | 6\div\<sp\>3 | $` 6\div 3 `$ |
 
 ### Fractions
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-| Stacked fraction | / | 6/3 | $$\frac{6}{3}$$ |
-| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $$\frac{6}{3}$$ |
-| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $$6/3$$ |
+| Stacked fraction | / | 6/3 | $` \frac{6}{3} `$ |
+| Skewed fraction | \sdivide | 6\sdivide\<sp\>3 | $` \frac{6}{3} `$ |
+| Linear fraction | \ldivide | 6\ldivide\<sp\>3 | $` 6/3 `$ |
 
 ### Equality/Inequality Symbols
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-| Equals | = | x=10 | $$x = 10$$ |
-| Not Equal | \ne | x\ne\<sp\>10 | $$x \neq 10$$ |
-| Less than | \< | x\<10 | $$x < 10$$ |
-| Greater than | \> | x\>10 | $$x > 10$$ |
-| Less than or equal | \le | x\le\<sp\>10 | $$x \leq 10$$ |
-| Greater than or equal | \ge | x\ge\<sp\>10 | $$x \geq 10$$ |
+| Equals | = | x=10 | $` x = 10 `$ |
+| Not Equal | \ne | x\ne\<sp\>10 | $` x \neq 10 `$ |
+| Less than | \< | x\<10 | $` x < 10 `$ |
+| Greater than | \> | x\>10 | $` x > 10 `$ |
+| Less than or equal | \le | x\le\<sp\>10 | $` x \leq 10 `$ |
+| Greater than or equal | \ge | x\ge\<sp\>10 | $` x \geq 10 `$ |
 
 ### Geometry
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
-|$$\angle$$|\angle|
+|degree symbol|\degree|90\degree\<sp\>|$`90°`$|
+|angle sign|\angle|\angle A|$`\angle A`$|
+|pi|\pi|A=\pi r^2|$`A=\pi r^2`$|
 
 ### Matrices 
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
@@ -141,8 +144,8 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |Vertical Ellipsis|\vdots|(\matrix(a_11@a_21@\vdots@a_n1))|$`\begin{pmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{n1} \end{pmatrix}`$|
 |Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots||$`\begin{pmatrix}a_{11} & a_{12} & \dots & a_{1n} \\ a_{21} & a_{22} & \dots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \dots & a_{mn} \end{pmatrix}`$|
 |Upward-slanting Ellipsis (right diagonal ellipsis)|\rdots|||
-|General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$$1, 2, 3,\dots$$|
-|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$$1, 2, 3,\ldots$$|
+|General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$` 1, 2, 3,\dots `$|
+|Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$` 1, 2, 3,\ldots `$|
 
 94,∫,\int,High (9-12)
 93,∞,\infty,High (9-12)
