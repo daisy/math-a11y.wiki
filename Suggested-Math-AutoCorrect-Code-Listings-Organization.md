@@ -85,7 +85,7 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 | degree symbol |\degree|90\degree\<sp\>|$`90°`$|
 | angle sign |\angle|\angle A|$`\angle A`$|
 | pi |\pi|A=\pi r^2|$`A=\pi r^2`$|
-| parallel | \parallel | (AB)\tvec\<sp\>\<sp\>\parallel\<sp\>(CD)\tvec\<sp\>\<sp\>$` \overleftrightarrow{AB} \parallel \overleftrightarrow{CD} `$ |
+| parallel | \parallel | (AB)\tvec\<sp\>\<sp\>\parallel\<sp\>(CD)\tvec\<sp\>\<sp\> | $` \overleftrightarrow{AB} \parallel \overleftrightarrow{CD} `$ |
 
 ### Other
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
