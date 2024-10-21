@@ -147,6 +147,7 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$` 1, 2, 3,\dots `$|
 |Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$` 1, 2, 3,\ldots `$|
 
+<!--
 94,∫,\int,High (9-12)
 93,∞,\infty,High (9-12)
 
@@ -165,4 +166,4 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 
 153,∂,\partial,High (9-12)
 94,∫,\int,High (9-12)
-
+-->
