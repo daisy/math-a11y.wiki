@@ -37,13 +37,14 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 ### Geometry
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|degree symbol|\degree|90\degree\<sp\>|$$90°$$|
-|$$\angle$$|\angle|
-
+|degree symbol|\degree|90\degree\<sp\>|$`90°`$|
+|$$\angle$$|\angle|\angle A+\angle\<sp\>B=90\degree\<sp\>|$`\angle A+\angle B=90°`$|
 ### Other
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
 |General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$$1, 2, 3,\dots$$|
+|Degrees Celcius|\degc|22\degc\<sp\>|22&#x2103;|
+|Degrees Fahrenheit|\degf|72\degf\<sp\>|72&#x2109;|
 
 
 ## Middle (6-8)
@@ -126,9 +127,45 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 ### Geometry
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
+| Line (overbar) | \overbar | \overbar(AB) | $$\overline{AB}$$ |
+| Line (left right arrow above) | \tvec | (AB)\tvec\<sp\>\<sp\> | $$\overleftrightarrow{AB}$$ |
 |degree symbol|\degree|90\degree\<sp\>|$`90°`$|
-|angle sign|\angle|\angle A|$`\angle A`$|
+|Angle sign| \angle | \angle\<sp\>A | $$\angle A$$ |
+|Right angle sign| 221f Alt+x | 221f Alt+x A | $$∟A$$ |
+|Measured angle|2221 Alt+x|2221 Alt+x ABC=45\degree\<sp\>|$`\measuredangle ABC=45°`$|
 |pi|\pi|A=\pi r^2|$`A=\pi r^2`$|
+|Parallel to|\parallel|\overbar(AB)<sp>\parallel<sp>\overbar(CD)||
+|Not parallel to|/\parallel|||
+|Perpendicular to| \perp | \overbar(AB)\<sp\>\perp\<sp\>\overbar(CD) | $$\overline{AB}\bot\overline{CD}$$ |
+|Not perpendicular to|/\perp| \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | $$\overline{AB}\not\perp\overline{DF}$$ |
+|Triangle| 25b3 Alt+x | 25b3 Alt+x ABC | $$\bigtriangleup ABC$$ |
+|Circle| 25ef Alt+x | 25ef Alt+x A | $$◯A$$ |
+
+### Set Membership and Relations:
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|Element of|\in|||
+|Subset of|\subset|||
+|Superset of|\supset|||
+|Subset or equal to|\subseteq|||
+|Superset or equal to|\supseteq|||
+
+###Set Operations:
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|Union|\cup|||
+|Intersection|\cap|||
+|Set minus|\setminus|||
+
+###Special Sets:
+| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
+|----|----|----|----|
+|Empty set|\emptyset|A=\emptyset\<sp\>|$`A=\emptyset`$|
+|Complex Numbers|\C|z\in\C|$`z\in\mathbb{C}`$|
+|Integers|\Z|n\in\Z\<sp\>|$`z\in\mathbb{Z}`$|
+|Natural numbers|\N|x\in\N|$`x\in\mathbb{N}`$|
+|Rational Numbers|\Q|q\in\Q\<sp\>|$`q\in\mathbb{Q}`$|
+|Real Numbers|\R|y\in\R\<sp\>|$`y\in\mathbb{R}`$|
 
 ### Matrices 
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
