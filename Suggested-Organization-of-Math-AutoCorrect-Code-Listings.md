@@ -39,6 +39,7 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |----|----|----|----|
 |degree symbol|\degree|90\degree\<sp\>|$`90°`$|
 |$$\angle$$|\angle|\angle A+\angle\<sp\>B=90\degree\<sp\>|$`\angle A+\angle B=90°`$|
+
 ### Other
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
@@ -93,10 +94,6 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |----|----|----|----|
 |Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$`1, 2, 3,\ldots `$|
 
-
-
-
-
 ## High (9-12)
 ### Basic Arithmetic
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
@@ -134,28 +131,28 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |Right angle sign| 221f Alt+x | 221f Alt+x A | $$∟A$$ |
 |Measured angle|2221 Alt+x|2221 Alt+x ABC=45\degree\<sp\>|$`\measuredangle ABC=45°`$|
 |pi|\pi|A=\pi r^2|$`A=\pi r^2`$|
-|Parallel to|\parallel|\overbar(AB)<sp>\parallel<sp>\overbar(CD)||
-|Not parallel to|/\parallel|||
-|Perpendicular to| \perp | \overbar(AB)\<sp\>\perp\<sp\>\overbar(CD) | $$\overline{AB}\bot\overline{CD}$$ |
+|Parallel to|\parallel|\overbar(AB)<sp>\parallel<sp>\overbar(CD)|$`\overline{AB}\parallel\overline{CD}`$|
+|Not parallel to|/\parallel|\overbar(AB)<sp>/\parallel<sp>\overbar(CD)|$`\overline{AB}\not\parallel\overline{CD}`$|
+|Perpendicular to| \perp | \overbar(AB)\<sp\>\perp\<sp\>\overbar(CD) | $$\overline{AB}\perp\overline{CD}$$ |
 |Not perpendicular to|/\perp| \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | $$\overline{AB}\not\perp\overline{DF}$$ |
 |Triangle| 25b3 Alt+x | 25b3 Alt+x ABC | $$\bigtriangleup ABC$$ |
 |Circle| 25ef Alt+x | 25ef Alt+x A | $$◯A$$ |
 
 ### Set Membership and Relations:
-| **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
-|----|----|----|----|
-|Element of|\in|||
-|Subset of|\subset|||
-|Superset of|\supset|||
-|Subset or equal to|\subseteq|||
-|Superset or equal to|\supseteq|||
+| **Description**        | **Syntax**   | **Example in UnicodeMath**    | **Professional Output**         |
+|------------------------|--------------|--------------------------------|---------------------------------|
+|Element of              | \in          | x\in\<sp\>A                    | $`x \in A`$                     |
+|Subset of               | \subset      | A\subset\<sp\>B                | $`A \subset B`$                 |
+|Superset of             | \supset      | A\supset\<sp\>B                | $`A \supset B`$                 |
+|Subset or equal to      | \subseteq    | A\subseteq\<sp\>B              | $`A \subseteq B`$               |
+|Superset or equal to    | \supseteq    | A\supseteq\<sp\>B              | $`A \supseteq B`$               |
 
 ###Set Operations:
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|Union|\cup|||
-|Intersection|\cap|||
-|Set minus|\setminus|||
+|Union|\cup|A\cup\<sp\>B|$`A\cup B`$|
+|Intersection|\cap|A\cap\<sp\>B|$`A\cap B`$|
+|Set minus|\setminus|A\setminus\<sp\>B|$`A\setminus B`$|
 
 ###Special Sets:
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
@@ -170,16 +167,18 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 ### Matrices 
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|Bare matrix|\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
-|Matrix in parentheses|\pmatrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
-|Matrix in double vertical lines|\Vmatrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)||
+|Bare matrix|\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\matrix(a&b@c&d)|$`\begin{matrix} a & b \\ c & d \end{matrix}`$|
+|Matrix in parentheses|\pmatrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\pmatrix(a&b@c&d)|$`\begin{pmatrix} a & b \\ c & d \end{pmatrix}`$|
+|Matrix in square brackets|[ ] around bare matrix markup<br>\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|[\matrix(a&b@c&d)]|$`\begin{bmatrix} a & b \\ c & d \end{bmatrix}`$|
+|Matrix in vertical lines|\| \| around bare matrix markup<br>\matrix<br>() around contents<br>& to separate columns<br>@ to separate rows|[\|\matrix(a&b@c&d)\||$`\begin{vmatrix} a & b \\ c & d \end{vmatrix}`$|
+|Matrix in double vertical lines|\Vmatrix<br>() around contents<br>& to separate columns<br>@ to separate rows|\Vmatrix(a&b@c&d)|$`\begin{Vmatrix} a & b \\ c & d \end{Vmatrix}`$|
 
 ### Ellipses
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
-|Horizontally Centered Ellipsis|\cdots|(\matrix(a_11&a_12&\dots&a_1n))|$`\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \end{pmatrix}`$|
-|Vertical Ellipsis|\vdots|(\matrix(a_11@a_21@\vdots@a_n1))|$`\begin{pmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{n1} \end{pmatrix}`$|
-|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots||$`\begin{pmatrix}a_{11} & a_{12} & \dots & a_{1n} \\ a_{21} & a_{22} & \dots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \dots & a_{mn} \end{pmatrix}`$|
+|Horizontally Centered Ellipsis|\cdots|\pmatrix(a_11&a_12&\cdots&a_1n)|$`\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \end{pmatrix}`$|
+|Vertical Ellipsis|\vdots|\pmatrix(a_11@a_21@\vdots@a_n1)|$`\begin{pmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{n1} \end{pmatrix}`$|
+|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots|\pmatrix(a_11&a_12&\cdots&a_1n@a_21&a_22&\cdots&a_2n@ \vdots&\vdots&\ddots&\vdots@a_{m1}&a_{m2}&\cdots&a_{mn})|$`\begin{pmatrix}a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \cdots & a_{mn} \end{pmatrix}`$|
 |Upward-slanting Ellipsis (right diagonal ellipsis)|\rdots|||
 |General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$` 1, 2, 3,\dots `$|
 |Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$` 1, 2, 3,\ldots `$|
