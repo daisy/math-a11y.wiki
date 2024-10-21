@@ -178,7 +178,7 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |----|----|----|----|
 |Horizontally Centered Ellipsis|\cdots|\pmatrix(a_11&a_12&\cdots&a_1n)|$`\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \end{pmatrix}`$|
 |Vertical Ellipsis|\vdots|\pmatrix(a_11@a_21@\vdots@a_n1)|$`\begin{pmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{n1} \end{pmatrix}`$|
-|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots|\pmatrix(a_11&a_12&\cdots&a_1n@a_21&a_22&\cdots&a_2n@ \vdots&\vdots&\ddots&\vdots@a_{m1}&a_{m2}&\cdots&a_{mn})|$`\begin{pmatrix}a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \cdots & a_{mn} \end{pmatrix}`$|
+|Downward-slanting Ellipsis (left diagonal ellipsis)|\ddots|\pmatrix(a_11&a_12&\cdots&a_1n@a_21&a_22&\cdots&a_2n@ \vdots&\vdots&\ddots&\vdots@a_m1&a_m2&\cdots&a_mn)|$`\begin{pmatrix}a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \vdots & \vdots & \ddots & \vdots \\ a_{m1} & a_{m2} & \cdots & a_{mn} \end{pmatrix}`$|
 |Upward-slanting Ellipsis (right diagonal ellipsis)|\rdots|||
 |General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$` 1, 2, 3,\dots `$|
 |Low ellipsis (aligned at the baseline of text)|\ldots|1, 2, 3,\ldots|$` 1, 2, 3,\ldots `$|
