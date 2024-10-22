@@ -1,6 +1,7 @@
+# Work in Progress!
 See [Reference List of Short codes for Office Math Autocorrect](https://github.com/daisy/math-a11y/wiki/Reference-List-of-Short-codes-for-Office-Math-Autocorrect) for a numbered list of the short codes referenced here.
 
-**Note**: When spaces are important in the UnicodeMath examples provided below, a space is represented by the characters <sp>. 
+**Note**: When spaces are important in the UnicodeMath examples provided below, a space is represented by the characters \<sp\>. 
 
 # Symbols by Grade Level (United States)
 ## Elementary (K-5)
