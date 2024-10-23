@@ -51,9 +51,9 @@
 - `\wedge` (∧) OR
 - U+22BC (⊼) NAND
 - U+22BD (⊽) NOR
-- \oplus (⊕) XOR (Exclusive OR)
+- `\oplus` (⊕) XOR (Exclusive OR)
 - U+21AE (↮) XNOR (Exclusive NOR)
-- \odot (⊙) XNOR (Exclusive NOR)
+- `\odot` (⊙) XNOR (Exclusive NOR)
 
 ## Logical
 - `\forall` (∀)
