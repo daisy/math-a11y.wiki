@@ -47,6 +47,9 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |General ellipsis (used in lists)|\dots|1, 2, 3,\dots|$$1, 2, 3,\dots$$|
 |Degrees Celcius|\degc|22\degc\<sp\>|22&#x2103;|
 |Degrees Fahrenheit|\degf|72\degf\<sp\>|72&#x2109;|
+|Dollar sign|$|$100|$`\$100`$|
+|Cents sign|a2 Alt+x |25\<sp\>a2 Alt+x|$`25¢`$| 
+
 
 
 ## Middle (6-8)
