@@ -21,5 +21,5 @@
 |Neither a superset of nor equal to | &#x2289;  | 2289 Alt + x <hr>/\superseteq| \notsuperseteq<br>\nsuperseteq |  
 |Subset of with not equal to | &#x228a; | 228a Alt + x <hr>/\subseteq | \subsetnoteq<br>\subsetneq |  
 |Superset of with not equal to | &#x228b;  | 228b Alt + x <hr>/\superseteq| \supersetnoteq<br>\susetsetneq |  
-|Divides | &#x2223; | 2223 Alt + x<hr>/mid|\divide<br>\divides|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing \mid code. It avoids conflicts with existing codes (like \div for division).|
-|Does not divide | &#x2224;  | 2224 Alt + x | \notdivides<br>\ndivides |  
+|Divides; is divisible by | &#x2223; | 2223 Alt + x<hr>/mid|\divide<br>\divides|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing \mid code. It avoids conflicts with existing codes (like \div for division).|
+|Does not divide; is not divisible by | &#x2224;  | 2224 Alt + x | \notdivides<br>\ndivides |  
