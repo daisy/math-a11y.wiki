@@ -8,17 +8,17 @@
 |Measured angle | &#x2221;  | 2221 Alt + x | \measangle<br>\measuredangle |  
 |Right angle | ⦜ | 299c Alt + x | \rightangle <br>   \90angle | This symbol does not seem to appear in any of the galleries of Word’s equation toolbar.|
 |Triangle | △ | 25b3 Alt + x | \triangle | This is read as “white up-pointing triangle.”|
-|Not less than | &#x226E;  | 226e Alt + x | \notless<br>\notlt<br>\nlt | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not greater than | &#x226F;  | 226f Alt + x | \notgreater<br>\notgt<br>\ngt | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither less than nor equal to | &#x2270;  | 2270 Alt + x | \notleq<br> \notle<br>\nle | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither greater than nor equal to | &#x2271;  | 2271 Alt + x | \notgeq<br> \notge<br>\nge | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not less than | &#x226E;  | 226e Alt + x<hr>/< | \notless<br>\notlt<br>\nlt | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not greater than | &#x226F;  | 226f Alt + x<hr>/> | \notgreater<br>\notgt<br>\ngt | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither less than nor equal to | &#x2270;<hr>/\le  | 2270 Alt + x | \notleq<br> \notle<br>\nle | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither greater than nor equal to | &#x2271;<hr>/\ge  | 2271 Alt + x | \notgeq<br> \notge<br>\nge | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Not parallel | &#x2226;  | 2226 Alt + x <hr>/\parallel| \notparallel<br>\nparallel |  
 |Not congruent to |  &#x2247; | 2247 Alt + x <hr>/\cong| \notcong<br>\ncong |  
-|Not almost equal to | &#x2249;  | 2249 Alt + x | \notapprox<br>\napprox | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not a subset of | &#x2284;  | 2284 Alt + x | \notsubset<br>\nsubset |  
-|Not a superset of | &#x2285;  | 2285 Alt + x | \notsuperset<br>\nsuperset |  
-|Neither a subset of nor equal to | &#x2288;  | 2288 Alt + x | \notsubseteq<br>\nsubseteq |  
-|Neither a superset of nor equal to | &#x2289;  | 2289 Alt + x | \notsuperseteq<br>\nsuperseteq |  
-|Subset of with not equal to | &#x228a;  | 228a Alt + x | \subsetnoteq<br>\subsetneq |  
+|Not almost equal to | &#x2249;  | 2249 Alt + x<hr>/\approx | \notapprox<br>\napprox | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not a subset of | &#x2284;  | 2284 Alt + x <hr>/\subset| \notsubset<br>\nsubset |  
+|Not a superset of | &#x2285;  | 2285 Alt + x<hr>/\superset | \notsuperset<br>\nsuperset |  
+|Neither a subset of nor equal to | &#x2288;<hr>/\subseteq  | 2288 Alt + x | \notsubseteq<br>\nsubseteq |  
+|Neither a superset of nor equal to | &#x2289;<hr>/\superseteq  | 2289 Alt + x | \notsuperseteq<br>\nsuperseteq |  
+|Subset of with not equal to | &#x228a;<hr>/\subseteq  | 228a Alt + x | \subsetnoteq<br>\subsetneq |  
 |Superset of with not equal to | &#x228b;  | 228b Alt + x | \supersetnoteq<br>\susetsetneq |  
 |Does not divide | &#x2224;  | 2224 Alt + x | \notdivide<br>\ndivide |  
