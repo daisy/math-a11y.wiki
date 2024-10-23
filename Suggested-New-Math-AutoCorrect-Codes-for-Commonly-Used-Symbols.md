@@ -23,3 +23,16 @@
 |Superset of with not equal to | &#x228b;  | 228b Alt + x <hr>/\superseteq| \supersetnoteq<br>\susetsetneq |  
 |Divides; is divisible by | &#x2223; | 2223 Alt + x<hr>/mid|\divide<br>\divides|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing \mid code. It avoids conflicts with existing codes (like \div for division).|
 |Does not divide; is not divisible by | &#x2224;  | 2224 Alt + x | \notdivide<br>\ndivide<br>/\divide<br>/\divides | | 
+|Conjunction (AND), logical AND | &#x2227; | \vee  |\and<br>\land||
+|Disjunction (OR), logical OR | &#x2228; | \wedge |\or<br>\lor||
+|Not AND (NAND)| &#x22bc; | 22bc Alt + x | \nand | |
+|Not OR (NOR)| &#x22bd; | 22bd Alt + x | \nor ||
+|Exclusive OR (XOR) | &#x2295; | \oplus | \xor ||
+|Exclusive NOR (XNOR)| &#x2299; | \odot | \xnor ||
+|Proves| &#x22a2; | \vdash | \proves ||
+|Tautology (Always True)| &#x22a4; | \top | \tautology ||
+|Contradiction (Always False| &#x22a5; | \bot |\false<br>\contradiction ||
+|Implication (If...then)| &#x2192; | \rightarrow | \implication ||
+|Biconditional (If and only if)| &#x2194; | \leftrightarrow | \biconditional ||
+|Forces| &#x22a9; | 22a9 Alt + x | \forces ||
+|Entailment| &#x22a8; | \models | \entailment <br>\true||
