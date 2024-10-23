@@ -20,5 +20,5 @@
 |Neither a subset of nor equal to | &#x2288; | 2288 Alt + x <hr>/\subseteq | \notsubseteq<br>\nsubseteq |  
 |Neither a superset of nor equal to | &#x2289;  | 2289 Alt + x <hr>/\superseteq| \notsuperseteq<br>\nsuperseteq |  
 |Subset of with not equal to | &#x228a; | 228a Alt + x <hr>/\subseteq | \subsetnoteq<br>\subsetneq |  
-|Superset of with not equal to | &#x228b;  | 228b Alt + x | \supersetnoteq<br>\susetsetneq |  
+|Superset of with not equal to | &#x228b;  | 228b Alt + x <hr>/\superseteq| \supersetnoteq<br>\susetsetneq |  
 |Does not divide | &#x2224;  | 2224 Alt + x | \notdivide<br>\ndivide |  
