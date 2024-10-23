@@ -46,14 +46,25 @@
 - `\hookleftarrow` (↩)
 
 ## Logic
+- `\not` (¬) NOT
+- `\vee` (∨) AND
+- `\wedge` (∧) OR
+- U+22BC (⊼) NAND
+- U+22BD (⊽) NOR
+- \oplus (⊕) XOR (Exclusive OR)
+- U+21AE (↮) XNOR (Exclusive NOR)
+- \odot (⊙) XNOR (Exclusive NOR)
+
+## Logical
 - `\forall` (∀)
 - `\exists` (∃)
-- `\not` (¬)
-- `\vee` (∨)
-- `\wedge` (∧)
-- `\models` (⊨)
+- `\vdash` (⊢) Proves
+- `\models` (⊨) Model Checking (Satisfiability) | Entailment or Logical Consequence
+- `\rightarrow` (→) IMPLICATION (If...then)
+- `\leftrightarrow` (↔) BICONDITIONAL (If and only if)
+- U+22A9 (⊩) FORCES
 
-## Relational
+## Relational|Equality|Inequality
 - `\leq` (≤)
 - `\geq` (≥)
 - `\neq` (≠)
@@ -62,7 +73,7 @@
 - `\sim` (∼)
 - `\cong` (≅)
 
-## Braces|Brackets
+## Braces|Brackets|Grouping
 - `\lbrace` ({)
 - `\rbrace` (})
 - `\lbrack` ([)
@@ -73,7 +84,8 @@
 - `\rfloor` (⌋)
 - `\lceil` (⌈)
 - `\rceil` (⌉)
-
+- `\overparen` (⏜)
+- `\underparen` (⏝)
 
 ## Vectors
 - `\vec` (⃗)
