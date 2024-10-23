@@ -2,7 +2,7 @@
 
 |Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
 | -- | -- | -- | -- | -- |
-|Cents sign| ¢ | a2 Alt + x | \cents ||
+|Cents sign| ¢ | a2 Alt + x | \cents |Commonly used to help young students understand money-related arithmetic.|
 |Circle | ◯ | 25ef Alt + x | \circle | The circle symbol at the left is larger than the letter    O, but could possibly be confused with the letter O. Note that the command \odot    produces a circle symbol with a dot inside, &#x2299;, which is read as “circle dot operator.”|
 |Line | $`\overleftrightarrow{AB}`$  | (AB)\tvec\<sp>\<sp><hr>Use the Accent category of the equation toolbar. | \line | Kudos to Brian for the tip on using the \tvec command! <br>Note that \overbar and \overline instead produce a segment symbol above the letters without arrows on each end, like &#x203E; .|
 |Measured angle | &#x2221;  | 2221 Alt + x | \measangle<br>\measuredangle |  
