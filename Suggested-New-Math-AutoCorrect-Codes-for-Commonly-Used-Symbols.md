@@ -36,5 +36,5 @@
 |Biconditional (If and only if)| &#x2194; | \leftrightarrow | \biconditional ||
 |Forces| &#x22a9; | 22a9 Alt + x | \forces ||
 |Entailment| &#x22a8; | \models | \entailment <br>\true||
-|Must greater than| &#x226B; | \gg | \muchgreaterthan ||
-|Must less than| &#x226A; | \ll | \muchlessthan ||
+|Must greater than| &#x226B; | \gg | \muchgreater ||
+|Must less than| &#x226A; | \ll | \muchless ||
