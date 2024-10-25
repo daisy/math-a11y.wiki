@@ -22,7 +22,7 @@
 |Subset of with not equal to | &#x228a; | 228a Alt + x <hr>/\subseteq | \subsetnoteq|  
 |Superset of with not equal to | &#x228b;  | 228b Alt + x <hr>/\superseteq| \supersetnoteq|  
 |Divides; is divisible by | &#x2223; | 2223 Alt + x<hr>/mid|\divide<br>\divides|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing \mid code. It avoids conflicts with existing codes (like \div for division).|
-|Does not divide; is not divisible by | &#x2224;  | 2224 Alt + x | \notdivide<br>\ndivide<br>/\divide<br>/\divides | | 
+|Does not divide; is not divisible by | &#x2224;  | 2224 Alt + x | \notdivide<br>/\divide<br>/\divides | | 
 |Conjunction (AND), logical AND | &#x2227; | \vee  |\and<br>\land||
 |Disjunction (OR), logical OR | &#x2228; | \wedge |\or<br>\lor||
 |Not AND (NAND)| &#x22bc; | 22bc Alt + x | \nand | |
