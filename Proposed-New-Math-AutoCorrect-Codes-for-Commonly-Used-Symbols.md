@@ -28,13 +28,17 @@ The goal of this page is to enhance math accessibility through intuitive Math Au
 
 # Implementation Approach
 The additions proposed should:
+ - Focus on commonly used mathematical operations 
+   - focus on those that particularly benefit students in elementary through undergraduate education
+   - support building intuitive connections between symbols and their meanings to enhance mathematical understanding
+ - Note the distinction of focusing on cases where the current code creates unnecessary cognitive load rather than cases where learning the notation itself is valuable:
+    - Add alternatives when the current code reflects arbitrary visual appearance
+    - Don't replace conventional codes when the symbol itself is part of mathematical vocabulary (Preserve conventional notation where it serves pedagogical value)
  - Complement rather than replace existing codes
  - Avoid conflicts with existing codes
  - Follow consistent naming patterns
  - Prioritize clarity over brevity
- - Focus on commonly used mathematical operations 
-   - focus on those that particularly benefit students in elementary through undergraduate education
-   - support building intuitive connections between symbols and their meanings to enhance mathematical understanding
+
 
 # Proposed New Math AutoCorrect Codes
 |Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
