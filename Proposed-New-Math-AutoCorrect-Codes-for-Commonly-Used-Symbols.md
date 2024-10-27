@@ -1,4 +1,3 @@
-
 # Background and Need
 The Microsoft Word Equation Editor's UnicodeMath linear input system, with its AutoCorrect short codes, is a crucial tool for users who rely on screen readers to create and edit mathematical content. While the existing system of short codes is comprehensive, many of these codes were designed to reflect the visual appearance of symbols (e.g., \cup for union, \cap for intersection) rather than their mathematical meaning. This creates unnecessary cognitive load for several key user groups:
 
@@ -37,6 +36,7 @@ The additions proposed should:
    - focus on those that particularly benefit students in elementary through undergraduate education
    - support building intuitive connections between symbols and their meanings to enhance mathematical understanding
 
+# Proposed New Math AutoCorrect Codes
 |Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
 | -- | -- | -- | -- | -- |
 |Cents sign| ¢ | a2 Alt + x | \cents |Commonly used to help young students understand money-related arithmetic.|
