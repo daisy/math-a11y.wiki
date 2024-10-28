@@ -82,6 +82,17 @@
 |plus minus sign|\pm|±|U+00B1|unary/binary|unary/binary|
 |multiplication sign|\times|×|U+00D7|binarynsp|normal|
 
+## Division and Fractions
+|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|-------------|-------|-|--------|-------|-----------|
+|broken bar|\atop|¦|U+00A6|ordinary|divide|
+|division slash|\ldiv|∕|U+2215|binary|divide|
+|division slash|\ldivide|∕|U+2215|||
+|circled slash|\ndiv|⊘|U+2298|binary|divide|
+|forward slash (Solidus)|\over|/|U+002F|binarynsp|divide|
+|divided by|\sdiv|⁄|U+2044|binarynsp|divide|
+|divided by|\sdivide|⁄|U+2044|||
+
 ## Advanced Operators and Functions
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
 |-------------|-------|-|--------|-------|-----------|
@@ -130,6 +141,18 @@
 |down tack / true|\top|⊤|U+22A4|relational|normal|
 |proves|\vdash|⊢|U+22A2|relational|stretch horz|
 |models|\models|⊨|U+22A8|relational|stretch horz|
+|intersection|\bigcap|⋂|U+22C2|ordinary|nary|
+|union|\bigcup|⋃|U+22C2|ordinary|nary|
+|square union operator|\bigsqcup|⨆|U+2A06|ordinary|nary|
+|union operator with plus|\biguplus|⨄|U+2A04|ordinary|nary|
+|square cap|\sqcap|⊓|U+2293|binary|normal|
+|square cup|\sqcup|⊔|U+2294|binary|normal|
+|square image of or equal to|\sqsubseteq|⊑|U+2291|relational|normal|
+|square original of or equal to|\sqsuperseteq|⊒|U+2292|relational|normal|
+|multiset union|\uplus|⊎|U+228E|binary|normal|
+|logical or|\bigvee|⋁|U+22C1|ordinary|nary|
+|logical and|\bigwedge|⋀|U+22C0|ordinary|nary|
+|does not yield|\dashv|⊣|U+22A3|relational|stretch horz|
 
 ## Relations and Comparisons
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
@@ -197,6 +220,13 @@
 |upwards double arrow|\Uparrow|⇑|U+21D1|relational|normal|
 |up down arrow|\updownarrow|↕|U+2195|relational|normal|
 |up down double arrow|\Updownarrow|⇕|U+21D5|relational|normal|
+|arrow pointing downwards the curving leftwards|\break|⤶|U+2936|||
+|downwards black arrow|\dsmash|⬇|U+2B07|ordinary|encl phantom|
+|left right white arrow|\hphantom|⬄|U+2B04|ordinary|encl phantom|
+|left right black arrow|\hsmash|⬌|U+2B0C|ordinary|encl phantom|
+|left harpoon over right harpoon|\lrhar|⇋|U+21CB|||
+|up down black arrow|\smash|⬍|U+2B0D|ordinary|encl phantom|
+|up down white arrow|\vphantom|⇳|U+21F3|relational|encl phantom|
 
 ## Delimiters and Brackets
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
@@ -212,6 +242,25 @@
 |left ceiling|\lceil|⌈|U+2308|open|open|
 |open delimiter without matching close|\left|├|U+251C|||
 |right angle bracket|\rangle|⟩|U+27E9|close|close|
+|left floor|\lfloor|⌊|U+230A|open|open|
+|upper left or lower right curly bracket section|\lmoust|⎰|U+23B0|||
+|double vertical line|\norm|‖|U+2016|ordinary|open/close|
+|open delimiter without matching close|\open|├|U+251C|ordinary|open|
+|right double angle bracket|\Rangle|⟫|U+27EB|close|close|
+|right double bracket|\Rbrack|⟧|U+27E7|close|close|
+|right floor|\rfloor|⌋|U+230B|close|close|
+|upper right or lower left curly bracket section|\rmoust|⎱|U+23B1|||
+|double vertical line|\Vert|‖|U+2016|ordinary|open/close|
+|vertical line|\vert|||U+007C|ordinary|open/close|
+|Box drawing: light vertical|\vbar|│|U+2502|ordinary|list delims|
+
+## Matrix and Array Structures
+|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|-------------|-------|-|--------|-------|-----------|
+|black square|\eqarray|■|U+2588|ordinary|encl eqarray|
+|black square|\matrix|■|U+25A0|ordinary|encl matrix|
+|matrix in parentheses|\pmatrix|⒨|U+24A8|||
+|matrix in double vertical lines|\Vmatrix|⒩|U+24A9|||
 
 ## Ellipses
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
@@ -220,6 +269,14 @@
 |horizontally centered ellipsis|\cdots|⋯|U+22EF|ordinary|normal|
 |vertical ellipsis|\vdots|⋮|U+22EE|relational|normal|
 |diagonal ellipsis|\ddots|⋱|U+22F1|relational|normal|
+
+## Prime Marks
+|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|-------------|-------|-|--------|-------|-----------|
+|quadruple prime|\pppprime|⁗|U+2057|ordinary|Unisubsup|
+|triple prime|\ppprime|‴|U+2034|ordinary|Unisubsup|
+|double prime|\pprime|″|U+2033|ordinary|Unisubsup|
+|prime|\prime|′|U+2032|ordinary|Unisubsup|
 
 ## Special Symbols and Constants
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
@@ -234,6 +291,72 @@
 |black-letter capital r|\Re|ℜ|U+211C|ordinary|operand|
 |script small l|\ell|ℓ|U+2113|ordinary|operand|
 |script cap p|\wp|℘|U+2118|ordinary|operand|
+|second transfinite cardinal|\bet|ℶ|U+2136|||
+|fourth transfinite cardinal|\dalet|ℸ|U+2138|||
+|double-struck italic cap d|\Dd|ⅅ|U+2145|differential|operand|
+|double-struck italic small d|\dd|ⅆ|U+2146|differential|operand|
+|double-struck italic small e|\ee|ⅇ|U+2147|ordinary|operand|
+|Greek cap Gamma|\G|Γ|U+0393|ordinary|operand|
+|double-struck italic small i|\ii|ⅈ|U+2148|ordinary|operand|
+|Latin small dotless i|\imath|ı|U+0131|ordinary|operand|
+|invisible times|\itimes|⁢|U+2062|||
+|double-struck italic small j|\jj|ⅉ|U+2149|ordinary|operand|
+|Latin small dotless j|\jmath|ȷ|U+0237|ordinary|operand|
+
+## Accents, Diacritical Marks, Over and Under Decorations
+|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|-------------|-------|-|--------|-------|-----------|
+|combining double overline|\Bar||U+033F|ordinary|accent|
+|combining overline accent|\bar||U+0305|ordinary|accent|
+|combining breve accent|\breve||U+0306|ordinary|accent|
+|combining caron accent|\check||U+030C|ordinary|accent|
+|combining four dots above accent|\ddddot||U+20DC|ordinary|accent|
+|combining three dots above accent|\dddot||U+20DB|ordinary|accent|
+|combining two dots above accent|\ddot||U+0308|ordinary|accent|
+|combining dot above accent|\dot||U+0307|ordinary|accent|
+|combining grave accent|\grave||U+0300|ordinary|accent|
+|combining circumflex accent|\hat||U+0302|ordinary|accent|
+|combining left harpoon up above accent|\lhvec|⃐|U+20D0|||
+|combining left arrow above accent|\lvec|⃖|U+20D6|||
+|combining right harpoon above accent|\rhvec|⃑|U+20D1|||
+|combining tilde accent|\tilde||U+0303|ordinary|accent|
+|combining left-right arrow above accent|\tvec|⃡|U+20E1|ordinary|accent|
+|combining double low line|\Ubar|̳|U+0333|||
+|combining low line|\ubar|̲|U+0332|||
+|combining right arrow above accent|\vec||U+20D7|ordinary|accent|
+|overbar|\overbar|¯|U+00AF|ordinary|encl overbar|
+|top brace|\overbrace|⏞|U+23DE|ordinary|stretch over|
+|top square bracket|\overbracket|⎴|U+23B4|||
+|overbar|\overline|¯|U+00AF|||
+|top paren|\overparen|⏜|U+23DC|ordinary|stretch over|
+|top tortise shell bracket|\overshell|⏠|U+23E0|||
+|lower one eighth block|\underbar|▁|U+2581|ordinary|encl un-derbar|
+|bottom brace|\underbrace|⏟|U+23DF|ordinary|stretch under|
+|white parallelogram|\underline|▱|U+25B1|||
+|bottom paren|\underparen|⏝|U+23DD|ordinary|stretch under|
+
+## Special Functions and Operators
+|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|-------------|-------|-|--------|-------|-----------|
+|function application|\funcapply|⁡|U+2061|binary|subsupFA|
+|"function of, root of"|\of|▒|U+2592|ordinary|normal|
+|root (use with \of)|\root|⒭|U+24AD|||
+|wreath product|\wr|≀|U+2240|binary|normal|
+
+## Box and Circle Operators
+|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|-------------|-------|-|--------|-------|-----------|
+|abstract box|\box|□|U+25A1|ordinary|encl box|
+|squared dot|\boxdot|⊡|U+22A1|||
+|squared minus|\boxminus|⊟|U+229F|||
+|squared plus|\boxplus|⊞|U+229E|||
+|circled dot operator|\bigodot|⨀|U+2A00|ordinary|nary|
+|circled plus operator|\bigoplus|⨁|U+2A01|ordinary|nary|
+|circled times operator|\bigotimes|⨂|U+2A02|ordinary|nary|
+|circled minus|\ominus|⊖|U+2296|binary|normal|
+|circled plus|\oplus|⊕|U+2295|binary|normal|
+|circled slash|\oslash|⊘|U+2298|binary|normal|
+|circled times|\otimes|⊗|U+2297|binary|normal|
 
 ## Decorative and Miscellaneous
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
@@ -245,6 +368,26 @@
 |black club suit|\clubsuit|♣|U+2663|ordinary|normal|
 |white heart suit|\heartsuit|♡|U+2661|ordinary|normal|
 |black spade suit|\spadesuit|♠|U+2660|ordinary|normal|
+|block character medium shade|\naryand|▒|U+2592|ordinary|normal|
+|number sign|\eqno|#|U+0023|ordinary|marker|
+|treat following as separator|\middle|ⓜ|U+24DC|||
+|white concave sided diamond|\phantom|⟡|U+27E1|ordinary|encl phantom|
+|enclose expression (box)|\rect|▭|U+25AD|ordinary|encl rect|
+|white square with rounded corners|\rrect|▢|U+25A2|ordinary|encl rnd rect|
+
+## Spacing and Layout
+|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|-------------|-------|-|--------|-------|-----------|
+|em space (18/18 em)|\emsp||U+2003|skip|normal|
+|en space (9/18 em)|\ensp||U+2002|skip|normal|
+|hair space (1/18 em)|\hairsp||U+200A|skip|normal|
+|medium space (4/18 em)|\medsp||U+205F|ordinary|normal|
+|non-breaking space|\nbsp||U+00A0|skip|normal|
+|four-per-em space (5/18 em)|\thicksp||U+2005|skip|normal|
+|six-per-em space (3/18 em)|\thinsp||U+2006|skip|normal|
+|three-per-em space (6/18 em)|\vthicksp||U+2004|skip|normal|
+|zero width non-joiner|\zwnj||U+200C|ordinary|normal|
+|zero width space (0 em)|\zwsp||U+200B|ordinary|normal|
 
 # Math AutoReplace Shortcuts
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
