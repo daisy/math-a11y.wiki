@@ -27,14 +27,14 @@
 | Multiplication (dot) | \cdot | ⋅ | a \cdot b | `a \cdot b` | $`a \cdot b`$ | |
 | Multiplication (times) | \times | × | a \times b | `a \times b` | $`a \times b`$ | |
 | Division sign | \div | ÷ | 6\div\<sp\>3 | `6\div 3` | $`6\div 3`$ | |
-| Plus or Minus | \pm | ± | a \pm b | `a \pm b` | $`a \pm b`$ | Can also type "+-" |
-| Minus or Plus | \mp | ∓ | a \mp b | `a \mp b` | $`a \mp b`$ | Can also type "-+" |
+| Plus or Minus | \pm | ± | a \pm b | `a \pm b` | $`a \pm b`$ | Can also type `+-` |
+| Minus or Plus | \mp | ∓ | a \mp b | `a \mp b` | $`a \mp b`$ | Can also type `-+` |
 
 ## Fractions
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Stacked fraction | / | | 6/3 | `\frac{6}{3}` | $`\frac{6}{3}`$ | Basic operator; no AutoCorrect needed |
-| Skewed (bi-level) fraction | | \sdivide | 6\sdivide\<sp\>3 | N/A | |
+| Skewed (bi-level) fraction | \sdivide | | 6\sdivide\<sp\>3 | N/A | Cannot create this in LaTeX/MathML on this wiki |
 | Linear fraction | \ldivide | | 6\ldivide\<sp\>3 | `6/3` | $`6/3`$ | |
 
 ## Numbers and Basic Functions
@@ -64,8 +64,10 @@
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Element Of | \in | ∈ | x \in A | `x \in A` | $`x \in A`$ | |
 | Not Element Of | \notin | ∉ | x \notin A | `x \notin A` | $`x \notin A`$ | Also available: /\in |
-| Subset | \subset | ⊂ | A \subset B | `A \subset B` | $`A \subset B`$ | |
-| Empty Set | \emptyset | ∅ | A = \emptyset | `A = \emptyset` | $`A = \emptyset`$ | |
+| Subset of | \subset | ⊂ | A \subset B | `A \subset B` | $`A \subset B`$ | |
+|Superset of             | \supset      | A\supset\<sp\>B                | $`A \supset B`$                 |
+|Subset or equal to      | \subseteq    | A\subseteq\<sp\>B              | $`A \subseteq B`$               |
+|Superset or equal to    | \supseteq    | A\supseteq\<sp\>B              | $`A \supseteq B`$               |
 | Union | \cup | ∪ | A \cup B | `A \cup B` | $`A \cup B`$ | |
 | Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
 | And | \wedge | ∧ | P \wedge Q | `P \wedge Q` | $`P \wedge Q`$ | |
@@ -73,18 +75,32 @@
 | For All | \forall | ∀ | \forall x | `\forall x` | $`\forall x`$ | |
 | There Exists | \exists | ∃ | \exists x | `\exists x` | $`\exists x`$ | |
 
+## Special Sets:
+| Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
+|-------------|---------|---------|---------------|------------------|----------------|--------|
+| Empty Set | \emptyset | ∅ | A = \emptyset | `A = \emptyset` | $`A = \emptyset`$ | |
+|Complex Numbers|\C|z\in\C|$`z\in\mathbb{C}`$|
+|Integers|\Z|n\in\Z\<sp\>|$`z\in\mathbb{Z}`$|
+|Natural numbers|\N|x\in\N|$`x\in\mathbb{N}`$|
+|Rational Numbers|\Q|q\in\Q\<sp\>|$`q\in\mathbb{Q}`$|
+|Real Numbers|\R|y\in\R\<sp\>|$`y\in\mathbb{R}`$|
+
 ## Greek Letters (Common)
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Alpha | \alpha | α | \alpha | `\alpha` | $`\alpha`$ | |
-| Beta | \beta | β | \beta | `\beta` | $`\beta`$ | |
-| Delta | \delta | δ | \delta | `\delta` | $`\delta`$ | |
-| Theta | \theta | θ | \theta | `\theta` | $`\theta`$ | |
-| Pi | \pi | π | \pi | `\pi` | $`\pi`$ | |
-| Sigma | \sigma | σ | \sigma | `\sigma` | $`\sigma`$ | |
-| Mu | \mu | μ | \mu | `\mu` | $`\mu`$ | |
+| Alpha | \alpha | α | \alpha | `\alpha` | $`\alpha`$ | For angles/radiation |
+| Beta | \beta | β | \beta | `\beta` | $`\beta`$ | For angles/radiation |
+| Delta | \delta | δ | \delta | `\delta` | $`\delta`$ | For change in a value |
+| Gamma | \gamma | γ  | \gamma | `\gamma` | $`\gamma`$ | For angles/radiation |
+| Lambda | \lambda | λ | \lambda | `\lambda` | $`\lambda`$ | For wavelength |
+| Mu | \mu | μ | \mu | `\mu` | $`\mu`$ | for micro-prefix or friction |
+| Omega | \omega | ω | \omega | `\omega` | $`\omega`$ | For angular velocity |
+| Pi | \pi | π | \pi | `\pi` | $`\pi`$ | For circles and trigonometry |
+| Phi | \phi | φ | \phi | `\phi` | $`\phi`$ | For angles |
+| Rho | \rho | ρ | \rho | `\rho` | $`\rho`$ | For density in physics |
+| Capital Sigma | \Sigma | Σ | \Sigma | `\Sigma` | $`\Sigma`$ | For summations |
 | Tau | \tau | τ | \tau | `\tau` | $`\tau`$ | |
-| Omega | \omega | ω | \omega | `\omega` | $`\omega`$ | |
+| Theta | \theta | θ | \theta | `\theta` | $`\theta`$ | For angles |
 
 ## Calculus and Analysis
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -101,12 +117,20 @@
 ## Vectors and Geometry
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
+| Line Segment (overbar) | \overbar | \overbar(AB) | $$\overline{AB}$$ |
+| Line (left right arrow above) | \tvec | (AB)\tvec\<sp\>\<sp\> | $$\overleftrightarrow{AB}$$ |
 | Vector | \vec | ⃗ | \vec{v} | `\vec{v}` | $`\vec{v}`$ | Adds arrow accent to character |
 | Angle | \angle | ∠ | \angle ABC | `\angle ABC` | $`\angle ABC`$ | |
+|Right angle sign| 221f Alt+x | 221f Alt+x A | $$∟A$$ |
 | Perpendicular | \perp | ⊥ | A \perp B | `A \perp B` | $`A \perp B`$ | |
+|Not perpendicular to|/\perp| \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | $$\overline{AB}\not\perp\overline{DF}$$ |
+
 | Parallel | \parallel | ∥ | A \parallel B | `A \parallel B` | $`A \parallel B`$ | |
+|Not parallel to|/\parallel|\overbar(AB)<sp>/\parallel<sp>\overbar(CD)|$`\overline{AB}\not\parallel\overline{CD}`$|
+
 | Degree | \degree | ° | 90\degree | `90^\circ` | $`90^\circ`$ | |
 | Triangle | - | △ | △ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
+|Circle| 25ef Alt+x | 25ef Alt+x A | $$◯A$$ |
 
 ## Chemistry and Physics
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
