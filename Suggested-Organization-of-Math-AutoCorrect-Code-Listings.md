@@ -151,14 +151,14 @@ See [Reference List of Short codes for Office Math Autocorrect](https://github.c
 |Subset or equal to      | \subseteq    | A\subseteq\<sp\>B              | $`A \subseteq B`$               |
 |Superset or equal to    | \supseteq    | A\supseteq\<sp\>B              | $`A \supseteq B`$               |
 
-###Set Operations:
+### Set Operations:
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
 |Union|\cup|A\cup\<sp\>B|$`A\cup B`$|
 |Intersection|\cap|A\cap\<sp\>B|$`A\cap B`$|
 |Set minus|\setminus|A\setminus\<sp\>B|$`A\setminus B`$|
 
-###Special Sets:
+### Special Sets:
 | **Description** | **Syntax** | **Example in UnicodeMath** | **Professional Output** |
 |----|----|----|----|
 |Empty set|\emptyset|A=\emptyset\<sp\>|$`A=\emptyset`$|
