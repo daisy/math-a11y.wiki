@@ -38,7 +38,6 @@
 |logical or|\bigvee|⋁|U+22C1|ordinary|nary|
 |logical and|\bigwedge|⋀|U+22C0|ordinary|nary|
 |up tack / false / perpendicular|\bot|⊥|U+22A5|relational|normal|
-|up tack / false / perpendicular|\bot|⊥|U+22A5|relational|normal|
 |bowtie|\bowtie|⋈|U+22C8|relational|normal|
 |abstract box|\box|□|U+25A1|ordinary|encl box|
 |squared dot|\boxdot|⊡|U+22A1|||
