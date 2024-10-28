@@ -26,10 +26,16 @@
 | Subtraction/Minus | - | − | a - b | `a - b` | $`a - b`$ | Basic operator; no AutoCorrect needed |
 | Multiplication (dot) | \cdot | ⋅ | a \cdot b | `a \cdot b` | $`a \cdot b`$ | |
 | Multiplication (times) | \times | × | a \times b | `a \times b` | $`a \times b`$ | |
-| Division | / | / | a/b | `\frac{a}{b}` | $`\frac{a}{b}`$ | Basic operator; no AutoCorrect needed |
-| Division (skewed) | \sdiv | ⁄ | a \sdiv b | `a/b` | $`a/b`$ | Also available: \sdivide |
+| Division sign | \div | ÷ | 6\div\<sp\>3 | `6\div 3` | $`6\div 3`$ | |
 | Plus or Minus | \pm | ± | a \pm b | `a \pm b` | $`a \pm b`$ | Can also type "+-" |
 | Minus or Plus | \mp | ∓ | a \mp b | `a \mp b` | $`a \mp b`$ | Can also type "-+" |
+
+## Fractions
+| Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
+|-------------|---------|---------|---------------|------------------|----------------|--------|
+| Stacked fraction | / | | 6/3 | `\frac{6}{3}` | $`\frac{6}{3}`$ | Basic operator; no AutoCorrect needed |
+| Skewed (bi-level) fraction | | \sdivide | 6\sdivide\<sp\>3 | N/A | |
+| Linear fraction | \ldivide | | 6\ldivide\<sp\>3 | `6/3` | $`6/3`$ | |
 
 ## Numbers and Basic Functions
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
