@@ -106,7 +106,7 @@
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Right Arrow | \rightarrow | → | A \rightarrow B | `A \rightarrow B` | $`A \rightarrow B`$ | Also available: \to or -> |
-| Left Right Arrow | \longleftrightarrow | ↔ | A \longleftrightarrow B | `A \longleftrightarrow B` | $`A \longleftrightarrow B`$ | More visible than \leftrightarrow |
+| Left Right Arrow | \leftrightarrow | ↔ | A \leftrightarrow B | `A \leftrightarrow B` | $`A \leftrightarrow B`$ | |
 | Approximately | \approx | ≈ | pH \approx 7 | `pH \approx 7` | $`pH \approx 7`$ | |
 | Plus or Minus | \pm | ± | 5 \pm 0.1 | `5 \pm 0.1` | $`5 \pm 0.1`$ | Can also type "+-" |
 | Degrees Celsius | \degc | ℃ | 25\degc | `25\,^{\circ}\mathrm{C}` | $`25\,^{\circ}\mathrm{C}`$ | |
