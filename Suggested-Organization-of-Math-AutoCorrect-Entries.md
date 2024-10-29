@@ -117,23 +117,23 @@
 ## Vectors and Geometry
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Line Segment (overbar) | | \overbar | \overbar(AB) | `\overline{AB}` | $`\overline{AB}`$ | |
-| Line (left right arrow above) | | \tvec | (AB)\tvec\<sp\>\<sp\> | `\overleftrightarrow{AB}` | $`\overleftrightarrow{AB}`$ | |
+| Line Segment (overbar) | \overbar | | \overbar(AB) | `\overline{AB}` | $`\overline{AB}`$ | |
+| Line (left right arrow above) | \tvec | | (AB)\tvec\<sp\>\<sp\> | `\overleftrightarrow{AB}` | $`\overleftrightarrow{AB}`$ | |
 | Vector | \vec | ⃗ | \vec{v} | `\vec{v}` | $`\vec{v}`$ | Adds arrow accent to character |
 | Angle sign | \angle | ∠ | \angle ABC | `\angle ABC` | $`\angle ABC`$ | |
 | Right angle sign | 221f Alt+x | ∟ | 221f Alt+x A | `∟A` | $`∟A`$ | Currently no AutoCorrect entry available |
 | Perpendicular | \perp | ⊥ | A \perp B | `A \perp B` | $`A \perp B`$ | |
 | Not perpendicular to | /\perp | ⊥̸ | \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | `\overline{AB} \not\perp \overline{DF}` | $`\overline{AB}\not\perp\overline{DF}`$ | |
 | Parallel | \parallel | ∥ | A \parallel B | `A \parallel B` | $`A \parallel B`$ | |
-| Not parallel to | /\parallel | ∦ | \overbar(AB)<sp>/\parallel<sp>\overbar(CD)|$`\overline{AB}\not\parallel\overline{CD}`$| |
+| Not parallel to | /\parallel | ∦ | \overbar(AB)<sp>/\parallel<sp>\overbar(CD)| `\overline{AB}\not\parallel\overline{CD}` | $`\overline{AB}\not\parallel\overline{CD}`$| |
 | Degree | \degree | ° | 90\degree | `90^\circ` | $`90^\circ`$ | |
 | Triangle | - | △ | △ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
-| Circle | 25ef Alt+x | ◯ | 25ef Alt+x A | $`◯A`$ | Currently no AutoCorrect entry available |
+| Circle | 25ef Alt+x | ◯ | 25ef Alt+x A | `\bigcirc A` | $`◯A`$ | Currently no AutoCorrect entry available |
 
 ## Chemistry and Physics
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Right Arrow | \rightarrow | → | A \rightarrow B | `A \rightarrow B` | $`A \rightarrow B`$ | Also available: \to or -> |
+| Right Arrow | \rightarrow | → | A \rightarrow B | `A \rightarrow B` | $`A \rightarrow B`$ | Also available: `\to` or `->` |
 | Left Right Arrow | \leftrightarrow | ↔ | A \leftrightarrow B | `A \leftrightarrow B` | $`A \leftrightarrow B`$ | |
 | Approximately | \approx | ≈ | pH \approx 7 | `pH \approx 7` | $`pH \approx 7`$ | |
 | Plus or Minus | \pm | ± | 5 \pm 0.1 | `5 \pm 0.1` | $`5 \pm 0.1`$ | Can also type `+-` |
@@ -146,7 +146,7 @@
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Bare Matrix | \matrix | ■ | \matrix(a&b@c&d) | `\begin{matrix} a & b \\ c & d \end{matrix}` | $`\begin{matrix} a & b \\ c & d \end{matrix}`$ | |
 | Matrix with Parentheses | \pmatrix | ⒨ | \pmatrix(a&b@c&d) | `\begin{pmatrix} a & b \\ c & d \end{pmatrix}` | $`\begin{pmatrix} a & b \\ c & d \end{pmatrix}`$ | |
-| Vertical Bar/Determinant | \vert | \| | \vert A\vert | `\lvert A \rvert` | $`\lvert A \rvert`$ | Also available: \| (pipe character) |
+| Vertical Bar/Determinant | \vert | \| | \vert A\vert | `\lvert A \rvert` | $`\lvert A \rvert`$ | Also available: `\|` (pipe character) |
 | Matrix Column Separator | & | & | a & b | `a & b` | | Basic operator; no AutoCorrect needed |
 | Matrix Row Separator | @ | @ | a@b | `\\` | | Basic operator; no AutoCorrect needed |
 
