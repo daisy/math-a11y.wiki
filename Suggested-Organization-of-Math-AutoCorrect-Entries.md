@@ -117,13 +117,13 @@
 ## Vectors and Geometry
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Line Segment (overbar) | \overbar | \overbar(AB) | `\overline{AB}` | $`\overline{AB}`$ | |
-| Line (left right arrow above) | \tvec | (AB)\tvec\<sp\>\<sp\> | `\overleftrightarrow{AB}` | $`\overleftrightarrow{AB}`$ | |
+| Line Segment (overbar) | | \overbar | \overbar(AB) | `\overline{AB}` | $`\overline{AB}`$ | |
+| Line (left right arrow above) | | \tvec | (AB)\tvec\<sp\>\<sp\> | `\overleftrightarrow{AB}` | $`\overleftrightarrow{AB}`$ | |
 | Vector | \vec | ⃗ | \vec{v} | `\vec{v}` | $`\vec{v}`$ | Adds arrow accent to character |
 | Angle sign | \angle | ∠ | \angle ABC | `\angle ABC` | $`\angle ABC`$ | |
 | Right angle sign | 221f Alt+x | ∟ | 221f Alt+x A | `∟A` | $`∟A`$ | Currently no AutoCorrect entry available |
 | Perpendicular | \perp | ⊥ | A \perp B | `A \perp B` | $`A \perp B`$ | |
-| Not perpendicular to | /\perp | ⊥̸ | \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | `\overline{AB}\not\perp\overline{DF}` | $`\overline{AB}\not\perp\overline{DF}`$ | |
+| Not perpendicular to | /\perp | ⊥̸ | \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | `\overline{AB} \not\perp \overline{DF}` | $`\overline{AB}\not\perp\overline{DF}`$ | |
 | Parallel | \parallel | ∥ | A \parallel B | `A \parallel B` | $`A \parallel B`$ | |
 | Not parallel to | /\parallel | ∦ | \overbar(AB)<sp>/\parallel<sp>\overbar(CD)|$`\overline{AB}\not\parallel\overline{CD}`$| |
 | Degree | \degree | ° | 90\degree | `90^\circ` | $`90^\circ`$ | |
@@ -160,7 +160,6 @@
 | Vertical ellipsis centered horizontally | \vdots | ⋮ | \vdots | `\vdots` | $`\vdots`$ | |
 | Downward-slanting diagonal ellipsis | \ddots | ⋱ | \ddots | `\ddots` | $`\ddots`$ | |
 | General ellipsis (used in lists) | \dots | … | 1, 2, 3,\dots | `1, 2, 3,\dots` | $`1, 2, 3,\dots`$ | Also available: `\ldots` |
-
 
 ## Related pages
 - For information in adding, editing, viewing all Math AutoCorrect entries, or adjusting their settings, see [MICROSOFT SHOULD CREATE THIS PAGE](https://www.bing.com/search?q=MS+Word+add%2C+edit%2C+view+all+math+autocorrect+entries%2C+or+adjust+their+settings&form=QBLH&sp=-1&ghc=1&lq=0&pq=ms+word+add%2C+edit%2C+view+all+math+autocorrect+entries%2C+or+adjust+their+settings&sc=7-78&qs=n&sk=&cvid=975C5FEA4EB646D48CA9E228E3D32454&ghsh=0&ghacc=0&ghpl=)
