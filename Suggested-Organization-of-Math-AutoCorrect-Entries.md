@@ -84,7 +84,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | For All | \forall | ∀ | \forall x | `\forall x` | $`\forall x`$ | |
 | There Exists | \exists | ∃ | \exists x | `\exists x` | $`\exists x`$ | |
 
-## Special Sets:
+## Special Sets
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Empty Set | \emptyset | ∅ | A = \emptyset\<sp\> | `A = \emptyset` | $`A = \emptyset`$ | |
