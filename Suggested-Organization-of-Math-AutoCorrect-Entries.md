@@ -152,8 +152,8 @@
 | Matrix with Single Vertical Bars | \vmatrix | ⒱ | \vmatrix(a&b@c&d) | `\begin{vmatrix} a & b \\ c & d \end{vmatrix}` | $`\begin{vmatrix} a & b \\ c & d \end{vmatrix}`$ | Currently no AutoCorrect entry available. Can also type `24B1 Alt + X` |
 | Matrix with Double Vertical Bars | \Vmatrix | ⒩ | \Vmatrix(a&b@c&d) | `\begin{Vmatrix} a & b \\ c & d \end{Vmatrix}` | $`\begin{Vmatrix} a & b \\ c & d \end{Vmatrix}`$ | |
 | Vertical Bar/Determinant | \vert | \| | \vert A\vert | `\lvert A \rvert` | $`\lvert A \rvert`$ | Also available: `\|` (pipe character) |
-| Matrix Column Separator | & | & | a & b | `a & b` | | Basic operator; no AutoCorrect needed |
-| Matrix Row Separator | @ | @ | a@b | `\\` | | Basic operator; no AutoCorrect needed |
+| Matrix Column Separator | & | & | \matrix(a&b@c&d) |  | | Basic operator; no AutoCorrect needed |
+| Matrix Row Separator | @ | @ | \matrix(a&b@c&d) |  | | Basic operator; no AutoCorrect needed |
 
 ## Miscellaneous Common Symbols
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
