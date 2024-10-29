@@ -138,6 +138,7 @@
 | Approximately | \approx | ≈ | pH \approx 7 | `pH \approx 7` | $`pH \approx 7`$ | |
 | Plus or Minus | \pm | ± | 5 \pm 0.1 | `5 \pm 0.1` | $`5 \pm 0.1`$ | Can also type `+-` |
 | Degrees Celsius | \degc | ℃ | 25\degc | `25\,^{\circ}\mathrm{C}` | $`25\,^{\circ}\mathrm{C}`$ | |
+| Degrees Fahrenheit | \degf | ℉ | 25\degf | `25\,^{\circ}\mathrm{F}` | $`25\,^{\circ}\mathrm{F}`$ | |
 | Much Less Than | \ll | ≪ | m_e \ll m_p | `m_e \ll m_p` | $`m_e \ll m_p`$ | Can also type `<<` |
 | Much Greater Than | \gg | ≫ | F_g \gg F_e | `F_g \gg F_e` | $`F_g \gg F_e`$ | Can also type `>>` |
 
