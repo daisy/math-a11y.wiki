@@ -9,7 +9,7 @@
 ## Background and Need
 Math AutoCorrect in Word provides many codes for creating math expressions from the keyboard, but these codes can be challenging to find and use effectively. While these codes are powerful tools for entering mathematical expressions, their current documentation is difficult to navigate and not optimally organized for learning and reference.
 
-See [Microsoft support page on needs improvement](https://github.com/daisy/math-a11y/issues/12) for background information and discussion.
+See [Microsoft support page on needs improvement - Issue #12](https://github.com/daisy/math-a11y/issues/12) for background information and discussion.
 
 ## Implementation Approach
  - This page should create one list which is organized into categories indicating usage with the goal of making the commonly used Math AutoCorrect entries easier to find
