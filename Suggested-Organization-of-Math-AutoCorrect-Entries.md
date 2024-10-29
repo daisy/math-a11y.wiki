@@ -34,7 +34,7 @@
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Stacked fraction | / | | 6/3 | `\frac{6}{3}` | $`\frac{6}{3}`$ | Basic operator; no AutoCorrect needed |
-| Skewed (bi-level) fraction | \sdivide | | 6\sdivide\<sp\>3 | N/A | Cannot create this in LaTeX/MathML on this wiki |
+| Skewed (bi-level) fraction | \sdivide | | 6\sdivide\<sp\>3 | | N/A | Cannot create skewed fractions in the core LaTeX/on this wiki |
 | Linear fraction | \ldivide | | 6\ldivide\<sp\>3 | `6/3` | $`6/3`$ | |
 
 ## Numbers and Basic Functions
@@ -44,18 +44,18 @@
 | Cube Root | \cbrt | ∛ | \cbrt x | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
 | Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
 | Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
-| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: \oo |
+| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
 | Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
 
 ## Common Mathematical Relationships
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Equal | = | = | a = b | `a = b` | $`a = b`$ | Basic operator; no AutoCorrect needed |
-| Not Equal | \ne | ≠ | a \ne b | `a \neq b` | $`a \neq b`$ | Also available: \neq or /= |
+| Not Equal | \ne | ≠ | a \ne b | `a \neq b` | $`a \neq b`$ | Also available: `\neq` or `/=` |
 | Less Than | < | < | a < b | `a < b` | $`a < b`$ | Basic operator; no AutoCorrect needed |
 | Greater Than | > | > | a > b | `a > b` | $`a > b`$ | Basic operator; no AutoCorrect needed |
-| Less Than or Equal | \le | ≤ | a \le b | `a \leq b` | $`a \leq b`$ | Also available: \leq or <= |
-| Greater Than or Equal | \ge | ≥ | a \ge b | `a \geq b` | $`a \geq b`$ | Also available: \geq or >= |
+| Less Than or Equal | \le | ≤ | a \le b | `a \leq b` | $`a \leq b`$ | Also available: `\leq` or `<=` |
+| Greater Than or Equal | \ge | ≥ | a \ge b | `a \geq b` | $`a \geq b`$ | Also available: `\geq` or `>=` |
 | Approximately Equal | \approx | ≈ | a \approx b | `a \approx b` | $`a \approx b`$ | |
 | Proportional To | \propto | ∝ | a \propto b | `a \propto b` | $`a \propto b`$ | |
 
@@ -63,11 +63,11 @@
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Element Of | \in | ∈ | x \in A | `x \in A` | $`x \in A`$ | |
-| Not Element Of | \notin | ∉ | x \notin A | `x \notin A` | $`x \notin A`$ | Also available: /\in |
+| Not Element Of | \notin | ∉ | x \notin A | `x \notin A` | $`x \notin A`$ | Also available: `/\in` |
 | Subset of | \subset | ⊂ | A \subset B | `A \subset B` | $`A \subset B`$ | |
-|Superset of             | \supset      | A\supset\<sp\>B                | $`A \supset B`$                 |
-|Subset or equal to      | \subseteq    | A\subseteq\<sp\>B              | $`A \subseteq B`$               |
-|Superset or equal to    | \supseteq    | A\supseteq\<sp\>B              | $`A \supseteq B`$               |
+| Superset of             | \supset      | ⊃ | A\supset\<sp\>B | `A \supset B` | $`A \supset B`$ | |
+| Subset or equal to      | \subseteq    | ⊆ | A\subseteq\<sp\>B | `A \subseteq B` | $`A \subseteq B`$ | |
+| Superset or equal to    | \supseteq    | ⊇ | A\supseteq\<sp\>B | `A \supseteq B` | $`A \supseteq B`$ | |
 | Union | \cup | ∪ | A \cup B | `A \cup B` | $`A \cup B`$ | |
 | Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
 | And | \wedge | ∧ | P \wedge Q | `P \wedge Q` | $`P \wedge Q`$ | |
@@ -78,12 +78,12 @@
 ## Special Sets:
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Empty Set | \emptyset | ∅ | A = \emptyset | `A = \emptyset` | $`A = \emptyset`$ | |
-|Complex Numbers|\C|z\in\C|$`z\in\mathbb{C}`$|
-|Integers|\Z|n\in\Z\<sp\>|$`z\in\mathbb{Z}`$|
-|Natural numbers|\N|x\in\N|$`x\in\mathbb{N}`$|
-|Rational Numbers|\Q|q\in\Q\<sp\>|$`q\in\mathbb{Q}`$|
-|Real Numbers|\R|y\in\R\<sp\>|$`y\in\mathbb{R}`$|
+| Empty Set | \emptyset | ∅ | A = \emptyset\<sp\> | `A = \emptyset` | $`A = \emptyset`$ | |
+| Complex Numbers|\doubleC| ℂ | z\in\doubleC\<sp\>| `z\in\mathbb{C}` | $`z\in ℂ`$ | |
+| Integers|\doubleZ| ℤ | n\in\doubleZ\<sp\>| `z\in\mathbb{Z}` | $`z\in ℤ`$ | |
+| Natural numbers|\doubleN | ℕ | x\in\doubleN\<sp\>| `x\in\mathbb{N}` | $`x\in ℕ`$ | |
+| Rational Numbers|\doubleQ| ℚ | q\in\doubleQ\<sp\>| `q\in\mathbb{Q}` | $`q\in ℚ`$ | |
+| Real Numbers|\doubleR| ℝ | y\in\doubleR\<sp\> | `y\in\mathbb{R}` | $`y\in ℝ`$ | |
 
 ## Greek Letters (Common)
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -99,13 +99,13 @@
 | Phi | \phi | φ | \phi | `\phi` | $`\phi`$ | For angles |
 | Rho | \rho | ρ | \rho | `\rho` | $`\rho`$ | For density in physics |
 | Capital Sigma | \Sigma | Σ | \Sigma | `\Sigma` | $`\Sigma`$ | For summations |
-| Tau | \tau | τ | \tau | `\tau` | $`\tau`$ | |
+| Tau | \tau | τ | \tau | `\tau` | $`\tau`$ | Time constant, torque |
 | Theta | \theta | θ | \theta | `\theta` | $`\theta`$ | For angles |
 
 ## Calculus and Analysis
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Integral | \int | ∫ | \int f(x)dx | `\int f(x)dx` | $`\int f(x)dx`$ | |
+| Integral | \int | ∫ | \int_0^1 x^2 dx | `\int_0^1 x^2 dx` | $`\int_0^1 x^2 dx`$ | |
 | Double Integral | \iint | ∬ | \iint f(x,y)dxdy | `\iint f(x,y)dxdy` | $`\iint f(x,y)dxdy`$ | |
 | Partial Derivative | \partial | ∂ | \partial f/\partial x | `\frac{\partial f}{\partial x}` | $`\frac{\partial f}{\partial x}`$ | |
 | Sum | \sum | ∑ | \sum x_i | `\sum x_{i}` | $`\sum x_{i}`$ | |
@@ -117,20 +117,18 @@
 ## Vectors and Geometry
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Line Segment (overbar) | \overbar | \overbar(AB) | $$\overline{AB}$$ |
-| Line (left right arrow above) | \tvec | (AB)\tvec\<sp\>\<sp\> | $$\overleftrightarrow{AB}$$ |
+| Line Segment (overbar) | \overbar | \overbar(AB) | `\overline{AB}` | $`\overline{AB}`$ | |
+| Line (left right arrow above) | \tvec | (AB)\tvec\<sp\>\<sp\> | `\overleftrightarrow{AB}` | $`\overleftrightarrow{AB}`$ | |
 | Vector | \vec | ⃗ | \vec{v} | `\vec{v}` | $`\vec{v}`$ | Adds arrow accent to character |
-| Angle | \angle | ∠ | \angle ABC | `\angle ABC` | $`\angle ABC`$ | |
-|Right angle sign| 221f Alt+x | 221f Alt+x A | $$∟A$$ |
+| Angle sign | \angle | ∠ | \angle ABC | `\angle ABC` | $`\angle ABC`$ | |
+| Right angle sign | 221f Alt+x | ∟ | 221f Alt+x A | `∟A` | $`∟A`$ | Currently no AutoCorrect entry available |
 | Perpendicular | \perp | ⊥ | A \perp B | `A \perp B` | $`A \perp B`$ | |
-|Not perpendicular to|/\perp| \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | $$\overline{AB}\not\perp\overline{DF}$$ |
-
+| Not perpendicular to | /\perp | ⊥̸ | \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | `\overline{AB}\not\perp\overline{DF}` | $`\overline{AB}\not\perp\overline{DF}`$ | |
 | Parallel | \parallel | ∥ | A \parallel B | `A \parallel B` | $`A \parallel B`$ | |
-|Not parallel to|/\parallel|\overbar(AB)<sp>/\parallel<sp>\overbar(CD)|$`\overline{AB}\not\parallel\overline{CD}`$|
-
+| Not parallel to | /\parallel | ∦ | \overbar(AB)<sp>/\parallel<sp>\overbar(CD)|$`\overline{AB}\not\parallel\overline{CD}`$| |
 | Degree | \degree | ° | 90\degree | `90^\circ` | $`90^\circ`$ | |
 | Triangle | - | △ | △ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
-|Circle| 25ef Alt+x | 25ef Alt+x A | $$◯A$$ |
+| Circle | 25ef Alt+x | ◯ | 25ef Alt+x A | $`◯A`$ | Currently no AutoCorrect entry available |
 
 ## Chemistry and Physics
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -138,10 +136,10 @@
 | Right Arrow | \rightarrow | → | A \rightarrow B | `A \rightarrow B` | $`A \rightarrow B`$ | Also available: \to or -> |
 | Left Right Arrow | \leftrightarrow | ↔ | A \leftrightarrow B | `A \leftrightarrow B` | $`A \leftrightarrow B`$ | |
 | Approximately | \approx | ≈ | pH \approx 7 | `pH \approx 7` | $`pH \approx 7`$ | |
-| Plus or Minus | \pm | ± | 5 \pm 0.1 | `5 \pm 0.1` | $`5 \pm 0.1`$ | Can also type "+-" |
+| Plus or Minus | \pm | ± | 5 \pm 0.1 | `5 \pm 0.1` | $`5 \pm 0.1`$ | Can also type `+-` |
 | Degrees Celsius | \degc | ℃ | 25\degc | `25\,^{\circ}\mathrm{C}` | $`25\,^{\circ}\mathrm{C}`$ | |
-| Much Less Than | \ll | ≪ | m_e \ll m_p | `m_e \ll m_p` | $`m_e \ll m_p`$ | Can also type "<<" |
-| Much Greater Than | \gg | ≫ | F_g \gg F_e | `F_g \gg F_e` | $`F_g \gg F_e`$ | Can also type ">>" |
+| Much Less Than | \ll | ≪ | m_e \ll m_p | `m_e \ll m_p` | $`m_e \ll m_p`$ | Can also type `<<` |
+| Much Greater Than | \gg | ≫ | F_g \gg F_e | `F_g \gg F_e` | $`F_g \gg F_e`$ | Can also type `>>` |
 
 ## Matrix and Array Operations
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -157,11 +155,11 @@
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Therefore | \therefore | ∴ | A=B, \therefore B=A | `A=B,\ \therefore B=A` | $`A=B,\ \therefore B=A`$ | |
 | Because | \because | ∵ | \because A=B, B=C | `\because A=B,\ B=C` | $`\because A=B,\ B=C`$ | |
-| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: \oo |
+| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
 | Horizontal ellipsis centered vertically | \cdots | ⋯ | 1 + 2 + \cdots + n | `1 + 2 + \cdots + n` | $`1 + 2 + \cdots + n`$ | |
 | Vertical ellipsis centered horizontally | \vdots | ⋮ | \vdots | `\vdots` | $`\vdots`$ | |
 | Downward-slanting diagonal ellipsis | \ddots | ⋱ | \ddots | `\ddots` | $`\ddots`$ | |
-| General ellipsis (used in lists) | \dots | … | 1, 2, 3,\dots | `1, 2, 3,\dots` | $`1, 2, 3,\dots`$ | Also available: \ldots |
+| General ellipsis (used in lists) | \dots | … | 1, 2, 3,\dots | `1, 2, 3,\dots` | $`1, 2, 3,\dots`$ | Also available: `\ldots` |
 
 
 ## Related pages
