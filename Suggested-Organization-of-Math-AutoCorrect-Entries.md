@@ -7,15 +7,24 @@
  - Get speech text from MathCAT ClearSpeak Verbose for each example
 
 ## Background and Need
- - See [Microsoft support page on needs improvement](https://github.com/daisy/math-a11y/issues/12) for background information and discussion.
+Math AutoCorrect in Word provides many codes for creating math expressions from the keyboard, but these codes can be challenging to find and use effectively. While these codes are powerful tools for entering mathematical expressions, their current documentation is difficult to navigate and not optimally organized for learning and reference.
+
+See [Microsoft support page on needs improvement](https://github.com/daisy/math-a11y/issues/12) for background information and discussion.
+
 ## Implementation Approach
  - This page should create one list which is organized into categories indicating usage with the goal of making the commonly used Math AutoCorrect entries easier to find
  - The symbols by grade listing page is documentation what would specifically be created to support TVI's, and not for Microsoft. The page with that effort has been moved to [Math AutoCorrect Entries Organized by Grade Level](https://github.com/daisy/math-a11y/wiki/Math-AutoCorrect-Entries-Organized-by-Grade-Level)
 
 # List of Commonly Used Math AutoCorrect Entries in Word 365
+## How to Use This Guide
+This reference organizes Math AutoCorrect entries by mathematical category to help you quickly find the codes you need. Each section contains commonly used symbols within that area of mathematics. The examples show basic usage patterns that you can adapt for your needs.
+
+For teachers and students: Start with the Basic Arithmetic Operations and Common Mathematical Relationships sections. Other sections can be explored as needed for your specific subject area.
+
 ## Notes:
 - **Important**: The codes are case-sensitive.
 - When spaces are important in the UnicodeMath examples provided below, a space is represented by the characters \<sp\>. 
+- You can find these Math AutoCorrect codes directly in Microsoft Word: Open the Equation Toolbar > Expand the Conversions menu > View Equations Options > Select the "Math AutoCorrect" tab.
 - See [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical)) for a complete list of the Math AutoCorrect entries found in Microsoft Word 365 (sorted alphabetically by keyword).
 - For information on inserting a symbol that does not have a Math AutoCorrect entry, see [Insert a check mark or other symbol](https://support.microsoft.com/en-us/office/insert-a-symbol-09b3d8e6-cd92-423a-9f5e-7f813e7e4b9e).
 
