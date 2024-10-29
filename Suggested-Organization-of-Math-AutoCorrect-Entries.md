@@ -146,7 +146,11 @@
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Bare Matrix | \matrix | ■ | \matrix(a&b@c&d) | `\begin{matrix} a & b \\ c & d \end{matrix}` | $`\begin{matrix} a & b \\ c & d \end{matrix}`$ | |
+| Matrix with Square Brackets | \bmatrix | ⓢ | \bmatrix(a&b@c&d) | `\begin{bmatrix} a & b \\ c & d \end{bmatrix}` | $`\begin{bmatrix} a & b \\ c & d \end{bmatrix}`$ | Currently no AutoCorrect entry available. Can also type `24E2 Alt + X` |
+| Matrix with Curly Braces | \Bmatrix | Ⓢ | \Bmatrix(a&b@c&d) | `\begin{Bmatrix} a & b \\ c & d \end{Bmatrix}` | $`\begin{Bmatrix} a & b \\ c & d \end{Bmatrix}`$ | Currently no AutoCorrect entry available. Can also type `24C8 Alt + X` |
 | Matrix with Parentheses | \pmatrix | ⒨ | \pmatrix(a&b@c&d) | `\begin{pmatrix} a & b \\ c & d \end{pmatrix}` | $`\begin{pmatrix} a & b \\ c & d \end{pmatrix}`$ | |
+| Matrix with Single Vertical Bars | \vmatrix | ⒱ | \vmatrix(a&b@c&d) | `\begin{vmatrix} a & b \\ c & d \end{vmatrix}` | $`\begin{vmatrix} a & b \\ c & d \end{vmatrix}`$ | Currently no AutoCorrect entry available. Can also type `24B1 Alt + X` |
+| Matrix with Double Vertical Bars | \Vmatrix | ⒩ | \Vmatrix(a&b@c&d) | `\begin{Vmatrix} a & b \\ c & d \end{Vmatrix}` | $`\begin{Vmatrix} a & b \\ c & d \end{Vmatrix}`$ | |
 | Vertical Bar/Determinant | \vert | \| | \vert A\vert | `\lvert A \rvert` | $`\lvert A \rvert`$ | Also available: `\|` (pipe character) |
 | Matrix Column Separator | & | & | a & b | `a & b` | | Basic operator; no AutoCorrect needed |
 | Matrix Row Separator | @ | @ | a@b | `\\` | | Basic operator; no AutoCorrect needed |
