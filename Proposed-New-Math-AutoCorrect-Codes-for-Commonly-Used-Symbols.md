@@ -50,8 +50,8 @@ The additions proposed should:
 
 ## How to Read These Tables
 Each section contains a table organizing proposed new Math AutoCorrect entries by mathematical category. The tables have six columns:
-1. Symbol - The mathematical symbol
-2. Name - Description of the symbol
+1. Name - Description of the symbol
+2. Symbol - The mathematical symbol
 3. Unicode Hex Value - The Unicode hexadecimal value for the symbol
 4. Existing Entries(s) - Current AutoCorrect entries(s) if any exist, or "None" if the symbol has no current AutoCorrect entry
 5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry(s), shown in `backticks`
@@ -60,68 +60,68 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 Multiple proposed codes for a single symbol are separated by commas.
 
 ## Currency and Basic Numbers
-|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|------|----|----|----------------|---------------------|-----|
-|¢|Cents sign|U+00A2|None|`\cents`|Commonly used to help young students understand money-related arithmetic.|
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Cents sign|¢|U+00A2|None|`\cents`|Commonly used to help young students understand money-related arithmetic.|
 
 ## Geometry and Measurement
-|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|------|----|----|----------------|---------------------|-----|
-|◯|Circle|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
-|$`\overleftrightarrow{AB}`$|Line|N/A|None|`\line`|Uses the \tvec command.|
-|∡|Measured angle|U+2221|None|`\measangle`, `\measuredangle`||
-|⦜|Right angle|U+299C|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
-|△|Triangle|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
-|∦|Not parallel|U+2226|`/\parallel`|`\notparallel`||
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Circle|◯|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
+|Line|$`\overleftrightarrow{AB}`$|N/A|None|`\line`|Uses the \tvec command.|
+|Measured angle|∡|U+2221|None|`\measangle`, `\measuredangle`||
+|Right angle|⦜|U+299C|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
+|Triangle|△|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
+|Not parallel|∦|U+2226|`/\parallel`|`\notparallel`||
 
 ## Inequalities and Relations
-|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|------|----|----|----------------|---------------------|-----|
-|≮|Not less than|U+226E|`/<`|`\notless`, `\notlt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|≯|Not greater than|U+226F|`/>`|`\notgreater`, `\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|≰|Neither less than nor equal to|U+2270|`/\le`|`\notleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|≱|Neither greater than nor equal to|U+2271|`/\ge`|`\notgeq`, `\notge`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|≫|Must greater than|U+226B|`\gg`|`\muchgreater`||
-|≪|Must less than|U+226A|`\ll`|`\muchless`||
-|≉|Not almost equal to|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|≢|Not congruent to|U+2247|`/\cong`|`\notcong`||
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Not less than|≮|U+226E|`/<`|`\notless`, `\notlt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not greater than|≯|U+226F|`/>`|`\notgreater`, `\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither less than nor equal to|≰|U+2270|`/\le`|`\notleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\notgeq`, `\notge`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Must greater than|≫|U+226B|`\gg`|`\muchgreater`||
+|Must less than|≪|U+226A|`\ll`|`\muchless`||
+|Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not congruent to|≢|U+2247|`/\cong`|`\notcong`||
 
 ## Set Theory
-|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|------|----|----|----------------|---------------------|-----|
-|⊄|Not a subset of|U+2284|`/\subset`|`\notsubset`||
-|⊅|Not a superset of|U+2285|`/\superset`|`\notsuperset`||
-|⊈|Neither a subset of nor equal to|U+2288|`/\subseteq`|`\notsubseteq`||
-|⊉|Neither a superset of nor equal to|U+2289|`/\superseteq`|`\notsuperseteq`||
-|⊊|Subset of with not equal to|U+228A|`/\subseteq`|`\subsetnoteq`||
-|⊋|Superset of with not equal to|U+228B|`/\superseteq`|`\supersetnoteq`||
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Not a subset of|⊄|U+2284|`/\subset`|`\notsubset`||
+|Not a superset of|⊅|U+2285|`/\superset`|`\notsuperset`||
+|Neither a subset of nor equal to|⊈|U+2288|`/\subseteq`|`\notsubseteq`||
+|Neither a superset of nor equal to|⊉|U+2289|`/\superseteq`|`\notsuperseteq`||
+|Subset of with not equal to|⊊|U+228A|`/\subseteq`|`\subsetnoteq`||
+|Superset of with not equal to|⊋|U+228B|`/\superseteq`|`\supersetnoteq`||
 
 ## Number Theory
-|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|------|----|----|----------------|---------------------|-----|
-|∣|Divides; is divisible by|U+2223|`\mid`|`\divide`, `\divides`|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing `\mid` code.|
-|∤|Does not divide; is not divisible by|U+2224|None|`\notdivide`, `/\divide`, `/\divides`||
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Divides; is divisible by|∣|U+2223|`\mid`|`\divide`, `\divides`|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing `\mid` code.|
+|Does not divide; is not divisible by|∤|U+2224|None|`\notdivide`, `/\divide`, `/\divides`||
 
 ## Logic Operations
-|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|------|----|----|----------------|---------------------|-----|
-|∧|Conjunction (AND), logical AND|U+2227|`\vee`|`\and`, `\land`||
-|∨|Disjunction (OR), logical OR|U+2228|`\wedge`|`\or`, `\lor`||
-|⊼|Not AND (NAND)|U+22BC|None|`\nand`||
-|⊽|Not OR (NOR)|U+22BD|None|`\nor`||
-|⊕|Exclusive OR (XOR)|U+2295|`\oplus`|`\xor`||
-|⊙|Exclusive NOR (XNOR)|U+2299|`\odot`|`\xnor`||
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Conjunction (AND), logical AND|∧|U+2227|`\vee`|`\and`, `\land`||
+|Disjunction (OR), logical OR|∨|U+2228|`\wedge`|`\or`, `\lor`||
+|Not AND (NAND)|⊼|U+22BC|None|`\nand`||
+|Not OR (NOR)|⊽|U+22BD|None|`\nor`||
+|Exclusive OR (XOR)|⊕|U+2295|`\oplus`|`\xor`||
+|Exclusive NOR (XNOR)|⊙|U+2299|`\odot`|`\xnor`||
 
 ## Logic Proofs and Reasoning
-|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|------|----|----|----------------|---------------------|-----|
-|⊢|Proves|U+22A2|`\vdash`|`\proves`||
-|⊤|Tautology (Always True)|U+22A4|`\top`|`\tautology`||
-|⊥|Contradiction (Always False)|U+22A5|`\bot`|`\false`, `\contradiction`||
-|→|Implication (If...then)|U+2192|`\rightarrow`|`\implication`||
-|↔|Biconditional (If and only if)|U+2194|`\leftrightarrow`|`\biconditional`||
-|⊩|Forces|U+22A9|None|`\forces`||
-|⊨|Entailment|U+22A8|`\models`|`\entailment`, `\true`||
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Proves|⊢|U+22A2|`\vdash`|`\proves`||
+|Tautology (Always True)|⊤|U+22A4|`\top`|`\tautology`||
+|Contradiction (Always False)|⊥|U+22A5|`\bot`|`\false`, `\contradiction`||
+|Implication (If...then)|→|U+2192|`\rightarrow`|`\implication`||
+|Biconditional (If and only if)|↔|U+2194|`\leftrightarrow`|`\biconditional`||
+|Forces|⊩|U+22A9|None|`\forces`||
+|Entailment|⊨|U+22A8|`\models`|`\entailment`, `\true`||
 
 
 
