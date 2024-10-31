@@ -1,3 +1,5 @@
+# Note: Work in Progress - not a finalized document
+
 # Relevant Discussions
 This page is the product of the following two discussions:
 - [Let's Generate a List of Aliases for Existing Math AutoCorrect Codes](https://github.com/daisy/math-a11y/discussions/25)
@@ -59,20 +61,29 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 
 Multiple proposed codes for a single symbol are separated by commas.
 
-## Currency and Basic Numbers
+## Currency Symbols
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
 |Cents sign|¢|U+00A2|None|`\cents`|Commonly used to help young students understand money-related arithmetic.|
+
+#Numbers
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating`, `\repeat`|Common in early algebra; current codes don't reflect mathematical meaning|
 
 ## Geometry and Measurement
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
 |Circle|◯|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
 |Line|$`\overleftrightarrow{AB}`$|N/A|None|`\line`|Uses the \tvec command.|
+|Ray|→|N/A|`\vec`|`\ray`|Students learn rays before vectors; current code creates unnecessary cognitive load|
+|Segment|‾|N/A|`\overbar`, `\overline`|`\seg`, `\segment`|Direct connection to mathematical terminology|
 |Measured angle|∡|U+2221|None|`\measangle`, `\measuredangle`||
 |Right angle|⦜|U+299C|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
 |Triangle|△|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
 |Not parallel|∦|U+2226|`/\parallel`|`\notparallel`||
+|Ray|→|N/A|`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
+|Arc|⌢|U+2322|`\overparen`|`\arc`|Current code reflects shape rather than mathematical meaning; new code matches standard geometric terminology and verbal expression|
 
 ## Inequalities and Relations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -86,6 +97,12 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Not congruent to|≢|U+2247|`/\cong`|`\notcong`||
 
+## Integration
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Double integral|∬|N/A|`\iint`|`\doubleint`|More intuitive than repeating the letter|
+|Triple integral|∭|N/A|`\iiint`|`\tripleint`|More intuitive than repeating the letter|
+
 ## Set Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
@@ -95,6 +112,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Neither a superset of nor equal to|⊉|U+2289|`/\superseteq`|`\notsuperseteq`||
 |Subset of with not equal to|⊊|U+228A|`/\subseteq`|`\subsetnoteq`||
 |Superset of with not equal to|⊋|U+228B|`/\superseteq`|`\supersetnoteq`||
+|Belongs to; Element of|∈|N/A|`\in`|`\belongs`, `\memberof`|These alternatives match how the symbol is commonly read aloud in education|
+|Contains as member|∋|N/A|`\ni`|`\contains`|Current `\ni` code is counterintuitive; new code matches verbal description|
+|Element of; belongs to|∈|U+2208|`\in`|`\belongs`, `\memberof`|Current code doesn't reflect how the symbol is commonly read aloud ("belongs to" or "is a member of"). New alternatives match verbal expression.|
+|Contains as member|∋|U+220B|`\ni`|`\contains`|Current code (`\ni`) is counterintuitive as it could be read as "not in". New code matches how the symbol is verbally expressed ("contains as a member").|
 
 ## Number Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -122,7 +143,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Biconditional (If and only if)|↔|U+2194|`\leftrightarrow`|`\biconditional`||
 |Forces|⊩|U+22A9|None|`\forces`||
 |Entailment|⊨|U+22A8|`\models`|`\entailment`, `\true`||
-
+|For all|∀|N/A|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
+|There exists|∃|N/A|`\exists`|`\forsome`|Matches common verbal description|
 
 
 
