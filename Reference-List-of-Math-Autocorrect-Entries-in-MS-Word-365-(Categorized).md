@@ -1,3 +1,5 @@
+Note: There is a version of this information organized alphabetically by AutoCorrect keyword: [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
+
 # Table of Contents
 1. [Math AutoComplete Codes](#math-autocomplete-codes)
    - [Greek Letters](#greek-letters)
