@@ -3,6 +3,8 @@
 2. [Math AutoReplace Shortcuts](#math-autoreplace-shortcuts)
 3. [Math Font AutoCorrect Codes](#math-fonts-autocorrect-codes)
 
+**Note**: There is a version of this information organized by category: [Reference List of Math Autocorrect Entries in MS Word 365 (Categorized)](https://github.com/daisy/math-a11y/wiki/Reference-List-of-Math-Autocorrect-Entries-in-MS-Word-365-(Categorized))
+
 # Math AutoComplete Codes
 |Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
 |-------------|-------|-|--------|-------|-----------|
