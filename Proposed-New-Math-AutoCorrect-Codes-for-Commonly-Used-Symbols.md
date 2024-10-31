@@ -82,8 +82,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Right angle|⦜|U+299C|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
 |Triangle|△|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
 |Not parallel|∦|U+2226|`/\parallel`|`\notparallel`||
-|Ray|→|N/A|`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
-|Arc|⌢|U+2322|`\overparen`|`\arc`|Current code reflects shape rather than mathematical meaning; new code matches standard geometric terminology and verbal expression|
+|Ray|→|U+20D7 |`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
+|Arc|⌢|U+23DC |`\overparen`|`\arc`|Current code reflects shape rather than mathematical meaning; new code matches standard geometric terminology and verbal expression|
 
 ## Inequalities and Relations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -100,8 +100,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Integration
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Double integral|∬|N/A|`\iint`|`\doubleint`|More intuitive than repeating the letter|
-|Triple integral|∭|N/A|`\iiint`|`\tripleint`|More intuitive than repeating the letter|
+|Double integral|∬|U+222C |`\iint`|`\doubleint`|More intuitive than repeating the letter|
+|Triple integral|∭|U+222D |`\iiint`|`\tripleint`|More intuitive than repeating the letter|
 
 ## Set Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -112,8 +112,6 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Neither a superset of nor equal to|⊉|U+2289|`/\superseteq`|`\notsuperseteq`||
 |Subset of with not equal to|⊊|U+228A|`/\subseteq`|`\subsetnoteq`||
 |Superset of with not equal to|⊋|U+228B|`/\superseteq`|`\supersetnoteq`||
-|Belongs to; Element of|∈|N/A|`\in`|`\belongs`, `\memberof`|These alternatives match how the symbol is commonly read aloud in education|
-|Contains as member|∋|N/A|`\ni`|`\contains`|Current `\ni` code is counterintuitive; new code matches verbal description|
 |Element of; belongs to|∈|U+2208|`\in`|`\belongs`, `\memberof`|Current code doesn't reflect how the symbol is commonly read aloud ("belongs to" or "is a member of"). New alternatives match verbal expression.|
 |Contains as member|∋|U+220B|`\ni`|`\contains`|Current code (`\ni`) is counterintuitive as it could be read as "not in". New code matches how the symbol is verbally expressed ("contains as a member").|
 
