@@ -46,69 +46,83 @@ The additions proposed should:
  - Follow consistent naming patterns
  - Prioritize clarity over brevity
 
+# Proposed New Math AutoCorrect Entries for Commonly Used Symbols
 
-# Proposed New Math AutoCorrect Codes
+## How to Read These Tables
+Each section contains a table organizing proposed new Math AutoCorrect entries by mathematical category. The tables have six columns:
+1. Symbol - The mathematical symbol
+2. Name - Description of the symbol
+3. Unicode Hex Value - The Unicode hexadecimal value for the symbol
+4. Existing Entries(s) - Current AutoCorrect entries(s) if any exist, or "None" if the symbol has no current AutoCorrect entry
+5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry(s), shown in `backticks`
+6. Notes - Additional context or important information
+
+Multiple proposed codes for a single symbol are separated by commas.
+
 ## Currency and Basic Numbers
-|Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
-| -- | -- | -- | -- | -- |
-|Cents sign| ¢ | a2 Alt + x | \cents |Commonly used to help young students understand money-related arithmetic.|
+|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|------|----|----|----------------|---------------------|-----|
+|¢|Cents sign|U+00A2|None|`\cents`|Commonly used to help young students understand money-related arithmetic.|
 
 ## Geometry and Measurement
-|Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
-| -- | -- | -- | -- | -- |
-|Circle | ◯ | 25ef Alt + x | \circle | The circle symbol at the left is larger than the letter    O, but could possibly be confused with the letter O. Note that the command \odot    produces a circle symbol with a dot inside, &#x2299;, which is read as “circle dot operator.”|
-|Line | $`\overleftrightarrow{AB}`$  | (AB)\tvec\<sp>\<sp><hr>Use the Accent category of the equation toolbar. | \line | Kudos to Brian for the tip on using the \tvec command! <br>Note that \overbar and \overline instead produce a segment symbol above the letters without arrows on each end, like &#x203E; .|
-|Measured angle | &#x2221;  | 2221 Alt + x | \measangle<br>\measuredangle |  
-|Right angle | ⦜ | 299c Alt + x | \rightangle <br>\90angle | This symbol does not seem to appear in any of the galleries of Word’s equation toolbar.|
-|Triangle | △ | 25b3 Alt + x | \triangle | This is read as “white up-pointing triangle.”|
-|Not parallel | &#x2226;  | 2226 Alt + x <hr>/\parallel| \notparallel |  
+|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|------|----|----|----------------|---------------------|-----|
+|◯|Circle|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
+|$`\overleftrightarrow{AB}`$|Line|N/A|None|`\line`|Uses the \tvec command.|
+|∡|Measured angle|U+2221|None|`\measangle`, `\measuredangle`||
+|⦜|Right angle|U+299C|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
+|△|Triangle|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
+|∦|Not parallel|U+2226|`/\parallel`|`\notparallel`||
 
 ## Inequalities and Relations
-|Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
-| -- | -- | -- | -- | -- |
-|Not less than | &#x226E;  | 226e Alt + x<hr>/< | \notless<br>\notlt| The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not greater than | &#x226F;  | 226f Alt + x<hr>/> | \notgreater<br>\notgt| The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither less than nor equal to | &#x2270;  | 2270 Alt + x <hr>/\le| \notleq<br> \notle | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither greater than nor equal to | &#x2271;  | 2271 Alt + x<hr>/\ge | \notgeq<br> \notge| The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Must greater than| &#x226B; | \gg | \muchgreater ||
-|Must less than| &#x226A; | \ll | \muchless ||
-|Not almost equal to | &#x2249;  | 2249 Alt + x<hr>/\approx | \notapprox | The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not congruent to |  &#x2247; | 2247 Alt + x <hr>/\cong| \notcong |  
+|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|------|----|----|----------------|---------------------|-----|
+|≮|Not less than|U+226E|`/<`|`\notless`, `\notlt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|≯|Not greater than|U+226F|`/>`|`\notgreater`, `\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|≰|Neither less than nor equal to|U+2270|`/\le`|`\notleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|≱|Neither greater than nor equal to|U+2271|`/\ge`|`\notgeq`, `\notge`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|≫|Must greater than|U+226B|`\gg`|`\muchgreater`||
+|≪|Must less than|U+226A|`\ll`|`\muchless`||
+|≉|Not almost equal to|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|≢|Not congruent to|U+2247|`/\cong`|`\notcong`||
 
 ## Set Theory
-|Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
-| -- | -- | -- | -- | -- |
-|Not a subset of | &#x2284;  | 2284 Alt + x <hr>/\subset| \notsubset |  
-|Not a superset of | &#x2285;  | 2285 Alt + x<hr>/\superset | \notsuperset |  
-|Neither a subset of nor equal to | &#x2288; | 2288 Alt + x <hr>/\subseteq | \notsubseteq |  
-|Neither a superset of nor equal to | &#x2289;  | 2289 Alt + x <hr>/\superseteq| \notsuperseteq|  
-|Subset of with not equal to | &#x228a; | 228a Alt + x <hr>/\subseteq | \subsetnoteq|  
-|Superset of with not equal to | &#x228b;  | 228b Alt + x <hr>/\superseteq| \supersetnoteq|  
+|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|------|----|----|----------------|---------------------|-----|
+|⊄|Not a subset of|U+2284|`/\subset`|`\notsubset`||
+|⊅|Not a superset of|U+2285|`/\superset`|`\notsuperset`||
+|⊈|Neither a subset of nor equal to|U+2288|`/\subseteq`|`\notsubseteq`||
+|⊉|Neither a superset of nor equal to|U+2289|`/\superseteq`|`\notsuperseteq`||
+|⊊|Subset of with not equal to|U+228A|`/\subseteq`|`\subsetnoteq`||
+|⊋|Superset of with not equal to|U+228B|`/\superseteq`|`\supersetnoteq`||
 
 ## Number Theory
-|Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
-| -- | -- | -- | -- | -- |
-|Divides; is divisible by | &#x2223; | 2223 Alt + x<hr>/mid|\divide<br>\divides|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing \mid code. It avoids conflicts with existing codes (like \div for division).|
-|Does not divide; is not divisible by | &#x2224;  | 2224 Alt + x | \notdivide<br>/\divide<br>/\divides | | 
+|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|------|----|----|----------------|---------------------|-----|
+|∣|Divides; is divisible by|U+2223|`\mid`|`\divide`, `\divides`|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing `\mid` code.|
+|∤|Does not divide; is not divisible by|U+2224|None|`\notdivide`, `/\divide`, `/\divides`||
 
 ## Logic Operations
-|Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
-| -- | -- | -- | -- | -- |
-|Conjunction (AND), logical AND | &#x2227; | \vee  |\and<br>\land||
-|Disjunction (OR), logical OR | &#x2228; | \wedge |\or<br>\lor||
-|Not AND (NAND)| &#x22bc; | 22bc Alt + x | \nand | |
-|Not OR (NOR)| &#x22bd; | 22bd Alt + x | \nor ||
-|Exclusive OR (XOR) | &#x2295; | \oplus | \xor ||
-|Exclusive NOR (XNOR)| &#x2299; | \odot | \xnor ||
+|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|------|----|----|----------------|---------------------|-----|
+|∧|Conjunction (AND), logical AND|U+2227|`\vee`|`\and`, `\land`||
+|∨|Disjunction (OR), logical OR|U+2228|`\wedge`|`\or`, `\lor`||
+|⊼|Not AND (NAND)|U+22BC|None|`\nand`||
+|⊽|Not OR (NOR)|U+22BD|None|`\nor`||
+|⊕|Exclusive OR (XOR)|U+2295|`\oplus`|`\xor`||
+|⊙|Exclusive NOR (XNOR)|U+2299|`\odot`|`\xnor`||
 
 ## Logic Proofs and Reasoning
-|Name | Symbol | Keystrokes to produce the symbol | Recommended autocorrect code(s) | Notes |
-| -- | -- | -- | -- | -- |
-|Proves| &#x22a2; | \vdash | \proves ||
-|Tautology (Always True)| &#x22a4; | \top | \tautology ||
-|Contradiction (Always False| &#x22a5; | \bot |\false<br>\contradiction ||
-|Implication (If...then)| &#x2192; | \rightarrow | \implication ||
-|Biconditional (If and only if)| &#x2194; | \leftrightarrow | \biconditional ||
-|Forces| &#x22a9; | 22a9 Alt + x | \forces ||
-|Entailment| &#x22a8; | \models | \entailment <br>\true||
+|Symbol|Name|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|------|----|----|----------------|---------------------|-----|
+|⊢|Proves|U+22A2|`\vdash`|`\proves`||
+|⊤|Tautology (Always True)|U+22A4|`\top`|`\tautology`||
+|⊥|Contradiction (Always False)|U+22A5|`\bot`|`\false`, `\contradiction`||
+|→|Implication (If...then)|U+2192|`\rightarrow`|`\implication`||
+|↔|Biconditional (If and only if)|U+2194|`\leftrightarrow`|`\biconditional`||
+|⊩|Forces|U+22A9|None|`\forces`||
+|⊨|Entailment|U+22A8|`\models`|`\entailment`, `\true`||
+
+
+
 
