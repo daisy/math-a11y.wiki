@@ -2,7 +2,9 @@
 This page is the product of the following two discussions:
 - [Let's Generate a List of Aliases for Existing Math AutoCorrect Codes](https://github.com/daisy/math-a11y/discussions/25)
 - [Let's Generate a List of Missing Math AutoCorrect Codes for Commonly Used Symbols](https://github.com/daisy/math-a11y/discussions/26)
+
 For reference, there is a complete list of the MathAutoCorrect shortcodes in MS Word 365 in the wiki: [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
+
 # Background and Need
 The Microsoft Word Equation Editor's UnicodeMath linear input system, with its AutoCorrect short codes, is a crucial tool for users who rely on screen readers to create and edit mathematical content. While the existing system of short codes is comprehensive, many of these codes were designed to reflect the visual appearance of symbols (e.g., \cup for union, \cap for intersection) rather than their mathematical meaning. This creates unnecessary cognitive load for several key user groups:
 
