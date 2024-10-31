@@ -16,22 +16,22 @@ The Microsoft Word Equation Editor's UnicodeMath linear input system, with its A
 The goal of this page is to enhance math accessibility through intuitive Math AutoCorrect short codes. While the existing codes are maintained for users who prefer them, these additional short codes provide many benefits:
 
 1. Improved Accessibility
- - Provides meaning-based alternatives to shape-based codes
- - Aligns with how mathematical concepts are verbalized by screen readers
- - Reduces the need to memorize non-intuitive symbol names
+   - Provides meaning-based alternatives to shape-based codes
+   - Aligns with how mathematical concepts are verbalized by screen readers
+   - Reduces the need to memorize non-intuitive symbol names
 
 2. Enhanced Learning Support
- - Matches the language used in classroom instruction
- - Reflects how concepts are explained in textbooks
+   - Matches the language used in classroom instruction
+   - Reflects how concepts are explained in textbooks
 
 3. Increased Efficiency
- - Offers intuitive alternatives that are easier to remember
- - Reduces the need to consult documentation
+   - Offers intuitive alternatives that are easier to remember
+   - Reduces the need to consult documentation
 
 4. Better User Experience
- - Provides clear, purpose-driven alternatives (e.g., \union vs \cup)
- - Improves consistency with mathematical terminology
- - Supports both novice and advanced users
+   - Provides clear, purpose-driven alternatives (e.g., \union vs \cup)
+   - Improves consistency with mathematical terminology
+   - Supports both novice and advanced users
 
 # Implementation Approach
 The additions proposed should:
