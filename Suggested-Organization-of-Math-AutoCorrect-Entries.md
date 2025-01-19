@@ -124,6 +124,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Limit | lim | lim | lim_{x\to\infty} | `\lim_{x \to \infty}` | $`\lim_{x \to \infty}`$ | Text function; no AutoCorrect needed |
 | To; right arrow | \to | → | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
+| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
 | Prime | \prime | ' | f\prime(x) | `f'(x)` | $`f'(x)`$ | |
 | Double prime | \pprime | ″ | f\pprime(x) | `f''(x)` | $`f''(x)`$ | |
 | Triple prime | \ppprime | ‴ | f\ppprime(x) | `f'''(x)` | $`f'''(x)`$ | |
