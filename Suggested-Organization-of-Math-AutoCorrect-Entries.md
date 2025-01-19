@@ -33,8 +33,8 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Addition | + | + | a+b | `a + b` | $`a + b`$ | Basic operator; no AutoCorrect needed |
 | Subtraction/Minus | - | − | a-b | `a - b` | $`a - b`$ | Basic operator; no AutoCorrect needed |
-| Multiplication (dot) | \cdot | ⋅ | a \cdot b | `a \cdot b` | $`a \cdot b`$ | |
-| Multiplication (times) | \times | × | a \times b | `a \times b` | $`a \times b`$ | |
+| Multiplication (dot) | \cdot | ⋅ | a \cdot\<sp\>b | `a \cdot b` | $`a \cdot b`$ | |
+| Multiplication (times) | \times | × | a \times\<sp\>b | `a \times b` | $`a \times b`$ | |
 | Division sign | \div | ÷ | 6\div\<sp\>3 | `6\div 3` | $`6\div 3`$ | |
 | Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
 | Plus or Minus | \pm | ± | a\pm\<sp\>b | `a \pm b` | $`a \pm b`$ | Can also type `+-` |
