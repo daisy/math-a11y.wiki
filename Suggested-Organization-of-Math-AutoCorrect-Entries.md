@@ -45,6 +45,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
 | Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
 | Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
+| Pi | \pi | π | \pi | `\pi` | $`\pi`$ | For circles and trigonometry |
 | Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
 | Composed with | \circ | ∘ | (f\circ\<sp\>g)(x) | `(f\circ g)(x)` | $`(f\circ g)(x)`$ | |
 
