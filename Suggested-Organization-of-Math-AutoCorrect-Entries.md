@@ -28,17 +28,25 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 - See [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical)) for a complete list of the Math AutoCorrect entries found in Microsoft Word 365 (sorted alphabetically by keyword).
 - For information on inserting a symbol that does not have a Math AutoCorrect entry, see [Insert a check mark or other symbol](https://support.microsoft.com/en-us/office/insert-a-symbol-09b3d8e6-cd92-423a-9f5e-7f813e7e4b9e).
 
-## Basic Arithmetic Operations 
+## Basic Symbols and Operations 
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Addition | + | + | a + b | `a + b` | $`a + b`$ | Basic operator; no AutoCorrect needed |
-| Subtraction/Minus | - | − | a - b | `a - b` | $`a - b`$ | Basic operator; no AutoCorrect needed |
+| Addition | + | + | a+b | `a + b` | $`a + b`$ | Basic operator; no AutoCorrect needed |
+| Subtraction/Minus | - | − | a-b | `a - b` | $`a - b`$ | Basic operator; no AutoCorrect needed |
 | Multiplication (dot) | \cdot | ⋅ | a \cdot b | `a \cdot b` | $`a \cdot b`$ | |
 | Multiplication (times) | \times | × | a \times b | `a \times b` | $`a \times b`$ | |
 | Division sign | \div | ÷ | 6\div\<sp\>3 | `6\div 3` | $`6\div 3`$ | |
 | Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
-| Plus or Minus | \pm | ± | a \pm b | `a \pm b` | $`a \pm b`$ | Can also type `+-` |
-| Minus or Plus | \mp | ∓ | a \mp b | `a \mp b` | $`a \mp b`$ | Can also type `-+` |
+| Plus or Minus | \pm | ± | a\pm\<sp\>b | `a \pm b` | $`a \pm b`$ | Can also type `+-` |
+| Minus or Plus | \mp | ∓ | a\mp\<sp\>b | `a \mp b` | $`a \mp b`$ | Can also type `-+` |
+| Square Root | \sqrt | √ | \sqrt\<sp\>x | `\sqrt{x}` | $`\sqrt{x}`$ | |
+| Cube Root | \cbrt | ∛ | \cbrt\<sp\>x | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
+| Fourth Root | \qdrt | ∜ | \qdrt\<sp\>x | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
+| Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
+| Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
+| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
+| Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
+| Composed with | \circ | ∘ | (f\circ\<sp\>g)(x) | `(f\circ g)(x)` | $`(f\circ g)(x)`$ | |
 
 ## Fractions
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -46,18 +54,6 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Stacked fraction | / | | 6/3 | `\frac{6}{3}` | $`\frac{6}{3}`$ | Basic operator; no AutoCorrect needed |
 | Skewed (bi-level) fraction | \sdivide | | 6\sdivide\<sp\>3 | | N/A | Cannot create skewed fractions in the core LaTeX/on this wiki |
 | Linear fraction | \ldivide | | 6\ldivide\<sp\>3 | `6/3` | $`6/3`$ | |
-
-## Numbers and Basic Functions
-| Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
-|-------------|---------|---------|---------------|------------------|----------------|--------|
-| Square Root | \sqrt | √ | \sqrt x | `\sqrt{x}` | $`\sqrt{x}`$ | |
-| Cube Root | \cbrt | ∛ | \cbrt x | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
-| Fourth Root | \qdrt | ∜ | \qdrt x | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
-| Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
-| Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
-| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
-| Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
-| Composed with | \circ | ∘ | (f\circ g)(x) | `(f\circ g)(x)` | $`(f\circ g)(x)`$ | |
 
 ## Common Mathematical Relationships
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
