@@ -72,6 +72,8 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Proportional To | \propto | ∝ | a \propto b | `a \propto b` | $`a \propto b`$ | |
 | Congruent to | \cong | ≅ | A\cong<sp>B| `A\cong B` | $`A\cong B`$ | | 
 | Not congruent to | /\cong | ≇ | A/\cong<sp>B| `A\not\cong B` | $`A\not\cong B`$ | | 
+| Similar to | \sim | ∼ | ABC\sim<sp>DEF | `ABC\sim DEF` | $`ABC\sim DEF`$ | |
+| Not similar to | /\sim | ≁ | ABC/\sim<sp>DEF | `ABC\not\sim DEF` | $`ABC\not\sim DEF`$ | |
 
 ## Sets and Logic
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
