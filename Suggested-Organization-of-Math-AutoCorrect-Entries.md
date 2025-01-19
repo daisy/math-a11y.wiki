@@ -127,6 +127,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Sum | \sum | ∑ | \sum x_i | `\sum x_{i}` | $`\sum x_{i}`$ | |
 | Product | \prod | ∏ | \prod x_i | `\prod x_{i}` | $`\prod x_{i}`$ | |
 | Limit | lim | lim | lim_{x\to\infty} | `\lim_{x \to \infty}` | $`\lim_{x \to \infty}`$ | Text function; no AutoCorrect needed |
+| To; right arrow | \to | → | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
 | Delta/Change | \Delta | Δ | \Delta x | `\Delta x` | $`\Delta x`$ | |
 | Gradient/Nabla | \nabla | ∇ | \nabla f | `\nabla f` | $`\nabla f`$ | |
 
