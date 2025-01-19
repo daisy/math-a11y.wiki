@@ -99,6 +99,10 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | And | \wedge | ∧ | P \wedge Q | `P \wedge Q` | $`P \wedge Q`$ | |
 | Or | \vee | ∨ | P \vee Q | `P \vee Q` | $`P \vee Q`$ | |
 | Not | \neg | ¬ | \neg\<sp\>P | `\neg P` | $`\neg P`$ | |
+| Not AND (NAND) | 22BC Alt + x | ⊼ | p 22BC Alt + x q | `p\barwedge q` | $`p\barwedge q`$ |
+| Not OR (NOR) | 22BD Alt + x | ⊽ | p 22BD Alt + x q| `p \smalltriangledown q` | $`p \smalltriangledown q`$ | TODO |
+| Exclusive OR (XOR) | \oplus | ⊕ | p \oplus q | | | TODO |
+| Exclusive NOR (XNOR) | \odot | ⊙ | p \odot q | | | TODO |
 | For All | \forall | ∀ | \forall x | `\forall x` | $`\forall x`$ | |
 | There Exists | \exists | ∃ | \exists x | `\exists x` | $`\exists x`$ | |
 
