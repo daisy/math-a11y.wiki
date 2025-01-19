@@ -129,6 +129,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Quadruple prime | \pppprime | ⁗ | f\pppprime(x) | `f''''(x)` | $`f''''(x)`$ | |
 | Integral | \int | ∫ | \int_0^1 x^2 dx | `\int_0^1 x^2 dx` | $`\int_0^1 x^2 dx`$ | |
 | Double Integral | \iint | ∬ | \iint f(x,y)dxdy | `\iint f(x,y)dxdy` | $`\iint f(x,y)dxdy`$ | |
+| Triple Integral | \iiint | ∭ | \iiint f(x,y,z)dxdydz | `\iiint f(x,y,z)dxdydz` | $`\iiint f(x,y,z)dxdydz`$ | |
 | Partial Derivative | \partial | ∂ | \partial f/\partial x | `\frac{\partial f}{\partial x}` | $`\frac{\partial f}{\partial x}`$ | |
 | Sum | \sum | ∑ | \sum x_i | `\sum x_{i}` | $`\sum x_{i}`$ | |
 | Product | \prod | ∏ | \prod x_i | `\prod x_{i}` | $`\prod x_{i}`$ | |
