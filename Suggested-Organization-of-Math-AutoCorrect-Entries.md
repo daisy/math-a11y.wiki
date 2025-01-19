@@ -88,10 +88,10 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Not a Subset of | /\subset | ⊄ | A /\subset B | `A \not\subset B` | $`A \not\subset B`$ | |
 | Subset or equal to    | \subseteq    | ⊆ | A\subseteq\<sp\>B | `A \subseteq B` | $`A \subseteq B`$ | |
 | Neither a Subset of nor equal to | /\subseteq    | ⊈ | A/\subseteq\<sp\>B | `A \not\subseteq B` | $`A \not\subseteq B`$ | |
-| Superset of             | \supset      | ⊃ | A\supset\<sp\>B | `A \supset B` | $`A \supset B`$ | |
-| Not a Superset of       | /\supset     | ⊅ | A/\supset\<sp\>B | `A \not\supset B` | $`A \not\supset B`$ | |
-| Superset or equal to    | \supseteq    | ⊇ | A\supseteq\<sp\>B | `A \supseteq B` | $`A \supseteq B`$ | |
-| Neither Superset of Nor Equal to    | /\supseteq    | ⊉ | A/\supseteq\<sp\>B | `A \not\supseteq B` | $`A \not\supseteq B`$ | |
+| Superset of             | \superset      | ⊃ | A\superset\<sp\>B | `A \supset B` | $`A \supset B`$ | |
+| Not a Superset of       | /\superset     | ⊅ | A/\superset\<sp\>B | `A \not\supset B` | $`A \not\supset B`$ | |
+| Superset or equal to    | \superseteq    | ⊇ | A\superseteq\<sp\>B | `A \supseteq B` | $`A \supseteq B`$ | |
+| Neither Superset of Nor Equal to    | /\superseteq    | ⊉ | A/\supseteq\<sp\>B | `A \not\supseteq B` | $`A \not\supseteq B`$ | |
 | Union | \cup | ∪ | A \cup B | `A \cup B` | $`A \cup B`$ | |
 | Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
 | Biconditional | \leftrightarrow | ↔ | P\leftrightarrow\<sp\>Q | `P\leftrightarrow Q` | $`P\leftrightarrow Q`$ | |
