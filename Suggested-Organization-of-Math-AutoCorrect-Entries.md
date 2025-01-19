@@ -85,6 +85,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
 | And | \wedge | ∧ | P \wedge Q | `P \wedge Q` | $`P \wedge Q`$ | |
 | Or | \vee | ∨ | P \vee Q | `P \vee Q` | $`P \vee Q`$ | |
+| Not | \neg | ¬ | \neg\<sp\>P | `\neg P` $`\neg P`$ | |
 | For All | \forall | ∀ | \forall x | `\forall x` | $`\forall x`$ | |
 | There Exists | \exists | ∃ | \exists x | `\exists x` | $`\exists x`$ | |
 
