@@ -54,7 +54,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 ## Fractions
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Stacked fraction | / | | 6/3 | `\frac{6}{3}` | $`\frac{6}{3}`$ | Basic operator; no AutoCorrect needed |
+| Stacked fraction | / | | 6/3\<sp\> | `\frac{6}{3}` | $`\frac{6}{3}`$ | Basic operator; no AutoCorrect needed |
 | Skewed (bi-level) fraction | \sdivide | | 6\sdivide\<sp\>3 | | N/A | Cannot create skewed fractions in the core LaTeX/on this wiki |
 | Linear fraction | \ldivide | | 6\ldivide\<sp\>3 | `6/3` | $`6/3`$ | |
 
