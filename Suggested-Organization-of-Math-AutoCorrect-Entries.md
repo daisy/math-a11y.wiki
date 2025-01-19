@@ -44,10 +44,10 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Square Root | \sqrt | √ | \sqrt\<sp\>x\<sp\> | `\sqrt{x}` | $`\sqrt{x}`$ | |
 | Cube Root | \cbrt | ∛ | \cbrt\<sp\>x\<sp\> | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
 | Fourth Root | \qdrt | ∜ | \qdrt\<sp\>x\<sp\> | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
-| Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
+| Subscript | _ | _ | x_1\<sp\> | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
 | Cents sign | a2 Alt+x | ¢ | 50 a2 Alt+x | `50¢` | $`50¢`$ | |
-| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
-| Pi | \pi | π | \pi | `\pi` | $`\pi`$ | For circles and trigonometry |
+| Infinity | \infty | ∞ | x \to \infty\<sp\> | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
+| Pi | \pi | π | \pi | `\pi\<sp\>` | $`\pi`$ | For circles and trigonometry |
 | Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
 | Composed with | \circ | ∘ | (f\circ\<sp\>g)(x) | `(f\circ g)(x)` | $`(f\circ g)(x)`$ | |
 
