@@ -92,8 +92,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Not greater than|≯|U+226F|`/>`|`\notgreater`, `\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Neither less than nor equal to|≰|U+2270|`/\le`|`\notleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Neither greater than nor equal to|≱|U+2271|`/\ge`|`\notgeq`, `\notge`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Must greater than|≫|U+226B|`\gg`|`\muchgreater`||
-|Must less than|≪|U+226A|`\ll`|`\muchless`||
+|Much greater than|≫|U+226B|`\gg`|`\muchgreater`||
+|Much less than|≪|U+226A|`\ll`|`\muchless`||
 |Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Not congruent to|≢|U+2247|`/\cong`|`\notcong`||
 
