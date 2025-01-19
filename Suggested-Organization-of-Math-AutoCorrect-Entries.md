@@ -38,7 +38,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Multiplication (times) | \times | × | a \times\<sp\>b | `a \times b` | $`a \times b`$ | |
 | Division sign | \div | ÷ | 6\div\<sp\>3 | `6\div 3` | $`6\div 3`$ | |
 | Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
-| Repeating decimal | \overbar | ‾ | 3.\overbar(3) | `3.\overline{3}` | $`3.\overline{3}`$ | |
+| Repeating decimal | \overbar | ‾ | 4.\overbar(3) | `4.\overline{3}` | $`4.\overline{3}`$ | |
 | Plus or Minus | \pm | ± | a\pm\<sp\>b | `a \pm b` | $`a \pm b`$ | Can also type `+-` |
 | Minus or Plus | \mp | ∓ | a\mp\<sp\>b | `a \mp b` | $`a \mp b`$ | Can also type `-+` |
 | Square Root | \sqrt | √ | \sqrt\<sp\>x | `\sqrt{x}` | $`\sqrt{x}`$ | |
