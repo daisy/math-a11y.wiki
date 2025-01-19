@@ -52,11 +52,12 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Square Root | \sqrt | √ | \sqrt x | `\sqrt{x}` | $`\sqrt{x}`$ | |
 | Cube Root | \cbrt | ∛ | \cbrt x | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
-| Forth Root | \qdrt | ∛ | \qdrt x | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
+| Fourth Root | \qdrt | ∜ | \qdrt x | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
 | Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
 | Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
 | Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
 | Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
+| Composed with | \circ | ∘ | (f\circ g)(x) | `(f\circ g)(x)` | $`(f\circ g)(x)`$ | |
 
 ## Common Mathematical Relationships
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
