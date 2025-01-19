@@ -121,6 +121,8 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 ## Calculus and Analysis
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
+| Limit | lim | lim | lim_{x\to\infty} | `\lim_{x \to \infty}` | $`\lim_{x \to \infty}`$ | Text function; no AutoCorrect needed |
+| To; right arrow | \to | → | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
 | Prime | \prime | ' | f\prime(x) | `f'(x)` | $`f'(x)`$ | |
 | Double prime | \pprime | ″ | f\pprime(x) | `f''(x)` | $`f''(x)`$ | |
 | Triple prime | \ppprime | ‴ | f\ppprime(x) | `f'''(x)` | $`f'''(x)`$ | |
@@ -130,8 +132,6 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Partial Derivative | \partial | ∂ | \partial f/\partial x | `\frac{\partial f}{\partial x}` | $`\frac{\partial f}{\partial x}`$ | |
 | Sum | \sum | ∑ | \sum x_i | `\sum x_{i}` | $`\sum x_{i}`$ | |
 | Product | \prod | ∏ | \prod x_i | `\prod x_{i}` | $`\prod x_{i}`$ | |
-| Limit | lim | lim | lim_{x\to\infty} | `\lim_{x \to \infty}` | $`\lim_{x \to \infty}`$ | Text function; no AutoCorrect needed |
-| To; right arrow | \to | → | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
 | Delta/Change | \Delta | Δ | \Delta x | `\Delta x` | $`\Delta x`$ | |
 | Gradient/Nabla | \nabla | ∇ | \nabla f | `\nabla f` | $`\nabla f`$ | |
 
