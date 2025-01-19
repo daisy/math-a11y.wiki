@@ -41,9 +41,9 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Repeating decimal | \overbar | ‾ | 4.\overbar(3) | `4.\overline{3}` | $`4.\overline{3}`$ | |
 | Plus or Minus | \pm | ± | a\pm\<sp\>b | `a \pm b` | $`a \pm b`$ | Can also type `+-` |
 | Minus or Plus | \mp | ∓ | a\mp\<sp\>b | `a \mp b` | $`a \mp b`$ | Can also type `-+` |
-| Square Root | \sqrt | √ | \sqrt\<sp\>x | `\sqrt{x}` | $`\sqrt{x}`$ | |
-| Cube Root | \cbrt | ∛ | \cbrt\<sp\>x | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
-| Fourth Root | \qdrt | ∜ | \qdrt\<sp\>x | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
+| Square Root | \sqrt | √ | \sqrt\<sp\>x\<sp\> | `\sqrt{x}` | $`\sqrt{x}`$ | |
+| Cube Root | \cbrt | ∛ | \cbrt\<sp\>x\<sp\> | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
+| Fourth Root | \qdrt | ∜ | \qdrt\<sp\>x\<sp\> | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
 | Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
 | Cents sign | a2 Alt+x | ¢ | 50 a2 Alt+x | `50¢` | $`50¢`$ | |
 | Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
