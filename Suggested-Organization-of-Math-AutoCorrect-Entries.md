@@ -83,6 +83,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Superset or equal to    | \supseteq    | ⊇ | A\supseteq\<sp\>B | `A \supseteq B` | $`A \supseteq B`$ | |
 | Union | \cup | ∪ | A \cup B | `A \cup B` | $`A \cup B`$ | |
 | Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
+| Left right arrow | \leftrightarrow | ↔ | P\leftrightarrow\<sp\>Q | `P\leftrightarrow Q` | $`P\leftrightarrow Q`$ | |
 | And | \wedge | ∧ | P \wedge Q | `P \wedge Q` | $`P \wedge Q`$ | |
 | Or | \vee | ∨ | P \vee Q | `P \vee Q` | $`P \vee Q`$ | |
 | Not | \neg | ¬ | \neg\<sp\>P | `\neg P` | $`\neg P`$ | |
