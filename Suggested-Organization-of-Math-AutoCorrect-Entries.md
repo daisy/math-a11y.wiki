@@ -64,9 +64,13 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Equal | = | = | a = b | `a = b` | $`a = b`$ | Basic operator; no AutoCorrect needed |
 | Not Equal | \ne | ≠ | a \ne b | `a \neq b` | $`a \neq b`$ | Also available: `\neq` or `/=` |
 | Less Than | < | < | a < b | `a < b` | $`a < b`$ | Basic operator; no AutoCorrect needed |
+| Not Less Than | /< | ≮ | a /< b | `a \not< b` | $`a \not< b`$ |  |
 | Greater Than | > | > | a > b | `a > b` | $`a > b`$ | Basic operator; no AutoCorrect needed |
+| Not Greater Than | /> | ≯ | a /> b | `a \not> b` | $`a \not> b`$ |  |
 | Less Than or Equal | \le | ≤ | a \le b | `a \leq b` | $`a \leq b`$ | Also available: `\leq` or `<=` |
+| Neither Less Than Nor Equal to | /\le | ≰ | a /\le b | `a \not\leq b` | $`a \not\leq b`$ |  |
 | Greater Than or Equal | \ge | ≥ | a \ge b | `a \geq b` | $`a \geq b`$ | Also available: `\geq` or `>=` |
+| Neither Greater Than Nor Equal | /\ge | ≱ | a /\ge b | `a \not\geq b` | $`a \not\geq b`$ |  |
 | Approximately Equal | \approx | ≈ | a \approx b | `a \approx b` | $`a \approx b`$ | |
 | Proportional To | \propto | ∝ | a \propto b | `a \propto b` | $`a \propto b`$ | |
 | Congruent to | \cong | ≅ | A\cong\<sp\>B| `A\cong B` | $`A\cong B`$ | | 
