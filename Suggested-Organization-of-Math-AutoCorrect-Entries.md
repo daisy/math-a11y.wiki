@@ -70,6 +70,8 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Greater Than or Equal | \ge | ≥ | a \ge b | `a \geq b` | $`a \geq b`$ | Also available: `\geq` or `>=` |
 | Approximately Equal | \approx | ≈ | a \approx b | `a \approx b` | $`a \approx b`$ | |
 | Proportional To | \propto | ∝ | a \propto b | `a \propto b` | $`a \propto b`$ | |
+| Congruent to | \cong | ≅ | A\cong<sp>B| `A\cong B` | $`A\cong B`$ | | 
+| Not congruent to | /\cong | ≇ | A/\cong<sp>B| `A\not\cong B` | $`A\not\cong B`$ | | 
 
 ## Sets and Logic
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -138,6 +140,11 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Not perpendicular to | /\perp | ⊥̸ | \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | `\overline{AB} \not\perp \overline{DF}` | $`\overline{AB}\not\perp\overline{DF}`$ | |
 | Parallel | \parallel | ∥ | A \parallel B | `A \parallel B` | $`A \parallel B`$ | |
 | Not parallel to | /\parallel | ∦ | \overbar(AB)<sp>/\parallel<sp>\overbar(CD)| `\overline{AB}\not\parallel\overline{CD}` | $`\overline{AB}\not\parallel\overline{CD}`$| |
+| Congruent to | \cong | ≅ | A\cong<sp>B| `A\cong B` | $`A\cong B`$ | | 
+| Not congruent to | /\cong | ≇ | A/\cong<sp>B| `A\not\cong B` | $`A\not\cong B`$ | | 
+| Similar to | \sim | ∼ | ABC\sim<sp>DEF | `ABC\sim DEF` | $`ABC\sim DEF`$ | |
+| Not similar to | /\sim | ≁ | ABC/\sim<sp>DEF | `ABC\not\sim DEF` | $`ABC\not\sim DEF`$ | |
+| Pi | \pi | π | \pi | `\pi` | $`\pi`$ | For circles and trigonometry |
 | Degree | \degree | ° | 90\degree | `90^\circ` | $`90^\circ`$ | |
 | Triangle | - | △ | △ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
 | Circle | 25ef Alt+x | ◯ | 25ef Alt+x A | `\bigcirc A` | $`◯A`$ | Currently no AutoCorrect entry available |
