@@ -37,14 +37,14 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Multiplication (dot) | \cdot | ⋅ | a \cdot\<sp\>b | `a \cdot b` | $`a \cdot b`$ | |
 | Multiplication (times) | \times | × | a \times\<sp\>b | `a \times b` | $`a \times b`$ | |
 | Division sign | \div | ÷ | 6\div\<sp\>3 | `6\div 3` | $`6\div 3`$ | |
-| Exponent/Power | ^ | ^ | x^2\<sp\> | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
+| Exponent/Power | ^ |  | x^2\<sp\> | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
 | Repeating decimal | \overbar | ‾ | 4.\overbar(3) | `4.\overline{3}` | $`4.\overline{3}`$ | |
 | Plus or Minus | \pm | ± | a\pm\<sp\>b | `a \pm b` | $`a \pm b`$ | Can also type `+-` |
 | Minus or Plus | \mp | ∓ | a\mp\<sp\>b | `a \mp b` | $`a \mp b`$ | Can also type `-+` |
 | Square Root | \sqrt | √ | \sqrt\<sp\>x\<sp\> | `\sqrt{x}` | $`\sqrt{x}`$ | |
 | Cube Root | \cbrt | ∛ | \cbrt\<sp\>x\<sp\> | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
 | Fourth Root | \qdrt | ∜ | \qdrt\<sp\>x\<sp\> | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
-| Subscript | _ | _ | x_1\<sp\> | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
+| Subscript | _ |  | x_1\<sp\> | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
 | Cents sign | a2 Alt+x | ¢ | 50 a2 Alt+x | `50¢` | $`50¢`$ | |
 | Infinity | \infty | ∞ | x \to \infty\<sp\> | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
 | Pi | \pi | π | \pi | `\pi\<sp\>` | $`\pi`$ | For circles and trigonometry |
@@ -121,7 +121,9 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Alpha | \alpha | α | \alpha | `\alpha` | $`\alpha`$ | For angles/radiation |
 | Beta | \beta | β | \beta | `\beta` | $`\beta`$ | For angles/radiation |
+| Chi | \chi |χ | \chi | `\chi` | $`\chi`$ | Used in statistics |
 | Delta | \delta | δ | \delta | `\delta` | $`\delta`$ | For change in a value |
+| Capital Delta | \Delta | Δ | `\Delta` | $`\Delta`$ | For change in a value |
 | Gamma | \gamma | γ  | \gamma | `\gamma` | $`\gamma`$ | For angles/radiation |
 | Lambda | \lambda | λ | \lambda | `\lambda` | $`\lambda`$ | For wavelength |
 | Mu | \mu | μ | \mu | `\mu` | $`\mu`$ | for micro-prefix or friction |
