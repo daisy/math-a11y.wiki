@@ -86,6 +86,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Contains as member | \ni | ∋ | A\ni\<sp\>x | `A\ni x` | $`A\ni x`$| | |
 | Subset of | \subset | ⊂ | A \subset B | `A \subset B` | $`A \subset B`$ | |
 | Not a Subset of | /\subset | ⊄ | A /\subset B | `A \not\subset B` | $`A \not\subset B`$ | |
+| Subset or equal to    | \subseteq    | ⊆ | A\subseteq\<sp\>B | `A \subseteq B` | $`A \subseteq B`$ | |
 | Superset of             | \supset      | ⊃ | A\supset\<sp\>B | `A \supset B` | $`A \supset B`$ | |
 | Not a Superset of       | /\supset     | ⊅ | A/\supset\<sp\>B | `A \not\supset B` | $`A \not\supset B`$ | |
 | Neither a Subset of nor equal to | /\subseteq    | ⊈ | A/\subseteq\<sp\>B | `A \not\subseteq B` | $`A \not\subseteq B`$ | |
