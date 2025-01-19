@@ -26,6 +26,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 - When spaces are important in the UnicodeMath examples provided below, a space is represented by the characters \<sp\>. 
 - You can find these Math AutoCorrect codes directly in Microsoft Word: Open the Equation Toolbar > Expand the Conversions menu > View Equations Options > Select the "Math AutoCorrect" tab.
 - See [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical)) for a complete list of the Math AutoCorrect entries found in Microsoft Word 365 (sorted alphabetically by keyword).
+- If not Math AutoCorrect entry exists for a common symbol listed below, we have provided the hexadecimal value for symbol. Windows users can type the hexadecimal value then press Alt+x to have it converted.
 - For information on inserting a symbol that does not have a Math AutoCorrect entry, see [Insert a check mark or other symbol](https://support.microsoft.com/en-us/office/insert-a-symbol-09b3d8e6-cd92-423a-9f5e-7f813e7e4b9e).
 
 ## Basic Symbols and Operations 
