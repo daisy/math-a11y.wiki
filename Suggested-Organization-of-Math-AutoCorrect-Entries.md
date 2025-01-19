@@ -22,7 +22,7 @@ This reference organizes Math AutoCorrect entries by mathematical category to he
 For teachers and students: Start with the Basic Arithmetic Operations and Common Mathematical Relationships sections. Other sections can be explored as needed for your specific subject area.
 
 ## Notes:
-- **Important**: The codes are case-sensitive.
+- **Important**: The AutoCorrect entries are case-sensitive.
 - When spaces are important in the UnicodeMath examples provided below, a space is represented by the characters \<sp\>. 
 - You can find these Math AutoCorrect codes directly in Microsoft Word: Open the Equation Toolbar > Expand the Conversions menu > View Equations Options > Select the "Math AutoCorrect" tab.
 - See [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical)) for a complete list of the Math AutoCorrect entries found in Microsoft Word 365 (sorted alphabetically by keyword).
@@ -158,6 +158,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Triangle | 25b3 Alt+x | △ | 25b3 Alt+x ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
 | Parallelogram | \underline | ▱ | \underline\<sp\>ABCD | `▱ ABCD` | $`▱ ABCD`$ | |
 | Circle | 25ef Alt+x | ◯ | 25ef Alt+x A | `\bigcirc A` | $`◯A`$ | Currently no AutoCorrect entry available |
+| Arc | \overparen | ⌢ | \overparen(AB)\<sp\> | `\overparen{AB}` | $`\overparen{AB}`$ | |
 
 ## Chemistry and Physics
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
