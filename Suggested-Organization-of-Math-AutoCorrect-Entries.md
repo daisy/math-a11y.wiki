@@ -83,10 +83,14 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Element Of | \in | ∈ | x \in A | `x \in A` | $`x \in A`$ | |
 | Not Element Of | \notin | ∉ | x \notin A | `x \notin A` | $`x \notin A`$ | Also available: `/\in` |
+| Contains as member | \ni | ∋ | A\ni\<sp\>x | `A\ni x` | $`A\ni x`$| | |
 | Subset of | \subset | ⊂ | A \subset B | `A \subset B` | $`A \subset B`$ | |
+| Not a Subset of | /\subset | ⊄ | A /\subset B | `A \not\subset B` | $`A \not\subset B`$ | |
 | Superset of             | \supset      | ⊃ | A\supset\<sp\>B | `A \supset B` | $`A \supset B`$ | |
-| Subset or equal to      | \subseteq    | ⊆ | A\subseteq\<sp\>B | `A \subseteq B` | $`A \subseteq B`$ | |
+| Not a Superset of       | /\supset     | ⊅ | A/\supset\<sp\>B | `A \not\supset B` | $`A \not\supset B`$ | |
+| Neither a Subset of nor equal to | /\subseteq    | ⊈ | A/\subseteq\<sp\>B | `A \not\subseteq B` | $`A \not\subseteq B`$ | |
 | Superset or equal to    | \supseteq    | ⊇ | A\supseteq\<sp\>B | `A \supseteq B` | $`A \supseteq B`$ | |
+| Neither Superset or equal to    | /\supseteq    | ⊉ | A/\supseteq\<sp\>B | `A \not\supseteq B` | $`A \not\supseteq B`$ | |
 | Union | \cup | ∪ | A \cup B | `A \cup B` | $`A \cup B`$ | |
 | Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
 | Biconditional | \leftrightarrow | ↔ | P\leftrightarrow\<sp\>Q | `P\leftrightarrow Q` | $`P\leftrightarrow Q`$ | |
