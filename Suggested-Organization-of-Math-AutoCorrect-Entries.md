@@ -121,6 +121,10 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 ## Calculus and Analysis
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
+| Prime | \prime | ' | f\prime(x) | `f'(x)` | $`f'(x)`$ | |
+| Double prime | \pprime | ″ | f\pprime(x) | `f''(x)` | $`f''(x)`$ | |
+| Triple prime | \ppprime | ‴ | f\ppprime(x) | `f'''(x)` | $`f'''(x)`$ | |
+| Quadruple prime | \pppprime | ⁗ | f\pppprime(x) | `f''''(x)` | $`f''''(x)`$ | |
 | Integral | \int | ∫ | \int_0^1 x^2 dx | `\int_0^1 x^2 dx` | $`\int_0^1 x^2 dx`$ | |
 | Double Integral | \iint | ∬ | \iint f(x,y)dxdy | `\iint f(x,y)dxdy` | $`\iint f(x,y)dxdy`$ | |
 | Partial Derivative | \partial | ∂ | \partial f/\partial x | `\frac{\partial f}{\partial x}` | $`\frac{\partial f}{\partial x}`$ | |
