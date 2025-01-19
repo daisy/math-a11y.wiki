@@ -190,7 +190,6 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Therefore | \therefore | ∴ | A=B, \therefore B=A | `A=B,\ \therefore B=A` | $`A=B,\ \therefore B=A`$ | |
 | Because | \because | ∵ | \because A=B, B=C | `\because A=B,\ B=C` | $`\because A=B,\ B=C`$ | |
-| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\oo` |
 | Horizontal ellipsis centered vertically | \cdots | ⋯ | 1 + 2 + \cdots + n | `1 + 2 + \cdots + n` | $`1 + 2 + \cdots + n`$ | |
 | Vertical ellipsis centered horizontally | \vdots | ⋮ | \vdots | `\vdots` | $`\vdots`$ | |
 | Downward-slanting diagonal ellipsis | \ddots | ⋱ | \ddots | `\ddots` | $`\ddots`$ | |
