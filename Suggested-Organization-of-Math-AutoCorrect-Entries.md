@@ -173,6 +173,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Triangle | 25b3 Alt+x | △ | 25b3 Alt+x ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
 | Parallelogram | \underline | ▱ | \underline\<sp\>ABCD | `▱ ABCD` | $`▱ ABCD`$ | |
 | Circle | 25ef Alt+x | ◯ | 25ef Alt+x A | `\bigcirc A` | $`◯A`$ | Currently no AutoCorrect entry available |
+| Circle with dot inside | \odot | ⊙ | \odot\<sp\>A | | | TODO |
 | Arc | \overparen | ⌢ | \overparen(AB)\<sp\> | `\overparen{AB}` | $`\overparen{AB}`$ | |
 
 ## Chemistry and Physics
