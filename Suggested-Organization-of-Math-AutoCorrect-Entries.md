@@ -44,8 +44,8 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Square Root | \sqrt | √ | \sqrt\<sp\>x | `\sqrt{x}` | $`\sqrt{x}`$ | |
 | Cube Root | \cbrt | ∛ | \cbrt\<sp\>x | `\sqrt[3]{x}` | $`\sqrt[3]{x}`$ | |
 | Fourth Root | \qdrt | ∜ | \qdrt\<sp\>x | `\sqrt[4]{x}` | $`\sqrt[4]{x}`$ | |
-| Exponent/Power | ^ | ^ | x^2 | `x^{2}` | $`x^{2}`$ | Basic operator; no AutoCorrect needed |
 | Subscript | _ | _ | x_1 | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
+| Cents sign | a2 Alt+x | ¢ | 50 a2 Alt+x | `50¢` | $`50¢`$ | |
 | Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
 | Pi | \pi | π | \pi | `\pi` | $`\pi`$ | For circles and trigonometry |
 | Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
