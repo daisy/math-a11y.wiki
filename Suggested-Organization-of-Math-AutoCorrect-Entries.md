@@ -90,7 +90,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Not a Superset of       | /\supset     | ⊅ | A/\supset\<sp\>B | `A \not\supset B` | $`A \not\supset B`$ | |
 | Neither a Subset of nor equal to | /\subseteq    | ⊈ | A/\subseteq\<sp\>B | `A \not\subseteq B` | $`A \not\subseteq B`$ | |
 | Superset or equal to    | \supseteq    | ⊇ | A\supseteq\<sp\>B | `A \supseteq B` | $`A \supseteq B`$ | |
-| Neither Superset or equal to    | /\supseteq    | ⊉ | A/\supseteq\<sp\>B | `A \not\supseteq B` | $`A \not\supseteq B`$ | |
+| Neither Superset of Nor Equal to    | /\supseteq    | ⊉ | A/\supseteq\<sp\>B | `A \not\supseteq B` | $`A \not\supseteq B`$ | |
 | Union | \cup | ∪ | A \cup B | `A \cup B` | $`A \cup B`$ | |
 | Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
 | Biconditional | \leftrightarrow | ↔ | P\leftrightarrow\<sp\>Q | `P\leftrightarrow Q` | $`P\leftrightarrow Q`$ | |
