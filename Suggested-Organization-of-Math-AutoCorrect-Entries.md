@@ -154,7 +154,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Not similar to | /\sim | ≁ | ABC/\sim\<sp\>DEF | `ABC\not\sim DEF` | $`ABC\not\sim DEF`$ | |
 | Pi | \pi | π | \pi | `\pi` | $`\pi`$ | For circles and trigonometry |
 | Degree | \degree | ° | 90\degree | `90^\circ` | $`90^\circ`$ | |
-| Triangle | - | △ | △ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
+| Triangle | - | △ | 25b3 Alt+x ABC | `\triangle ABC` | $`\triangle ABC`$ | Currently no AutoCorrect entry available |
 | Parallelogram | \underline | ▱ | \underline\<sp\>ABCD | `▱ ABCD` | $`▱ ABCD`$ | |
 | Circle | 25ef Alt+x | ◯ | 25ef Alt+x A | `\bigcirc A` | $`◯A`$ | Currently no AutoCorrect entry available |
 
