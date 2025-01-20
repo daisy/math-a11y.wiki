@@ -7,6 +7,7 @@
     * Double check each example usage
        - Verify \<sp\> is included everywhere it is needed
        - Paste each example into the Equation Editor and verify it produces the expected expression
+ - Reorganize the [Proposed New Math AutoCorrect Codes for Commonly Used Symbols](https://github.com/daisy/math-a11y/wiki/Proposed-New-Math-AutoCorrect-Codes-for-Commonly-Used-Symbols) with the same category headings as this listing.
 
 ## Background and Need
 Math AutoCorrect in Word provides many codes for creating math expressions from the keyboard, but these codes can be challenging to find and use effectively. While these codes are powerful tools for entering mathematical expressions, their current documentation is difficult to navigate and not optimally organized for learning and reference.
