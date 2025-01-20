@@ -1,10 +1,12 @@
 # Work in Progress!
 ## To-do list:
  - Settle on table column headers
- - Include any relevant entries from the list of new Math AutoCorrect entries we are suggesting
- - Find a way to indicate the entries that are new/suggested (don't currently exist)
  - Ensure examples are as general and basic as possible
- - Get speech text from MathCAT ClearSpeak Verbose for each example
+ - Q/A:
+    * Double check AutoCorrect entry spellings (all AutoCorrect entries listed here should exist in [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
+    * Double check each example usage
+       - Verify \<sp\> is included everywhere it is needed
+       - Paste each example into the Equation Editor and verify it produces the expected expression
 
 ## Background and Need
 Math AutoCorrect in Word provides many codes for creating math expressions from the keyboard, but these codes can be challenging to find and use effectively. While these codes are powerful tools for entering mathematical expressions, their current documentation is difficult to navigate and not optimally organized for learning and reference.
