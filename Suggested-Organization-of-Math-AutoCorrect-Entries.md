@@ -105,7 +105,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Or | \vee | ∨ | P \vee\<sp\>Q | `P \vee Q` | $`P \vee Q`$ | |
 | Not | \neg | ¬ | \neg\<sp\>P | `\neg P` | $`\neg P`$ | |
 | Not AND (NAND) | 22bc Alt + x | ⊼ | P 22bc Alt + x Q | `P\barwedge Q` | $`P\barwedge Q`$ |
-| Not OR (NOR) | 22bd Alt + x | ⊽ | P 22bd Alt + x Q| `P \smalltriangledown Q` | $`P \smalltriangledown Q`$ | TODO |
+| Not OR (NOR) | 22bd Alt + x | ⊽ | P 22bd Alt + x Q|  |  | TODO |
 | Exclusive OR (XOR) | \oplus | ⊕ | P \oplus\<sp\>Q | | | TODO |
 | Exclusive NOR (XNOR) | \odot | ⊙ | P \odot\<sp\>Q | | | TODO |
 | For All | \forall | ∀ | \forall\<sp\>x | `\forallx` | $`\forall x`$ | |
