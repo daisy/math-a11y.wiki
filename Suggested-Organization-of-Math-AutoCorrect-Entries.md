@@ -144,8 +144,8 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Limit | lim | lim | lim_{x\to\infty} | `\lim_{x \to \infty}` | $`\lim_{x \to \infty}`$ | Text function; no AutoCorrect needed |
-| To; right arrow | \to | → | x\to\<sp\>\infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
-| Infinity | \infty | ∞ | x\to\<sp\>\infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
+| To; right arrow | \to | → | x\to\<sp\>\infty\<sp\> | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
+| Infinity | \infty | ∞ | x\to\<sp\>\infty\<sp\> | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
 | Prime | \prime | ' | f\prime(x) | `f'(x)` | $`f'(x)`$ | |
 | Double prime | \pprime | ″ | f\pprime(x) | `f''(x)` | $`f''(x)`$ | |
 | Triple prime | \ppprime | ‴ | f\ppprime(x) | `f'''(x)` | $`f'''(x)`$ | |
@@ -154,8 +154,8 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Double Integral | \iint | ∬ | \iint\<sp\>f(x,y)dxdy | `\iint f(x,y)dxdy` | $`\iint f(x,y)dxdy`$ | |
 | Triple Integral | \iiint | ∭ | \iiint\<sp\>f(x,y,z)dxdydz | `\iiint f(x,y,z)dxdydz` | $`\iiint f(x,y,z)dxdydz`$ | |
 | Partial Derivative | \partial | ∂ | \partial\<sp\>f/\partial\<sp\>x | `\frac{\partial f}{\partial x}` | $`\frac{\partial f}{\partial x}`$ | |
-| Sum | \sum | ∑ | \sum\<sp\>x_i | `\sum x_{i}` | $`\sum x_{i}`$ | |
-| Product | \prod | ∏ | \prod\<sp\>x_i | `\prodx_{i}` | $`\prod x_{i}`$ | |
+| Sum | \sum | ∑ | \sum\<sp\>x_i\<sp\> | `\sum x_{i}` | $`\sum x_{i}`$ | |
+| Product | \prod | ∏ | \prod\<sp\>x_i\<sp\> | `\prodx_{i}` | $`\prod x_{i}`$ | |
 | Delta/Change | \Delta | Δ | \Delta\<sp\>x | `\Delta x` | $`\Delta x`$ | |
 | Gradient/Nabla | \nabla | ∇ | \nabla\<sp\>f | `\nabla f` | $`\nabla f`$ | |
 
