@@ -52,7 +52,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Subscript | _ |  | x_1\<sp\> | `x_{1}` | $`x_{1}`$ | Basic operator; no AutoCorrect needed |
 | Cents sign | a2 Alt+x | ¢ | 50 a2 Alt+x | `50¢` | $`50¢`$ | |
 | Infinity | \infty | ∞ | x \to \infty\<sp\> | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
-| Pi | \pi | π | \pi | `\pi\<sp\>` | $`\pi`$ | For circles and trigonometry |
+| Pi | \pi | π | \pi\<sp\> | `\pi` | $`\pi`$ | For circles and trigonometry |
 | Factorial | ! | ! | n! | `n!` | $`n!`$ | Basic operator; no AutoCorrect needed |
 | Composed with | \circ | ∘ | (f\circ\<sp\>g)(x) | `(f\circ g)(x)` | $`(f\circ g)(x)`$ | |
 
@@ -67,17 +67,17 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Equal | = | = | a = b | `a = b` | $`a = b`$ | Basic operator; no AutoCorrect needed |
-| Not Equal | \ne | ≠ | a \ne b | `a \neq b` | $`a \neq b`$ | Also available: `\neq` or `/=` |
+| Not Equal | \ne | ≠ | a \ne\<sp\>b | `a \neq b` | $`a \neq b`$ | Also available: `\neq` or `/=` |
 | Less Than | < | < | a < b | `a < b` | $`a < b`$ | Basic operator; no AutoCorrect needed |
 | Not Less Than | /< | ≮ | a /< b | `a \not< b` | $`a \not< b`$ |  |
 | Greater Than | > | > | a > b | `a > b` | $`a > b`$ | Basic operator; no AutoCorrect needed |
 | Not Greater Than | /> | ≯ | a /> b | `a \not> b` | $`a \not> b`$ |  |
-| Less Than or Equal | \le | ≤ | a \le b | `a \leq b` | $`a \leq b`$ | Also available: `\leq` or `<=` |
-| Neither Less Than Nor Equal to | /\le | ≰ | a /\le b | `a \not\leq b` | $`a \not\leq b`$ |  |
-| Greater Than or Equal | \ge | ≥ | a \ge b | `a \geq b` | $`a \geq b`$ | Also available: `\geq` or `>=` |
-| Neither Greater Than Nor Equal | /\ge | ≱ | a /\ge b | `a \not\geq b` | $`a \not\geq b`$ |  |
-| Approximately Equal | \approx | ≈ | a \approx b | `a \approx b` | $`a \approx b`$ | |
-| Proportional To | \propto | ∝ | a \propto b | `a \propto b` | $`a \propto b`$ | |
+| Less Than or Equal | \le | ≤ | a \le\<sp\>b | `a \leq b` | $`a \leq b`$ | Also available: `\leq` or `<=` |
+| Neither Less Than Nor Equal to | /\le | ≰ | a /\le\<sp\>b | `a \not\leq b` | $`a \not\leq b`$ |  |
+| Greater Than or Equal | \ge | ≥ | a \ge b | `a \geq\<sp\>b` | $`a \geq b`$ | Also available: `\geq` or `>=` |
+| Neither Greater Than Nor Equal | /\ge | ≱ | a /\ge\<sp\>b | `a \not\geq b` | $`a \not\geq b`$ |  |
+| Approximately Equal | \approx | ≈ | a \approx\<sp\>b | `a \approx b` | $`a \approx b`$ | |
+| Proportional To | \propto | ∝ | a \propto\<sp\>b | `a \propto b` | $`a \propto b`$ | |
 | Congruent to | \cong | ≅ | A\cong\<sp\>B| `A\cong B` | $`A\cong B`$ | | 
 | Not congruent to | /\cong | ≇ | A/\cong\<sp\>B| `A\not\cong B` | $`A\not\cong B`$ | | 
 | Similar to | \sim | ∼ | ABC\sim\<sp\>DEF | `ABC\sim DEF` | $`ABC\sim DEF`$ | |
@@ -86,30 +86,30 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 ## Sets and Logic
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Element Of | \in | ∈ | x \in A | `x \in A` | $`x \in A`$ | |
-| Not Element Of | \notin | ∉ | x \notin A | `x \notin A` | $`x \notin A`$ | Also available: `/\in` |
+| Element Of | \in | ∈ | x \in\<sp\>A | `x \in A` | $`x \in A`$ | |
+| Not Element Of | \notin | ∉ | x \notin\<sp\>A | `x \notin A` | $`x \notin A`$ | Also available: `/\in` |
 | Contains as member | \ni | ∋ | A\ni\<sp\>x | `A\ni x` | $`A\ni x`$| | |
-| Subset of | \subset | ⊂ | A \subset B | `A \subset B` | $`A \subset B`$ | |
-| Not a Subset of | /\subset | ⊄ | A /\subset B | `A \not\subset B` | $`A \not\subset B`$ | |
+| Subset of | \subset | ⊂ | A \subset\<sp\>B | `A \subset B` | $`A \subset B`$ | |
+| Not a Subset of | /\subset | ⊄ | A /\subset\<sp\>B | `A \not\subset B` | $`A \not\subset B`$ | |
 | Subset or equal to    | \subseteq    | ⊆ | A\subseteq\<sp\>B | `A \subseteq B` | $`A \subseteq B`$ | |
 | Neither a Subset of nor equal to | /\subseteq    | ⊈ | A/\subseteq\<sp\>B | `A \not\subseteq B` | $`A \not\subseteq B`$ | |
 | Superset of             | \superset      | ⊃ | A\superset\<sp\>B | `A \supset B` | $`A \supset B`$ | |
 | Not a Superset of       | /\superset     | ⊅ | A/\superset\<sp\>B | `A \not\supset B` | $`A \not\supset B`$ | |
 | Superset or equal to    | \superseteq    | ⊇ | A\superseteq\<sp\>B | `A \supseteq B` | $`A \supseteq B`$ | |
 | Neither Superset of Nor Equal to    | /\superseteq    | ⊉ | A/\supseteq\<sp\>B | `A \not\supseteq B` | $`A \not\supseteq B`$ | |
-| Union | \cup | ∪ | A \cup B | `A \cup B` | $`A \cup B`$ | |
-| Intersection | \cap | ∩ | A \cap B | `A \cap B` | $`A \cap B`$ | |
+| Union | \cup | ∪ | A \cup\<sp\>B | `A \cup B` | $`A \cup B`$ | |
+| Intersection | \cap | ∩ | A \cap\<sp\>B | `A \cap B` | $`A \cap B`$ | |
 | Biconditional | \leftrightarrow | ↔ | P\leftrightarrow\<sp\>Q | `P\leftrightarrow Q` | $`P\leftrightarrow Q`$ | |
 | Implication | \rightarrow | → | P\rightarrow\<sp\>Q | `P\rightarrow Q` | $`P\rightarrow Q`$ | |
-| And | \wedge | ∧ | P \wedge Q | `P \wedge Q` | $`P \wedge Q`$ | |
-| Or | \vee | ∨ | P \vee Q | `P \vee Q` | $`P \vee Q`$ | |
-| Not | \neg | ¬ | \neg\<sp\>P | `\neg P` | $`\neg P`$ | |
+| And | \wedge | ∧ | P \wedge Q | `P \wedge\<sp\>Q` | $`P \wedge Q`$ | |
+| Or | \vee | ∨ | P \vee Q | `P \vee\<sp\>Q` | $`P \vee Q`$ | |
+| Not | \neg | ¬ | \neg\<sp\>P | `\neg\<sp\>P` | $`\neg P`$ | |
 | Not AND (NAND) | 22bc Alt + x | ⊼ | P 22bc Alt + x Q | `P\barwedge Q` | $`P\barwedge Q`$ |
 | Not OR (NOR) | 22bd Alt + x | ⊽ | P 22bd Alt + x Q| `P \smalltriangledown Q` | $`P \smalltriangledown Q`$ | TODO |
-| Exclusive OR (XOR) | \oplus | ⊕ | P \oplus Q | | | TODO |
-| Exclusive NOR (XNOR) | \odot | ⊙ | P \odot Q | | | TODO |
-| For All | \forall | ∀ | \forall x | `\forall x` | $`\forall x`$ | |
-| There Exists | \exists | ∃ | \exists x | `\exists x` | $`\exists x`$ | |
+| Exclusive OR (XOR) | \oplus | ⊕ | P \oplus\<sp\>Q | | | TODO |
+| Exclusive NOR (XNOR) | \odot | ⊙ | P \odot\<sp\>Q | | | TODO |
+| For All | \forall | ∀ | \forall x | `\forall\<sp\>x` | $`\forall x`$ | |
+| There Exists | \exists | ∃ | \exists x | `\exists\<sp\>x` | $`\exists x`$ | |
 
 ## Special Sets
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -144,20 +144,20 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
 | Limit | lim | lim | lim_{x\to\infty} | `\lim_{x \to \infty}` | $`\lim_{x \to \infty}`$ | Text function; no AutoCorrect needed |
-| To; right arrow | \to | → | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
-| Infinity | \infty | ∞ | x \to \infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
+| To; right arrow | \to | → | x\to\<sp\>\infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ | Also available: `\rightarrow` |
+| Infinity | \infty | ∞ | x\to\<sp\>\infty | `x \rightarrow \infty` | $`x \rightarrow \infty`$ |  |
 | Prime | \prime | ' | f\prime(x) | `f'(x)` | $`f'(x)`$ | |
 | Double prime | \pprime | ″ | f\pprime(x) | `f''(x)` | $`f''(x)`$ | |
 | Triple prime | \ppprime | ‴ | f\ppprime(x) | `f'''(x)` | $`f'''(x)`$ | |
 | Quadruple prime | \pppprime | ⁗ | f\pppprime(x) | `f''''(x)` | $`f''''(x)`$ | |
-| Integral | \int | ∫ | \int_0^1 x^2 dx | `\int_0^1 x^2 dx` | $`\int_0^1 x^2 dx`$ | |
-| Double Integral | \iint | ∬ | \iint f(x,y)dxdy | `\iint f(x,y)dxdy` | $`\iint f(x,y)dxdy`$ | |
-| Triple Integral | \iiint | ∭ | \iiint f(x,y,z)dxdydz | `\iiint f(x,y,z)dxdydz` | $`\iiint f(x,y,z)dxdydz`$ | |
-| Partial Derivative | \partial | ∂ | \partial f/\partial x | `\frac{\partial f}{\partial x}` | $`\frac{\partial f}{\partial x}`$ | |
-| Sum | \sum | ∑ | \sum x_i | `\sum x_{i}` | $`\sum x_{i}`$ | |
-| Product | \prod | ∏ | \prod x_i | `\prod x_{i}` | $`\prod x_{i}`$ | |
-| Delta/Change | \Delta | Δ | \Delta x | `\Delta x` | $`\Delta x`$ | |
-| Gradient/Nabla | \nabla | ∇ | \nabla f | `\nabla f` | $`\nabla f`$ | |
+| Integral | \int | ∫ | \int_0^1\<sp\>x^2\<sp\>dx | `\int_0^1 x^2 dx` | $`\int_0^1 x^2 dx`$ | |
+| Double Integral | \iint | ∬ | \iint\<sp\>f(x,y)dxdy | `\iint f(x,y)dxdy` | $`\iint f(x,y)dxdy`$ | |
+| Triple Integral | \iiint | ∭ | \iiint\<sp\>f(x,y,z)dxdydz | `\iiint f(x,y,z)dxdydz` | $`\iiint f(x,y,z)dxdydz`$ | |
+| Partial Derivative | \partial | ∂ | \partial\<sp\>f/\partial\<sp\>x | `\frac{\partial f}{\partial x}` | $`\frac{\partial f}{\partial x}`$ | |
+| Sum | \sum | ∑ | \sum\<sp\>x_i | `\sum x_{i}` | $`\sum x_{i}`$ | |
+| Product | \prod | ∏ | \prod\<sp\>x_i | `\prodx_{i}` | $`\prod x_{i}`$ | |
+| Delta/Change | \Delta | Δ | \Delta\<sp\>x | `\Delta x` | $`\Delta x`$ | |
+| Gradient/Nabla | \nabla | ∇ | \nabla\<sp\>f | `\nabla f` | $`\nabla f`$ | |
 
 ## Vectors and Geometry
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -165,11 +165,11 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Line Segment (overbar) | \overbar | | \overbar(AB) | `\overline{AB}` | $`\overline{AB}`$ | |
 | Line (left right arrow above) | \tvec | | (AB)\tvec\<sp\>\<sp\> | `\overleftrightarrow{AB}` | $`\overleftrightarrow{AB}`$ | |
 | Vector | \vec | ⃗ | \vec{v} | `\vec{v}` | $`\vec{v}`$ | Adds arrow accent to character |
-| Angle sign | \angle | ∠ | \angle ABC | `\angle ABC` | $`\angle ABC`$ | |
+| Angle sign | \angle | ∠ | \angle\<sp\>ABC | `\angle ABC` | $`\angle ABC`$ | |
 | Right angle sign | 221f Alt+x | ∟ | 221f Alt+x A | `∟A` | $`∟A`$ | Currently no AutoCorrect entry available |
-| Perpendicular | \perp | ⊥ | A \perp B | `A \perp B` | $`A \perp B`$ | |
+| Perpendicular | \perp | ⊥ | A\perp\<sp\>B | `A \perp B` | $`A \perp B`$ | |
 | Not perpendicular to | /\perp | ⊥̸ | \overbar(AB)\<sp\>/\perp\<sp\>\overbar(DF) | `\overline{AB} \not\perp \overline{DF}` | $`\overline{AB}\not\perp\overline{DF}`$ | |
-| Parallel | \parallel | ∥ | A \parallel B | `A \parallel B` | $`A \parallel B`$ | |
+| Parallel | \parallel | ∥ | A\parallel\<sp\>B | `A \parallel B` | $`A \parallel B`$ | |
 | Not parallel to | /\parallel | ∦ | \overbar(AB)\<sp\>/\parallel\<sp\>\overbar(CD)| `\overline{AB}\not\parallel\overline{CD}` | $`\overline{AB}\not\parallel\overline{CD}`$| |
 | Congruent to | \cong | ≅ | A\cong\<sp\>B| `A\cong B` | $`A\cong B`$ | | 
 | Not congruent to | /\cong | ≇ | A/\cong\<sp\>B| `A\not\cong B` | $`A\not\cong B`$ | | 
@@ -186,14 +186,14 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 ## Chemistry and Physics
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Right Arrow | \rightarrow | → | A \rightarrow B | `A \rightarrow B` | $`A \rightarrow B`$ | Also available: `\to` or `->` |
-| Left Right Arrow | \leftrightarrow | ↔ | A \leftrightarrow B | `A \leftrightarrow B` | $`A \leftrightarrow B`$ | |
-| Approximately | \approx | ≈ | pH \approx 7 | `pH \approx 7` | $`pH \approx 7`$ | |
-| Plus or Minus | \pm | ± | 5 \pm 0.1 | `5 \pm 0.1` | $`5 \pm 0.1`$ | Can also type `+-` |
-| Degrees Celsius | \degc | ℃ | 25\degc | `25\,^{\circ}\mathrm{C}` | $`25\,^{\circ}\mathrm{C}`$ | |
-| Degrees Fahrenheit | \degf | ℉ | 25\degf | `25\,^{\circ}\mathrm{F}` | $`25\,^{\circ}\mathrm{F}`$ | |
-| Much Less Than | \ll | ≪ | m_e \ll m_p | `m_e \ll m_p` | $`m_e \ll m_p`$ | Can also type `<<` |
-| Much Greater Than | \gg | ≫ | F_g \gg F_e | `F_g \gg F_e` | $`F_g \gg F_e`$ | Can also type `>>` |
+| Right Arrow | \rightarrow | → | A\rightarrow\<sp\>B | `A \rightarrow B` | $`A \rightarrow B`$ | Also available: `\to` or `->` |
+| Left Right Arrow | \leftrightarrow | ↔ | A\leftrightarrow\<sp\>B | `A \leftrightarrow B` | $`A \leftrightarrow B`$ | |
+| Approximately | \approx | ≈ | pH\approx\<sp\>7 | `pH \approx 7` | $`pH \approx 7`$ | |
+| Plus or Minus | \pm | ± | 5\pm\<sp\>0.1 | `5 \pm 0.1` | $`5 \pm 0.1`$ | Can also type `+-` |
+| Degrees Celsius | \degc | ℃ | 25\degc\<sp\> | `25\,^{\circ}\mathrm{C}` | $`25\,^{\circ}\mathrm{C}`$ | |
+| Degrees Fahrenheit | \degf | ℉ | 25\degf\<sp\> | `25\,^{\circ}\mathrm{F}` | $`25\,^{\circ}\mathrm{F}`$ | |
+| Much Less Than | \ll | ≪ | m_e\ll\<sp\>m_p | `m_e \ll m_p` | $`m_e \ll m_p`$ | Can also type `<<` |
+| Much Greater Than | \gg | ≫ | F_g\gg\<sp\>F_e | `F_g \gg F_e` | $`F_g \gg F_e`$ | Can also type `>>` |
 
 ## Matrix and Array Operations
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
@@ -204,19 +204,19 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Matrix with Parentheses | \pmatrix | ⒨ | \pmatrix(a&b@c&d) | `\begin{pmatrix} a & b \\ c & d \end{pmatrix}` | $`\begin{pmatrix} a & b \\ c & d \end{pmatrix}`$ | |
 | Matrix with Single Vertical Bars | \vmatrix | ⒱ | \vmatrix(a&b@c&d) | `\begin{vmatrix} a & b \\ c & d \end{vmatrix}` | $`\begin{vmatrix} a & b \\ c & d \end{vmatrix}`$ | Currently no AutoCorrect entry available. Can also type `24B1 Alt + X` |
 | Matrix with Double Vertical Bars | \Vmatrix | ⒩ | \Vmatrix(a&b@c&d) | `\begin{Vmatrix} a & b \\ c & d \end{Vmatrix}` | $`\begin{Vmatrix} a & b \\ c & d \end{Vmatrix}`$ | |
-| Vertical Bar/Determinant | \vert | \| | \vert A\vert | `\lvert A \rvert` | $`\lvert A \rvert`$ | Also available: `\|` (pipe character) |
+| Vertical Bar/Determinant | \vert | \| | \vert\<sp\>A\vert | `\lvert A \rvert` | $`\lvert A \rvert`$ | Also available: `\|` (pipe character) |
 | Matrix Column Separator | & | & | \matrix(a&b@c&d) |  | | Basic operator; no AutoCorrect needed |
 | Matrix Row Separator | @ | @ | \matrix(a&b@c&d) |  | | Basic operator; no AutoCorrect needed |
 
 ## Miscellaneous Common Symbols
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
 |-------------|---------|---------|---------------|------------------|----------------|--------|
-| Therefore | \therefore | ∴ | A=B, \therefore B=A | `A=B,\ \therefore B=A` | $`A=B,\ \therefore B=A`$ | |
-| Because | \because | ∵ | \because A=B, B=C | `\because A=B,\ B=C` | $`\because A=B,\ B=C`$ | |
-| Horizontal ellipsis centered vertically | \cdots | ⋯ | 1 + 2 + \cdots + n | `1 + 2 + \cdots + n` | $`1 + 2 + \cdots + n`$ | |
-| Vertical ellipsis centered horizontally | \vdots | ⋮ | \vdots | `\vdots` | $`\vdots`$ | |
-| Downward-slanting diagonal ellipsis | \ddots | ⋱ | \ddots | `\ddots` | $`\ddots`$ | |
-| General ellipsis (used in lists) | \dots | … | 1, 2, 3,\dots | `1, 2, 3,\dots` | $`1, 2, 3,\dots`$ | Also available: `\ldots` |
+| Therefore | \therefore | ∴ | A=B, \therefore\<sp\>B=A | `A=B,\ \therefore B=A` | $`A=B,\ \therefore B=A`$ | |
+| Because | \because | ∵ | \because\<sp\>A=B, B=C | `\because A=B,\ B=C` | $`\because A=B,\ B=C`$ | |
+| Horizontal ellipsis centered vertically | \cdots | ⋯ | 1 + 2 + \cdots\<sp\>+ n | `1 + 2 + \cdots + n` | $`1 + 2 + \cdots + n`$ | |
+| Vertical ellipsis centered horizontally | \vdots | ⋮ | \vdots\<sp\> | `\vdots` | $`\vdots`$ | |
+| Downward-slanting diagonal ellipsis | \ddots | ⋱ | \ddots\<sp\> | `\ddots` | $`\ddots`$ | |
+| General ellipsis (used in lists) | \dots | … | 1, 2, 3,\dots\<sp\> | `1, 2, 3,\dots` | $`1, 2, 3,\dots`$ | Also available: `\ldots` |
 
 ## Related pages
 - For information in adding, editing, viewing all Math AutoCorrect entries, or adjusting their settings, see [MICROSOFT SHOULD CREATE THIS PAGE](https://www.bing.com/search?q=MS+Word+add%2C+edit%2C+view+all+math+autocorrect+entries%2C+or+adjust+their+settings&form=QBLH&sp=-1&ghc=1&lq=0&pq=ms+word+add%2C+edit%2C+view+all+math+autocorrect+entries%2C+or+adjust+their+settings&sc=7-78&qs=n&sk=&cvid=975C5FEA4EB646D48CA9E228E3D32454&ghsh=0&ghacc=0&ghpl=)
