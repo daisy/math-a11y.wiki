@@ -101,15 +101,15 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Intersection | \cap | ∩ | A \cap\<sp\>B | `A \cap B` | $`A \cap B`$ | |
 | Biconditional | \leftrightarrow | ↔ | P\leftrightarrow\<sp\>Q | `P\leftrightarrow Q` | $`P\leftrightarrow Q`$ | |
 | Implication | \rightarrow | → | P\rightarrow\<sp\>Q | `P\rightarrow Q` | $`P\rightarrow Q`$ | |
-| And | \wedge | ∧ | P \wedge Q | `P \wedge\<sp\>Q` | $`P \wedge Q`$ | |
-| Or | \vee | ∨ | P \vee Q | `P \vee\<sp\>Q` | $`P \vee Q`$ | |
-| Not | \neg | ¬ | \neg\<sp\>P | `\neg\<sp\>P` | $`\neg P`$ | |
+| And | \wedge | ∧ | P \wedge\<sp\>Q | `P \wedge Q` | $`P \wedge Q`$ | |
+| Or | \vee | ∨ | P \vee\<sp\>Q | `P \vee Q` | $`P \vee Q`$ | |
+| Not | \neg | ¬ | \neg\<sp\>P | `\neg P` | $`\neg P`$ | |
 | Not AND (NAND) | 22bc Alt + x | ⊼ | P 22bc Alt + x Q | `P\barwedge Q` | $`P\barwedge Q`$ |
 | Not OR (NOR) | 22bd Alt + x | ⊽ | P 22bd Alt + x Q| `P \smalltriangledown Q` | $`P \smalltriangledown Q`$ | TODO |
 | Exclusive OR (XOR) | \oplus | ⊕ | P \oplus\<sp\>Q | | | TODO |
 | Exclusive NOR (XNOR) | \odot | ⊙ | P \odot\<sp\>Q | | | TODO |
-| For All | \forall | ∀ | \forall x | `\forall\<sp\>x` | $`\forall x`$ | |
-| There Exists | \exists | ∃ | \exists x | `\exists\<sp\>x` | $`\exists x`$ | |
+| For All | \forall | ∀ | \forall\<sp\>x | `\forallx` | $`\forall x`$ | |
+| There Exists | \exists | ∃ | \exists\<sp\>x | `\existsx` | $`\exists x`$ | |
 
 ## Special Sets
 | Description | Keyword | Symbol | Example Usage | LaTeX Equivalent | Example Output | Notes |
