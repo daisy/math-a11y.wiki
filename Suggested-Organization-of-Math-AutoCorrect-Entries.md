@@ -74,7 +74,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Not Greater Than | /> | ≯ | a /> b | `a \not> b` | $`a \not> b`$ |  |
 | Less Than or Equal | \le | ≤ | a \le\<sp\>b | `a \leq b` | $`a \leq b`$ | Also available: `\leq` or `<=` |
 | Neither Less Than Nor Equal to | /\le | ≰ | a /\le\<sp\>b | `a \not\leq b` | $`a \not\leq b`$ |  |
-| Greater Than or Equal | \ge | ≥ | a \ge b | `a \geq\<sp\>b` | $`a \geq b`$ | Also available: `\geq` or `>=` |
+| Greater Than or Equal | \ge | ≥ | a \ge\<sp\>b | `a \geq b` | $`a \geq b`$ | Also available: `\geq` or `>=` |
 | Neither Greater Than Nor Equal | /\ge | ≱ | a /\ge\<sp\>b | `a \not\geq b` | $`a \not\geq b`$ |  |
 | Approximately Equal | \approx | ≈ | a \approx\<sp\>b | `a \approx b` | $`a \approx b`$ | |
 | Proportional To | \propto | ∝ | a \propto\<sp\>b | `a \propto b` | $`a \propto b`$ | |
