@@ -128,7 +128,7 @@ For teachers and students: Start with the Basic Arithmetic Operations and Common
 | Beta | \beta | β | \beta | `\beta` | $`\beta`$ | For angles/radiation |
 | Chi | \chi |χ | \chi | `\chi` | $`\chi`$ | Used in statistics |
 | Delta | \delta | δ | \delta | `\delta` | $`\delta`$ | For change in a value |
-| Capital Delta | \Delta | Δ | `\Delta` | $`\Delta`$ | For change in a value |
+| Capital Delta | \Delta | Δ | \Delta | `\Delta` | $`\Delta`$ | For change in a value |
 | Gamma | \gamma | γ  | \gamma | `\gamma` | $`\gamma`$ | For angles/radiation |
 | Lambda | \lambda | λ | \lambda | `\lambda` | $`\lambda`$ | For wavelength |
 | Mu | \mu | μ | \mu | `\mu` | $`\mu`$ | for micro-prefix or friction |
