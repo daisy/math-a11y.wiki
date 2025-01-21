@@ -336,7 +336,7 @@
 |zero width space (0 em)|\zwsp||U+200B|ordinary|normal|
 
 # Math AutoReplace Shortcuts
-|Description|Math AutoCorrect|Glyph|Code|Spacing|LF Property|
+|Description|Math AutoReplace|Glyph|Code|Spacing|LF Property|
 |-------------|-------|-|--------|-------|-----------|
 |minus plus sign|-+|∓|U+2213|unary/binary|replacement|
 |rightwards arrow|->|→|U+2192|relational|replacement|
