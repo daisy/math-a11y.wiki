@@ -1,14 +1,8 @@
-# Work in Progress!
-## To-do list:
- - Settle on table column headers
- - Ensure examples are as general and basic as possible
- - Q/A:
-    * Double check AutoCorrect entry spellings (all AutoCorrect entries listed here should exist in [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
-    * Double check each example usage
-       - Verify \<sp\> is included everywhere it is needed
-       - Paste each example into the Equation Editor and verify it produces the expected expression
- - Reorganize the [Proposed New Math AutoCorrect Codes for Commonly Used Symbols](https://github.com/daisy/math-a11y/wiki/Proposed-New-Math-AutoCorrect-Codes-for-Commonly-Used-Symbols) with the same category headings as this listing.
- - Convert to HTML
+# Result
+
+We have created a sample HTML page that demonstrates how the above expected behavior could be achieved: [List of Commonly Used Math AutoCorrect Entries in Word 365](https://daisy.github.io/math-a11y/docs/ms-math/Listv2-of-Commonly-Used-Math-AutoCorrect-Entries-in-Word-365.html) and created an issue for it: [Improve list of Math AutoCorrect Codes found on the "Linear format equations using UnicodeMath and LaTeX in Word" support page #49](https://github.com/daisy/math-a11y/issues/49)
+
+That HTML page is a result of the discussions and the developmental work that was performed on this wiki page and produced an HTML version of our recommended listing of Math AutoCorrect Entries as an improvement to the existing table of Math AutoCorrect codes on the [Linear format equations using UnicodeMath and LaTeX in Word](https://support.microsoft.com/en-us/office/linear-format-equations-using-unicodemath-and-latex-in-word-2e00618d-b1fd-49d8-8cb4-8d17f25754f8) support.microsoft.com page. 
 
 ## Background and Need
 Math AutoCorrect in Word provides many codes for creating math expressions from the keyboard, but these codes can be challenging to find and use effectively. While these codes are powerful tools for entering mathematical expressions, their current documentation is difficult to navigate and not optimally organized for learning and reference.
