@@ -2,7 +2,7 @@
 
 ## List of Relavent Contents
 * Math AutoCorrect Entry Listings
-   - [List of Commonly Used Math AutoCorrect Entries in Word 365](https://daisy.github.io/math-a11y/docs/ms-math/Listv2-of-Commonly-Used-Math-AutoCorrect-Entries-in-Word-365.html#vectors-and-geometry) - A recommendation for creating an accessible list of commonly used Math AutoCorrect entries that are organized into categories with functional descriptions in the goal of making a desired entry easier to find.
+   - [List of Commonly Used Math AutoCorrect Entries in Word 365](https://daisy.github.io/math-a11y/docs/ms-math/Listv2-of-Commonly-Used-Math-AutoCorrect-Entries-in-Word-365.html) - A recommendation for creating an accessible list of commonly used Math AutoCorrect entries that are organized into categories with functional descriptions in the goal of making a desired entry easier to find.
       - The wiki page that the group used in developing the HTML recommendation: [Suggested Organization of Math AutoCorrect Entries](https://github.com/daisy/math-a11y/wiki/Suggested-Organization-of-Math-AutoCorrect-Entries)
    - [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical)) - An alphabetical dump of Math AutoComplete codes as found in Word 365 as dumped October 28, 2024.
    - [Reference List of Math Autocorrect Entries in MS Word 365 (Categorized)](https://github.com/daisy/math-a11y/wiki/Reference-List-of-Math-Autocorrect-Entries-in-MS-Word-365-(Categorized)) - A categorized dump of Math AutoComplete codes as found in Word 365 as dumped October 28, 2024.
