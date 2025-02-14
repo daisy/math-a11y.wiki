@@ -79,7 +79,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Ray|→|N/A|`\vec`|`\ray`|Students learn rays before vectors; current code creates unnecessary cognitive load|
 |Segment|‾|N/A|`\overbar`, `\overline`|`\seg`, `\segment`|Direct connection to mathematical terminology|
 |Measured angle|∡|U+2221|None|`\measangle`, `\measuredangle`||
-|Right angle|⦜|U+299C|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
+|Right angle|∟|U+221F|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
 |Triangle|△|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
 |Not parallel|∦|U+2226|`/\parallel`|`\notparallel`||
 |Ray|→|U+20D7 |`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
