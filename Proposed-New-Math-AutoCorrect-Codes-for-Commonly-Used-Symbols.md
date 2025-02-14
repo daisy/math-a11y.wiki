@@ -66,7 +66,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |----|------|----|----|----------------|-----|
 |Cents sign|¢|U+00A2|None|`\cents`|Commonly used to help young students understand money-related arithmetic.|
 
-#Numbers
+# Numbers
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
 |Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating`, `\repeat`|Common in early algebra; current codes don't reflect mathematical meaning|
