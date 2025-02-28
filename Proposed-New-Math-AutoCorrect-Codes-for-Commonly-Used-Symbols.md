@@ -82,7 +82,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Composition|∘|U+2218 |`\circ`|`\comp`||
 |Degrees|°|U+00B0|`\degree`|`\deg`||
 |Radians|㎭|U+33AD|N\A|`\rad`||
-
+|Join|⋈|U+22C8|`\bowtie`|`\join`||
+|End of proof, QED|∎|U+220E|N/A|`\qed`||
 
 
 ## Geometry and Measurement
@@ -90,7 +91,6 @@ Multiple proposed codes for a single symbol are separated by commas.
 |----|------|----|----|----------------|-----|
 |Circle|◯|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
 |Circle with dot inside|⊙|U+2299 |`\odot`|`\circledot`||
-
 |Line|$`\overleftrightarrow{AB}`$|N/A|None|`\line`|Uses the \tvec command.|
 |Segment|‾|N/A|`\overbar`, `\overline`|`\seg`|Direct connection to mathematical terminology|
 |Measured angle|∡|U+2221|None|`\measangle`||
