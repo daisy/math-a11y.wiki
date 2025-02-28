@@ -106,6 +106,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Set Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
+|Union|∪|U+222A|`\cup`|`\union`||
+|Union|⋃|U+22C3|`\bigcup`|`\Union`||
+|Intersection|∩|U+2229 |`\cap`|`\intersection`||
+|Intersection|⋂|U+22C2 |`\bigcap`|`\Intersection`||
 |Not a subset of|⊄|U+2284|`/\subset`|`\notsubset`||
 |Not a superset of|⊅|U+2285|`/\superset`|`\notsuperset`||
 |Neither a subset of nor equal to|⊈|U+2288|`/\subseteq`|`\notsubseteq`||
