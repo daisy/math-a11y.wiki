@@ -69,7 +69,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 # Numbers
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating`, `\repeat`|Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeat`|Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating`|Common in early algebra; current codes don't reflect mathematical meaning|
 
 ## Geometry and Measurement
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -77,9 +78,9 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Circle|◯|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
 |Line|$`\overleftrightarrow{AB}`$|N/A|None|`\line`|Uses the \tvec command.|
 |Ray|→|N/A|`\vec`|`\ray`|Students learn rays before vectors; current code creates unnecessary cognitive load|
-|Segment|‾|N/A|`\overbar`, `\overline`|`\seg`, `\segment`|Direct connection to mathematical terminology|
-|Measured angle|∡|U+2221|None|`\measangle`, `\measuredangle`||
-|Right angle|∟|U+221F|None|`\rightangle`, `\90angle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
+|Segment|‾|N/A|`\overbar`, `\overline`|`\seg`|Direct connection to mathematical terminology|
+|Measured angle|∡|U+2221|None|`\measangle`||
+|Right angle|∟|U+221F|None|`\rightangle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
 |Triangle|△|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
 |Not parallel to|∦|U+2226|N/A|`\notparallel`| Using `/\parallel` does not work.|
 |Ray|→|U+20D7 |`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
@@ -88,10 +89,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Inequalities and Relations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Not less than|≮|U+226E|`/<`|`\notless`, `\notlt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not greater than|≯|U+226F|`/>`|`\notgreater`, `\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither less than nor equal to|≰|U+2270|`/\le`|`\notleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\notgeq`, `\notge`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not less than|≮|U+226E|`/<`|`\nlt`,`\notlt'|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not greater than|≯|U+226F|`/>`|`\ngt`,`\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither less than nor equal to|≰|U+2270|`/\le`|`\nleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\nge`, `\notge`, `\ngeq`, `\notgeq`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Much greater than|≫|U+226B|`\gg`|`\muchgreater`||
 |Much less than|≪|U+226A|`\ll`|`\muchless`||
 |Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
@@ -118,10 +119,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Number Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Divides; is divisible by|∣|U+2223|`\mid`|`\divide`, `\divides`|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing `\mid` code.|
-|Does not divide; is not divisible by|∤|U+2224|None|`\notdivide`, `/\divide`, `/\divides`||
+|Divides; is divisible by|∣|U+2223|`\mid`|`\divide`|This alias directly describes the meaning of the symbol, making it more intuitive, especially for users who may not be familiar with the existing `\mid` code.|
+|Does not divide; is not divisible by|∤|U+2224|None|`\notdivide`||
 
-## Logic Operations
+## Logic/Boolean Operations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
 |Conjunction (AND), logical AND|∧|U+2227|`\vee`|`\and`, `\land`||
