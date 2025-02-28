@@ -145,9 +145,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Neither a superset of nor equal to|⊉|U+2289|`/\superseteq`|`\notsuperseteq`||
 |Subset of with not equal to|⊊|U+228A|`/\subseteq`|`\subsetnoteq`||
 |Superset of with not equal to|⊋|U+228B|`/\superseteq`|`\supersetnoteq`||
-|Element of; belongs to|∈|U+2208|`\in`|`\belongs`, `\memberof`|Current code doesn't reflect how the symbol is commonly read aloud ("belongs to" or "is a member of"). New alternatives match verbal expression.|
-|Element of; belongs to|∈|U+2208|`\in`|`\belongs`, `\element`|Pairs with `\notelement`|
+|Element of; belongs to|∈|U+2208|`\in`|`\belongs`||
+|Element of; belongs to|∈|U+2208|`\in`|`\element`|Pairs with `\notelement`|
 |Contains as member|∋|U+220B|`\ni`|`\contains`|Current code (`\ni`) is counterintuitive as it could be read as "not in". New code matches how the symbol is verbally expressed ("contains as a member").|
+|Contains as member|∋|U+220B|`\ni`|`\owns`|Current code (`\ni`) is counterintuitive as it could be read as "not in". This alternative is how it is frequenty expressed.|
 
 ## Number Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
