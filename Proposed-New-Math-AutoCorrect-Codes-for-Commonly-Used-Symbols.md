@@ -126,15 +126,6 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Quadruple prime|⁗|U+2057|`\pppprime`|`\qprime`|||||
 |Quadruple prime|⁗|U+2057|`\pppprime`|`\quadprime`|||||
 
-## Special Sets
-|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
-|----|------|----|----|----------------|-----|
-|Complex Numbers|ℂ|U+2102|`\doubleC`|`\complex`||
-|Integers|ℤ|U+2124|`\doubleZ`|`\integers`||
-|Natural Numbers|ℕ|U+2115|`\doubleN`|`\naturals`||
-|Rational Numbers|ℚ|U+211A|`\doubleQ`|`\rationals`||
-|Real Numbers|ℝ|U+211D|`\doubleR`|`\reals`||
-
 ## Set Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
