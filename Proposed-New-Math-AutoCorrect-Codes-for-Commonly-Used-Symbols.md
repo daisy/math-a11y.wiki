@@ -79,18 +79,24 @@ Multiple proposed codes for a single symbol are separated by commas.
 | Square root |√|U+221A |`\sqrt|`\2root`||
 | Cube root |∛|U+221B |`\cbrt|`\3root`||
 | Fourth root |∜|U+221C |`\qdrt|`\4root`||
-
 |Composition|∘|U+2218 |`\circ`|`\comp`||
+|Degrees|°|U+00B0|`\degree`|`\deg`||
+|Radians|㎭|U+33AD|N\A|`\rad`||
+
+
 
 ## Geometry and Measurement
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
 |Circle|◯|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
+|Circle with dot inside|⊙|U+2299 |`\odot`|`\circledot`||
+
 |Line|$`\overleftrightarrow{AB}`$|N/A|None|`\line`|Uses the \tvec command.|
 |Segment|‾|N/A|`\overbar`, `\overline`|`\seg`|Direct connection to mathematical terminology|
 |Measured angle|∡|U+2221|None|`\measangle`||
 |Right angle|∟|U+221F|None|`\rightangle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
 |Triangle|△|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
+|Parallelogram|▱|U+25B1|`\underline`|`parallelogram`|
 |Not parallel to|∦|U+2226|N/A|`\notparallel`| Using `/\parallel` does not work.|
 |Ray|→|U+20D7 |`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
 |Arc|⌢|U+23DC |`\overparen`|`\arc`|Current code reflects shape rather than mathematical meaning; new code matches standard geometric terminology and verbal expression|
@@ -102,6 +108,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Not greater than|≯|U+226F|`/>`|`\ngt`,`\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Neither less than nor equal to|≰|U+2270|`/\le`|`\nleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Neither greater than nor equal to|≱|U+2271|`/\ge`|`\nge`, `\notge`, `\ngeq`, `\notgeq`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Logical not|¬|U+00AC|`\neg`|`\not`||
 |Much greater than|≫|U+226B|`\gg`|`\muchgreater`||
 |Much less than|≪|U+226A|`\ll`|`\muchless`||
 |Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
@@ -112,6 +119,12 @@ Multiple proposed codes for a single symbol are separated by commas.
 |----|------|----|----|----------------|-----|
 |Double integral|∬|U+222C |`\iint`|`\doubleint`|More intuitive than repeating the letter|
 |Triple integral|∭|U+222D |`\iiint`|`\tripleint`|More intuitive than repeating the letter|
+|Double prime|″|U+2033|`\pprime`|`\dprime`|||||
+|Double prime|″|U+2033|`\pprime`|`\doubleprime`|||||
+|Triple prime|‴|U+2034|`\ppprime`|`\tprime`|||||
+|Triple prime|‴|U+2034|`\ppprime`|`\tripleprime`|||||
+|Quadruple prime|⁗|U+2057|`\pppprime`|`\qprime`|||||
+|Quadruple prime|⁗|U+2057|`\pppprime`|`\quadprime`|||||
 
 ## Special Sets
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -128,7 +141,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Union|∪|U+222A|`\cup`|`\union`||
 |Union|⋃|U+22C3|`\bigcup`|`\Union`||
 |Intersection|∩|U+2229 |`\cap`|`\intersection`||
-|Intersection|⋂|U+22C2 |`\bigcap`|`\Intersection`||
+|Intersection|⋂|U+22C2 |`\bigcap`|`\Intersection`|||Parallelogram|▱|U+25B1|`\underline`|`parallelogram`|
+
 |Not a subset of|⊄|U+2284|`/\subset`|`\notsubset`||
 |Not a superset of|⊅|U+2285|`/\superset`|`\notsuperset`||
 |Neither a subset of nor equal to|⊈|U+2288|`/\subseteq`|`\notsubseteq`||
