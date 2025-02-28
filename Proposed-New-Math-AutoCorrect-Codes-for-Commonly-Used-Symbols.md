@@ -148,7 +148,9 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Element of; belongs to|∈|U+2208|`\in`|`\belongs`||
 |Element of; belongs to|∈|U+2208|`\in`|`\element`|Pairs with `\notelement`|
 |Contains as member|∋|U+220B|`\ni`|`\contains`|Current code (`\ni`) is counterintuitive as it could be read as "not in". New code matches how the symbol is verbally expressed ("contains as a member").|
-|Contains as member|∋|U+220B|`\ni`|`\owns`|Current code (`\ni`) is counterintuitive as it could be read as "not in". This alternative is how it is frequenty expressed.|
+|Contains as member|∋|U+220B|`\ni`|`\owns`|Current code (`\ni`) is counterintuitive as it could be read as "not in". This alternative is how it is frequently expressed.|
+|Power set|℘|U+2118|`\wp`|`\powerset`||
+|Set complement|∁|U+2201|N/A|`\complement`||
 
 ## Number Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
