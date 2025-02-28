@@ -75,10 +75,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Basic Symbols and Operations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-| Infinity |∞|U+221E |`\infty|`\infinity`||
-| Square root |√|U+221A |`\sqrt|`\2root`||
-| Cube root |∛|U+221B |`\cbrt|`\3root`||
-| Fourth root |∜|U+221C |`\qdrt|`\4root`||
+| Infinity |∞|U+221E |`\infty`|`\infinity`||
+| Square root |√|U+221A |`\sqrt`|`\2root`||
+| Cube root |∛|U+221B |`\cbrt`|`\3root`||
+| Fourth root |∜|U+221C |`\qdrt`|`\4root`||
 |Composition|∘|U+2218 |`\circ`|`\comp`||
 |Degrees|°|U+00B0|`\degree`|`\deg`||
 |Radians|㎭|U+33AD|N\A|`\rad`||
@@ -104,10 +104,16 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Inequalities and Relations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Not less than|≮|U+226E|`/<`|`\nlt`,`\notlt'|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not greater than|≯|U+226F|`/>`|`\ngt`,`\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither less than nor equal to|≰|U+2270|`/\le`|`\nleq`, `\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\nge`, `\notge`, `\ngeq`, `\notgeq`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not less than|≮|U+226E|`/<`|`\nlt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not less than|≮|U+226E|`/<`|`\notlt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not greater than|≯|U+226F|`/>`|`\ngt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Not greater than|≯|U+226F|`/>`|`\notgt`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither less than nor equal to|≰|U+2270|`/\le`|`\nleq`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither less than nor equal to|≰|U+2270|`/\le`|`\notle`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\nge`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\notge`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\ngeq`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
+|Neither greater than nor equal to|≱|U+2271|`/\ge`|`\notgeq`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Logical not|¬|U+00AC|`\neg`|`\not`||
 |Much greater than|≫|U+226B|`\gg`|`\muchgreater`||
 |Much less than|≪|U+226A|`\ll`|`\muchless`||
@@ -133,7 +139,6 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Union|⋃|U+22C3|`\bigcup`|`\Union`||
 |Intersection|∩|U+2229 |`\cap`|`\intersection`||
 |Intersection|⋂|U+22C2 |`\bigcap`|`\Intersection`|||Parallelogram|▱|U+25B1|`\underline`|`parallelogram`|
-
 |Not a subset of|⊄|U+2284|`/\subset`|`\notsubset`||
 |Not a superset of|⊅|U+2285|`/\superset`|`\notsuperset`||
 |Neither a subset of nor equal to|⊈|U+2288|`/\subseteq`|`\notsubseteq`||
