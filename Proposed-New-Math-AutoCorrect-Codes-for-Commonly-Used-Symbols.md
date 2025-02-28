@@ -161,8 +161,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Logic/Boolean Operations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Conjunction (AND), logical AND|∧|U+2227|`\vee`|`\and`, `\land`||
-|Disjunction (OR), logical OR|∨|U+2228|`\wedge`|`\or`, `\lor`||
+|Conjunction (AND), logical AND|∧|U+2227|`\vee`|`\and`||
+|Conjunction (AND), logical AND|∧|U+2227|`\vee`|`\land`||
+|Disjunction (OR), logical OR|∨|U+2228|`\wedge`|`\or`||
+|Disjunction (OR), logical OR|∨|U+2228|`\wedge`|`\lor`||
 |Not AND (NAND)|⊼|U+22BC|None|`\nand`||
 |Not OR (NOR)|⊽|U+22BD|None|`\nor`||
 |Exclusive OR (XOR)|⊕|U+2295|`\oplus`|`\xor`||
@@ -173,10 +175,13 @@ Multiple proposed codes for a single symbol are separated by commas.
 |----|------|----|----|----------------|-----|
 |Proves|⊢|U+22A2|`\vdash`|`\proves`||
 |Tautology (Always True)|⊤|U+22A4|`\top`|`\tautology`||
-|Contradiction (Always False)|⊥|U+22A5|`\bot`|`\false`, `\contradiction`||
-|Implication (If...then)|→|U+2192|`\rightarrow`|`\implication`, `\implies` ||
+|Contradiction (Always False)|⊥|U+22A5|`\bot`|`\false`||
+|Contradiction (Always False)|⊥|U+22A5|`\bot`|`\contradiction`||
+|Implication (If...then)|→|U+2192|`\rightarrow`|`\implication`||
+|Implication (If...then)|→|U+2192|`\rightarrow`|`\implies` ||
 |Biconditional (If and only if)|↔|U+2194|`\leftrightarrow`|`\biconditional`||
-|Implication, double arrow (If...then)|⇒|U+21D2|`\rightarrow`|`\Implication`, `\Implies` ||
+|Implication, double arrow (If...then)|⇒|U+21D2|`\rightarrow`|`\Implication`||
+|Implication, double arrow (If...then)|⇒|U+21D2|`\rightarrow`|`\Implies` ||
 |Biconditional, double arrow (If and only if)|⇔|U+21D4|`\leftrightarrow`|`\Biconditional`||
 |Forces|⊩|U+22A9|None|`\forces`||
 |Entailment|⊨|U+22A8|`\models`|`\entailment`, `\true`||
