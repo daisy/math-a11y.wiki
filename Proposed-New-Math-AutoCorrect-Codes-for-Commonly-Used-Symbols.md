@@ -77,7 +77,6 @@ Multiple proposed codes for a single symbol are separated by commas.
 |----|------|----|----|----------------|-----|
 |Circle|◯|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
 |Line|$`\overleftrightarrow{AB}`$|N/A|None|`\line`|Uses the \tvec command.|
-|Ray|→|N/A|`\vec`|`\ray`|Students learn rays before vectors; current code creates unnecessary cognitive load|
 |Segment|‾|N/A|`\overbar`, `\overline`|`\seg`|Direct connection to mathematical terminology|
 |Measured angle|∡|U+2221|None|`\measangle`||
 |Right angle|∟|U+221F|None|`\rightangle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
@@ -138,8 +137,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Proves|⊢|U+22A2|`\vdash`|`\proves`||
 |Tautology (Always True)|⊤|U+22A4|`\top`|`\tautology`||
 |Contradiction (Always False)|⊥|U+22A5|`\bot`|`\false`, `\contradiction`||
-|Implication (If...then)|→|U+2192|`\rightarrow`|`\implication`||
+|Implication (If...then)|→|U+2192|`\rightarrow`|`\implication`, `\implies` ||
 |Biconditional (If and only if)|↔|U+2194|`\leftrightarrow`|`\biconditional`||
+|Implication, double arrow (If...then)|⇒|U+21D2|`\rightarrow`|`\Implication`, `\Implies` ||
+|Biconditional, double arrow (If and only if)|⇔|U+21D4|`\leftrightarrow`|`\Biconditional`||
 |Forces|⊩|U+22A9|None|`\forces`||
 |Entailment|⊨|U+22A8|`\models`|`\entailment`, `\true`||
 |For all|∀|N/A|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
