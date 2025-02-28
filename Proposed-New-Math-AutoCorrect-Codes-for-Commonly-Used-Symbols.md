@@ -184,7 +184,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Implication, double arrow (If...then)|⇒|U+21D2|`\rightarrow`|`\Implies` ||
 |Biconditional, double arrow (If and only if)|⇔|U+21D4|`\leftrightarrow`|`\Biconditional`||
 |Forces|⊩|U+22A9|None|`\forces`||
-|Entailment|⊨|U+22A8|`\models`|`\entailment`, `\true`||
+|Entailment|⊨|U+22A8|`\models`|`\entailment`||
+|Entailment|⊨|U+22A8|`\models`|`\true`||
 |For all|∀|N/A|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
 |There exists|∃|N/A|`\exists`|`\forsome`|Matches common verbal description|
 
