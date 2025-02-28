@@ -72,6 +72,16 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeat`|Common in early algebra; current codes don't reflect mathematical meaning|
 |Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating`|Common in early algebra; current codes don't reflect mathematical meaning|
 
+## Basic Symbols and Operations
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+| Infinity |∞|U+221E |`\infty|`\infinity`||
+| Square root |√|U+221A |`\sqrt|`\2root`||
+| Cube root |∛|U+221B |`\cbrt|`\3root`||
+| Fourth root |∜|U+221C |`\qdrt|`\4root`||
+
+|Composition|∘|U+2218 |`\circ`|`\comp`||
+
 ## Geometry and Measurement
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
@@ -103,6 +113,15 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Double integral|∬|U+222C |`\iint`|`\doubleint`|More intuitive than repeating the letter|
 |Triple integral|∭|U+222D |`\iiint`|`\tripleint`|More intuitive than repeating the letter|
 
+## Special Sets
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Complex Numbers|ℂ|U+2102|`\doubleC`|`\complex`||
+|Integers|ℤ|U+2124|`\doubleZ`|`\integers`||
+|Natural Numbers|ℕ|U+2115|`\doubleN`|`\naturals`||
+|Rational Numbers|ℚ|U+211A|`\doubleQ`|`\rationals`||
+|Real Numbers|ℝ|U+211D|`\doubleR`|`\reals`||
+
 ## Set Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
@@ -117,6 +136,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Subset of with not equal to|⊊|U+228A|`/\subseteq`|`\subsetnoteq`||
 |Superset of with not equal to|⊋|U+228B|`/\superseteq`|`\supersetnoteq`||
 |Element of; belongs to|∈|U+2208|`\in`|`\belongs`, `\memberof`|Current code doesn't reflect how the symbol is commonly read aloud ("belongs to" or "is a member of"). New alternatives match verbal expression.|
+|Element of; belongs to|∈|U+2208|`\in`|`\belongs`, `\element`|Pairs with `\notelement`|
 |Contains as member|∋|U+220B|`\ni`|`\contains`|Current code (`\ni`) is counterintuitive as it could be read as "not in". New code matches how the symbol is verbally expressed ("contains as a member").|
 
 ## Number Theory
@@ -149,6 +169,5 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Entailment|⊨|U+22A8|`\models`|`\entailment`, `\true`||
 |For all|∀|N/A|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
 |There exists|∃|N/A|`\exists`|`\forsome`|Matches common verbal description|
-
 
 
