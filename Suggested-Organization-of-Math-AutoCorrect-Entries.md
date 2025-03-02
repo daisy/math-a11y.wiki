@@ -1,6 +1,6 @@
 # Result
 
-We have created a sample HTML page as a result of our work: [List of Commonly Used Math AutoCorrect Entries in Word 365](https://daisy.github.io/math-a11y/docs/ms-math/Listv2-of-Commonly-Used-Math-AutoCorrect-Entries-in-Word-365.html) and created an issue for it: [Improve list of Math AutoCorrect Codes found on the "Linear format equations using UnicodeMath and LaTeX in Word" support page #49](https://github.com/daisy/math-a11y/issues/49)
+We have created a sample HTML page as a result of our work: [List of Commonly Used Math AutoCorrect Entries in Word 365](https://daisy.github.io/math-a11y/docs/ms-math/List-of-Commonly-Used-Math-AutoCorrect-Entries-in-Word-365.html) and created an issue for it: [Improve list of Math AutoCorrect Codes found on the "Linear format equations using UnicodeMath and LaTeX in Word" support page #49](https://github.com/daisy/math-a11y/issues/49)
 
 That HTML page is a result of the discussions and the developmental work that was performed on this wiki page. It is our recommended listing of Math AutoCorrect Entries as an improvement to the existing table of Math AutoCorrect codes on the [Linear format equations using UnicodeMath and LaTeX in Word](https://support.microsoft.com/en-us/office/linear-format-equations-using-unicodemath-and-latex-in-word-2e00618d-b1fd-49d8-8cb4-8d17f25754f8) support.microsoft.com page. 
 
