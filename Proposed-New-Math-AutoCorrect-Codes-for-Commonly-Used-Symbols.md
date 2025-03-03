@@ -7,47 +7,6 @@ This page is the product of the following two discussions:
 
 For reference, there is a complete list of the MathAutoCorrect shortcodes in MS Word 365 in the wiki: [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
 
-# Background and Need
-The Microsoft Word Equation Editor's UnicodeMath linear input system, with its AutoCorrect short codes, is a crucial tool for users who rely on screen readers to create and edit mathematical content. While the existing system of short codes is comprehensive, many of these codes were designed to reflect the visual appearance of symbols (e.g., \cup for union, \cap for intersection) rather than their mathematical meaning. This creates unnecessary cognitive load for several key user groups:
-
- - Screen reader users who cannot see the visual representation
- - Students learning mathematical concepts for the first time
- - Teachers and content creators who need to work efficiently
- - Users whose primary language isn't English
-
-The goal of this page is to enhance math accessibility through intuitive Math AutoCorrect short codes. While the existing codes are maintained for users who prefer them, these additional short codes provide many benefits:
-
-1. Improved Accessibility
-   - Provides meaning-based alternatives to shape-based codes
-   - Aligns with how mathematical concepts are verbalized by screen readers
-   - Reduces the need to memorize non-intuitive symbol names
-
-2. Enhanced Learning Support
-   - Matches the language used in classroom instruction
-   - Reflects how concepts are explained in textbooks
-
-3. Increased Efficiency
-   - Offers intuitive alternatives that are easier to remember
-   - Reduces the need to consult documentation
-
-4. Better User Experience
-   - Provides clear, purpose-driven alternatives (e.g., \union vs \cup)
-   - Improves consistency with mathematical terminology
-   - Supports both novice and advanced users
-
-# Implementation Approach
-The additions proposed should:
- - Focus on commonly used mathematical operations 
-   - focus on those that particularly benefit students in elementary through undergraduate education
-   - support building intuitive connections between symbols and their meanings to enhance mathematical understanding
- - Note the distinction of focusing on cases where the current code creates unnecessary cognitive load rather than cases where learning the notation itself is valuable:
-    - Add alternatives when the current code reflects arbitrary visual appearance
-    - Don't replace conventional codes when the symbol itself is part of mathematical vocabulary (Preserve conventional notation where it serves pedagogical value)
- - Complement rather than replace existing codes
- - Avoid conflicts with existing codes
- - Follow consistent naming patterns
- - Prioritize clarity over brevity
-
 # Proposed New Math AutoCorrect Entries for Commonly Used Symbols
 
 ## How to Read These Tables
