@@ -57,7 +57,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Triangle|△|U+25B3|None|`\triangle`|This is read as "white up-pointing triangle."|
 |Parallelogram|▱|U+25B1|`\underline`|`parallelogram`|
 |Not parallel to|∦|U+2226|N/A|`\notparallel`| Using `/\parallel` does not work.|
-|Ray|→|U+20D7 |`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
+|Ray (combining right arrow above)|⃗|U+20D7 |`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
 |Arc|⌢|U+23DC |`\overparen`|`\arc`|Current code reflects shape rather than mathematical meaning; new code matches standard geometric terminology and verbal expression|
 
 ## Inequalities and Relations
