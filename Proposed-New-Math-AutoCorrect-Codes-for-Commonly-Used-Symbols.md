@@ -28,8 +28,9 @@ Multiple proposed codes for a single symbol are separated by commas.
 # Numbers
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeat`|Common in early algebra; current codes don't reflect mathematical meaning|
-|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating`|Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeat` | Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating` | Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\vinculum` | Common in early algebra; current codes don't reflect mathematical meaning|
 
 ## Basic Symbols and Operations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -43,6 +44,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Radians|㎭|U+33AD|N\A|`\rad`||
 |Join|⋈|U+22C8|`\bowtie`|`\join`||
 |End of proof, QED|∎|U+220E|N/A|`\qed`||
+|End of proof, QED|∎|U+220E|N/A|`\endproof`||
 
 
 ## Geometry and Measurement
@@ -148,4 +150,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |For all|∀|U+2200|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
 |There exists|∃|U+2203|`\exists`|`\forsome`|Matches common verbal description|
 
+## Statistics
+|Standard deviation|σ|U+03C3| |`\stddev`||
+|Population mean|μ|U+03BC| |`\mean`||
+|Correlation coefficient|ρ|U+03C1| |`\corr`||
 
