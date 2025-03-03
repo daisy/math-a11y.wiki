@@ -153,6 +153,8 @@ Multiple proposed codes for a single symbol are separated by commas.
 |There exists|∃|U+2203|`\exists`|`\forsome`|Matches common verbal description|
 
 ## Statistics
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
 |Standard deviation|σ|U+03C3|`\sigma`|`\stddev`||
 |Population mean|μ|U+03BC|`\mu`|`\mean`||
 |Correlation coefficient|ρ|U+03C1|`\rho`|`\corr`||
