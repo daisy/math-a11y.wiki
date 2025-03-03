@@ -160,3 +160,12 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Correlation coefficient|ρ|U+03C1|`\rho`|`\corr`||
 |Expected value|𝔼|U+1D53C|`\doubleE`|`\expect`||
 |Probability|ℙ|U+2119|`\doubleP`|`\prob`||
+
+## Matrix Operations
+|Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
+|----|------|----|----|----------------|-----|
+|Kronecker product | ⊗ | U+2297 | `\otimes` | `\kron` | Used in matrix operations to denote the Kronecker (tensor) product|
+|Hadamard product | ⊙ | U+2299 | `\odot` | `\hadamard` | Element-wise multiplication of matrices of the same dimensions|
+|Adjoint/Hermitian transpose | † | U+2020 | None | `\adjoint` | Used for conjugate transpose in complex matrices|
+|Identity matrix | 𝐈 | U+1D408 | None | `\identity` | Represents the identity matrix, often denoted with bold I|
+|Direct sum | ⊕ | U+2295 | `\oplus` | `\directsum` | Used in block matrix operations|
