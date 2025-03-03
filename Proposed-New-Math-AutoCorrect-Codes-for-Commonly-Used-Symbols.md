@@ -15,7 +15,7 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 2. Symbol - The mathematical symbol
 3. Unicode Hex Value - The Unicode hexadecimal value for the symbol
 4. Existing Entries(s) - Current AutoCorrect entries(s) if any exist, or "None" if the symbol has no current AutoCorrect entry
-5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry(s), shown in `backticks`
+5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry
 6. Notes - Additional context or important information
 
 Multiple proposed codes for a single symbol are separated by commas.
