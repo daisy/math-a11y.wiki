@@ -152,10 +152,11 @@ Multiple proposed codes for a single symbol are separated by commas.
 |For all|∀|U+2200|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
 |There exists|∃|U+2203|`\exists`|`\forsome`|Matches common verbal description|
 
-## Statistics
+## Statistics and Probablility 
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
 |Standard deviation|σ|U+03C3|`\sigma`|`\stddev`||
 |Population mean|μ|U+03BC|`\mu`|`\mean`||
 |Correlation coefficient|ρ|U+03C1|`\rho`|`\corr`||
-
+|Expected value|𝔼|U+1D53C|`\doubleE`|`\expect`||
+|Probability|ℙ|U+2119|`\doubleP`|`\prob`||
