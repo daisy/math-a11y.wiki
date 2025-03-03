@@ -81,17 +81,19 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
 |Not congruent to|≢|U+2262|`/\cong`|`\notcong`||
 
-## Integration
+## Calculus
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
 |Double integral|∬|U+222C |`\iint`|`\doubleint`|More intuitive than repeating the letter|
 |Triple integral|∭|U+222D |`\iiint`|`\tripleint`|More intuitive than repeating the letter|
-|Double prime|″|U+2033|`\pprime`|`\dprime`|||||
-|Double prime|″|U+2033|`\pprime`|`\doubleprime`|||||
-|Triple prime|‴|U+2034|`\ppprime`|`\tprime`|||||
-|Triple prime|‴|U+2034|`\ppprime`|`\tripleprime`|||||
-|Quadruple prime|⁗|U+2057|`\pppprime`|`\qprime`|||||
-|Quadruple prime|⁗|U+2057|`\pppprime`|`\quadprime`|||||
+|Double prime|″|U+2033|`\pprime`|`\dprime`||
+|Double prime|″|U+2033|`\pprime`|`\doubleprime`||
+|Triple prime|‴|U+2034|`\ppprime`|`\tprime`||
+|Triple prime|‴|U+2034|`\ppprime`|`\tripleprime`||
+|Quadruple prime|⁗|U+2057|`\pppprime`|`\qprime`||
+|Quadruple prime|⁗|U+2057|`\pppprime`|`\quadprime`||
+|Nabla/Gradient|∇|U+2207|`\nabla`|`\grad`||
+|Laplacian|∆|U+2206|`\inc`|`\laplace`||
 
 ## Set Theory
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -151,7 +153,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |There exists|∃|U+2203|`\exists`|`\forsome`|Matches common verbal description|
 
 ## Statistics
-|Standard deviation|σ|U+03C3| |`\stddev`||
-|Population mean|μ|U+03BC| |`\mean`||
-|Correlation coefficient|ρ|U+03C1| |`\corr`||
+|Standard deviation|σ|U+03C3|`\sigma`|`\stddev`||
+|Population mean|μ|U+03BC|`\mu`|`\mean`||
+|Correlation coefficient|ρ|U+03C1|`\rho`|`\corr`||
 
