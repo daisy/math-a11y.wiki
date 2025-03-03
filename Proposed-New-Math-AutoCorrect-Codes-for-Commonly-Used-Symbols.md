@@ -77,7 +77,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Much greater than|≫|U+226B|`\gg`|`\muchgreater`||
 |Much less than|≪|U+226A|`\ll`|`\muchless`||
 |Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not congruent to|≢|U+2247|`/\cong`|`\notcong`||
+|Not congruent to|≢|U+2262|`/\cong`|`\notcong`||
 
 ## Integration
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
@@ -145,7 +145,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Forces|⊩|U+22A9|None|`\forces`||
 |Entailment|⊨|U+22A8|`\models`|`\entailment`||
 |Entailment|⊨|U+22A8|`\models`|`\true`||
-|For all|∀|N/A|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
-|There exists|∃|N/A|`\exists`|`\forsome`|Matches common verbal description|
+|For all|∀|U+2200|`\forall`|`\foreach`|Matches common programming terminology and verbal description|
+|There exists|∃|U+2203|`\exists`|`\forsome`|Matches common verbal description|
 
 
