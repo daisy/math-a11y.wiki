@@ -120,10 +120,10 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Logic/Boolean Operations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Conjunction (AND), logical AND|∧|U+2227|`\vee`|`\and`||
-|Conjunction (AND), logical AND|∧|U+2227|`\vee`|`\land`||
-|Disjunction (OR), logical OR|∨|U+2228|`\wedge`|`\or`||
-|Disjunction (OR), logical OR|∨|U+2228|`\wedge`|`\lor`||
+|Conjunction (AND), logical AND|∧|U+2227|`\wedge`|`\and`||
+|Conjunction (AND), logical AND|∧|U+2227|`\wedge`|`\land`||
+|Disjunction (OR), logical OR|∨|U+2228|`\vee`|`\or`||
+|Disjunction (OR), logical OR|∨|U+2228|`\vee`|`\lor`||
 |Not AND (NAND)|⊼|U+22BC|None|`\nand`||
 |Not OR (NOR)|⊽|U+22BD|None|`\nor`||
 |Exclusive OR (XOR)|⊕|U+2295|`\oplus`|`\xor`||
