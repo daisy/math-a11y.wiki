@@ -28,9 +28,9 @@ Multiple proposed codes for a single symbol are separated by commas.
 ## Numbers
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
-|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeat` | Common in early algebra; current codes don't reflect mathematical meaning|
-|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\repeating` | Common in early algebra; current codes don't reflect mathematical meaning|
-|Repeating decimal|‾|N/A|`\overbar`, `\overline`|`\vinculum` | Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|¯|U+00AF|`\overbar`, `\overline`|`\repeat` | Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|¯|U+00AF|`\overbar`, `\overline`|`\repeating` | Common in early algebra; current codes don't reflect mathematical meaning|
+|Repeating decimal|¯|U+00AF|`\overbar`, `\overline`|`\vinculum` | Common in early algebra; current codes don't reflect mathematical meaning|
 
 ## Basic Symbols and Operations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
@@ -59,7 +59,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Parallelogram|▱|U+25B1|`\underline`|`\parallelogram`|
 |Not parallel to|∦|U+2226|N/A|`\notparallel`| Using `/\parallel` does not work.|
 |Ray (combining right arrow above)|⃗|U+20D7 |`\vec`|`\ray`|Students learn rays before vectors in geometry; current code creates unnecessary cognitive load by using vector terminology for a basic geometric concept|
-|Arc|⌢|U+23DC |`\overparen`|`\arc`|Current code reflects shape rather than mathematical meaning; new code matches standard geometric terminology and verbal expression|
+|Arc|⏜|U+23DC |`\overparen`|`\arc`|Current code reflects shape rather than mathematical meaning; new code matches standard geometric terminology and verbal expression|
 
 ## Inequalities and Relations
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
