@@ -52,7 +52,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |----|------|----|----|----------------|-----|
 |Circle|◯|U+25EF|None|`\circle`|The circle symbol is larger than the letter O, but could possibly be confused with the letter O. Note that `\odot` produces ⊙, which is read as "circle dot operator."|
 |Circle with dot inside|⊙|U+2299 |`\odot`|`\circledot`||
-|Line|⃡|U+20E1|`\tvec`|`\line`||
+|Line (combining left-right arrow above)|⃡|U+20E1|`\tvec`|`\line`||
 |Segment|‾|N/A|`\overbar`, `\overline`|`\seg`|Direct connection to mathematical terminology|
 |Measured angle|∡|U+2221|None|`\measangle`||
 |Right angle|∟|U+221F|None|`\rightangle`|This symbol does not appear in any of the galleries of Word's equation toolbar.|
