@@ -144,7 +144,7 @@ Multiple proposed codes for a single symbol are separated by commas.
 |Biconditional (If and only if)|↔|U+2194|`\leftrightarrow`|`\biconditional`||
 |Implication, double arrow (If...then)|⇒|U+21D2|`\Rightarrow`|`\Implication`||
 |Implication, double arrow (If...then)|⇒|U+21D2|`\Rightarrow`|`\Implies` ||
-|Biconditional, double arrow (If and only if)|⇔|U+21D4|`\leftrightarrow`|`\Biconditional`||
+|Biconditional, double arrow (If and only if)|⇔|U+21D4|`\Leftrightarrow`|`\Biconditional`||
 |Forces|⊩|U+22A9|None|`\forces`||
 |Entailment|⊨|U+22A8|`\models`|`\entailment`||
 |Entailment|⊨|U+22A8|`\models`|`\true`||
