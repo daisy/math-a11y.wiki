@@ -12,7 +12,7 @@ For reference, there is a complete list of the MathAutoCorrect shortcodes in MS 
 ## How to Read These Tables
 Each section contains a table organizing proposed new Math AutoCorrect entries by mathematical category. The tables have six columns:
 1. Name - Description of the symbol
-2. Symbol - The mathematical symbol
+2. Symbol - The mathematical symbol as it's Unicode character
 3. Unicode Hex Value - The Unicode hexadecimal value for the symbol
 4. Existing Entries(s) - Current AutoCorrect entries(s) if any exist, or "None" if the symbol has no current AutoCorrect entry
 5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry
