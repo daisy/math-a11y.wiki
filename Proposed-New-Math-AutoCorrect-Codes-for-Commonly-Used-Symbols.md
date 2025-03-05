@@ -18,7 +18,6 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry
 6. Notes - Additional context or important information
 
-Multiple proposed codes for a single symbol are separated by commas.
 
 ## Currency Symbols
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
