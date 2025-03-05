@@ -103,8 +103,8 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 |Not a superset of|⊅|U+2285|`/\superset`|`\notsuperset`||
 |Neither a subset of nor equal to|⊈|U+2288|`/\subseteq`|`\notsubseteq`||
 |Neither a superset of nor equal to|⊉|U+2289|`/\superseteq`|`\notsuperseteq`||
-|Subset of with not equal to|⊊|U+228A|`/\subseteq`|`\subsetnoteq`||
-|Superset of with not equal to|⊋|U+228B|`/\superseteq`|`\supersetnoteq`||
+|Subset of with not equal to|⊊|U+228A|None|`\subsetnoteq`||
+|Superset of with not equal to|⊋|U+228B|None|`\supersetnoteq`||
 |Element of; belongs to|∈|U+2208|`\in`|`\belongs`||
 |Element of; belongs to|∈|U+2208|`\in`|`\element`|Pairs with `\notelement`|
 |Contains as member|∋|U+220B|`\ni`|`\contains`|Current code (`\ni`) is counterintuitive as it could be read as "not in". New code matches how the symbol is verbally expressed ("contains as a member").|
