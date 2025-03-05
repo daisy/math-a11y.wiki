@@ -18,7 +18,6 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry
 6. Notes - Additional context or important information
 
-
 ## Currency Symbols
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
 |----|------|----|----|----------------|-----|
@@ -77,7 +76,7 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 |Much greater than|≫|U+226B|`\gg`|`\muchgreater`||
 |Much less than|≪|U+226A|`\ll`|`\muchless`||
 |Not almost equal to|≉|U+2249|`/\approx`|`\notapprox`|The symbol is not rendering properly in Edge or Chrome (OK in Firefox).|
-|Not congruent to|≢|U+2262|`/\cong`|`\notcong`||
+|Not congruent to|≇|U+2247|`/\cong`|`\notcong`||
 
 ## Calculus
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New Alternative(s)|Notes|
