@@ -3,7 +3,7 @@
 Note: Work in Progress - not a finalized document
 
 This page provides a list of 101 new Math AutoCorrect codes that the DAISY Microsoft Word Accessibility project is recommending Microsoft add to the Math AutoCorrect codes available in the relevant Microsoft 365 applications (Word, PowerPoint, OneNote, etc.). These recommended new Math AutoCorrect codes fall into two categories:
-1. Math AutoCorrect codes for common math symbols not currently available by an existing Math AutoCorrect code
+1. Math AutoCorrect codes for common math symbols not currently available by an existing Math AutoCorrect code, and
 2. Math AutoCorrect codes which are more intuitive than an existing code. For example, `\union` instead of `\cup` for the set union symbol.
 
 ## Relevant Discussions
