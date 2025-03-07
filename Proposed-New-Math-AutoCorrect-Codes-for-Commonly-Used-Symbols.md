@@ -1,13 +1,12 @@
 # Note: Work in Progress - not a finalized document
+# Proposed New Math AutoCorrect Entries for Commonly Used Symbols
 
-# Relevant Discussions
+## Relevant Discussions
 This page is the product of the following two discussions:
 - [Let's Generate a List of Aliases for Existing Math AutoCorrect Codes](https://github.com/daisy/math-a11y/discussions/25)
 - [Let's Generate a List of Missing Math AutoCorrect Codes for Commonly Used Symbols](https://github.com/daisy/math-a11y/discussions/26)
 
 For reference, there is a complete list of the MathAutoCorrect shortcodes in MS Word 365 in the wiki: [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
-
-# Proposed New Math AutoCorrect Entries for Commonly Used Symbols
 
 ## How to Read These Tables
 Each section contains a table organizing proposed new Math AutoCorrect entries by mathematical category. The tables have six columns:
