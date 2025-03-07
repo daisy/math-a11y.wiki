@@ -1,12 +1,15 @@
-# Note: Work in Progress - not a finalized document
 # Proposed New Math AutoCorrect Entries for Commonly Used Symbols
+
+Note: Work in Progress - not a finalized document
+
+This page provides a list of 101 new Math AutoCorrect codes that the DAISY Microsoft Word Accessibility project is recommending Microsoft add to the Math AutoCorrect codes available in the relevant Microsoft 365 applications (Word, PowerPoint, OneNote, etc.). These recommended new Math AutoCorrect codes fall into two categories:
+1. Math AutoCorrect codes for common math symbols not currently available by an existing Math AutoCorrect code
+2. Math AutoCorrect codes which are more intuitive than an existing code. For example, `\union` instead of `\cup` for the set union symbol.
 
 ## Relevant Discussions
 This page is the product of the following two discussions:
 - [Let's Generate a List of Aliases for Existing Math AutoCorrect Codes](https://github.com/daisy/math-a11y/discussions/25)
 - [Let's Generate a List of Missing Math AutoCorrect Codes for Commonly Used Symbols](https://github.com/daisy/math-a11y/discussions/26)
-
-For reference, there is a complete list of the MathAutoCorrect shortcodes in MS Word 365 in the wiki: [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
 
 ## How to Read These Tables
 Each section contains a table organizing proposed new Math AutoCorrect entries by mathematical category. The tables have six columns:
@@ -16,6 +19,8 @@ Each section contains a table organizing proposed new Math AutoCorrect entries b
 4. Existing Entries(s) - Current AutoCorrect entries(s) if any exist, or "None" if the symbol has no current AutoCorrect entry
 5. Proposed New Alternative(s) - Proposed new or alternative AutoCorrect entry
 6. Notes - Additional context or important information
+
+For reference, there is a complete list of the default Math AutoCorrect codes for MS Word 365 in the wiki: [Reference List Math Autocorrect Entries in MS Word 365 (Alphabetical)](https://github.com/daisy/math-a11y/wiki/Reference-List-Math-Autocorrect-Entries-in-MS-Word-365-(Alphabetical))
 
 ## Currency Symbols
 |Name|Symbol|Unicode Hex Value|Existing Entry(s)|Proposed New/Alternative(s)|Notes|
