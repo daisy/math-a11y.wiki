@@ -1,11 +1,12 @@
 # Proposed New Math AutoCorrect Entries for Commonly Used Symbols
 *Note: Work in Progress - not a finalized document*
 
+Math AutoCorrect codes allow users to type mathematical symbols in MS Word by entering text codes which automatically convert to proper math symbols. For example, "\pi" for the lowercase Greek pi character. These codes provide a predictable, keyboard-based method to create complex mathematical expressions through memorized text patterns rather than having to locate symbols in menus or toolbars.
+
 This document proposes 101 new Math AutoCorrect codes for inclusion in Microsoft 365 applications (Word, PowerPoint, OneNote, etc.). These recommendations from the DAISY Microsoft Word Accessibility project aim to enhance mathematical content creation for all users, particularly those with visual impairments. The proposed codes include:
 
 1. New codes for common mathematical symbols currently lacking AutoCorrect shortcuts
 2. More intuitive alternatives to existing codes (e.g., `\union` as a more memorable alternative to `\cup` for the set union symbol)
-
 
 ## Relevant Discussions
 This page is the product of the following two discussions:
